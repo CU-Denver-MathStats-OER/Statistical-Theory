@@ -102,11 +102,11 @@ If you have any questions, comments, or suggestions about these materials, pleas
 
 --- 
 
-![Colorado Department of Higher Education](https://cdhe.colorado.gov/sites/highered/files/logo.svg){fig-align="left" width=30% fig-alt="Colorado Department of Higher Education" target="_blank"}<nbsp>
+![Colorado Department of Higher Education](https://cdhe.colorado.gov/sites/highered/files/logo.svg){fig-align="left" width=30% fig-alt="Colorado Department of Higher Education" target="_blank"} &nbsp;
 
-This project was supported by the [Colorado Department of Higher Education (CDHE)](https://cdhe.colorado.gov/){target="_blank"} OER Grant Program. A big thank you to Megan Patnott for reviewing the materials and providing many great corrections and suggestions to improve the materials!
+This project was supported by the [Colorado Department of Higher Education (CDHE)](https://cdhe.colorado.gov/){target="_blank"} OER Grant Program. A big thank you to Megan Patnott for reviewing the materials and providing many great corrections and suggestions to improve the materials! &nbsp;
 
-
+Cover image generated using ChatGPT based on statistical concepts and design guidance provided by the author.
 
 ## Creative Commons License Information
 
