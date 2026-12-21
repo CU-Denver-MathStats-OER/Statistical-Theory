@@ -6,6 +6,8 @@ book:
   title: "Statistical Methods: Exploring the Uncertain"
   author: "Adam Spiegler, University of Colorado Denver"
   reader-mode: true
+  cover-image: Images/cover.png
+  cover-image-alt: "Statistical Methods: Exploring the Uncertain by Adam Spiegler. Four histograms illustrate sampling distributions for increasing sample sizes."
 #  date: "`r Sys.Date()`"
 
   page-footer:
