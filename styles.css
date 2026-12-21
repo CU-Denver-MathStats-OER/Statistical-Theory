@@ -1,0 +1,8 @@
+/* Improve accessibility of captions and blockquotes */
+figcaption,
+.quarto-float-caption,
+.quarto-subfloat-caption,
+blockquote,
+blockquote p {
+  color: #5C6773 !important;
+}
