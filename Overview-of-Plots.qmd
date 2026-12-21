@@ -81,7 +81,7 @@ library(dplyr)
 
 ---
 
-If we take a break in our work, it is possible our R session will time out and close. <span style="color:tomato">**Each time we restart an R session, we will need to rerun `library()` commands in order reload any packages we plan to use**</span>.
+If we take a break in our work, it is possible our R session will time out and close. <span style="color:#C62828">**Each time we restart an R session, we will need to rerun `library()` commands in order reload any packages we plan to use**</span>.
 
 The same caution applies to any objects, vectors, or data frames we create or edit in an R session. If a session times out, and we want to use an object `x` that we previously created, we will need to run the code cell(s) where object `x` is created again before we can refer back to `x` in the current session.
 
@@ -124,7 +124,7 @@ Often a graph or plot is a more preferred format to summarize a variable than a 
 ------------------------------------------------------------------------
 
 The `hist` function can be used create a
-<span style="color:dodgerblue">**histogram**</span> of a numerical vector.
+<span style="color:#005FCC">**histogram**</span> of a numerical vector.
 
 -  See histogram documentation: <https://r-graph-gallery.com/histogram.html>
 - Like making colorful plots? [Here’s a guide to colors in R](https://bookdown.org/hneth/ds4psy/D-3-apx-colors-basics.html).
@@ -146,7 +146,7 @@ hist(storms$pressure,  # plot pressure variable in storms data
 
 A histogram is more sensitive to its options. For example, a histogram with 3 breaks may tell a different story than plotting the same data with 20 breaks.
 
-Thus, we may prefer to use a <span style="color:dodgerblue">**density plot**</span>.
+Thus, we may prefer to use a <span style="color:#005FCC">**density plot**</span>.
 
 1. First compute density of `pressure`. 
   - For more information, see [density help documentation](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/density).
@@ -171,7 +171,7 @@ plot(density(storms$pressure),
 
 ------------------------------------------------------------------------
 
-<span style="color:dodgerblue">**Boxplots**</span> are another useful plot
+<span style="color:#005FCC">**Boxplots**</span> are another useful plot
 for presenting the distribution of a quantitative variable using quartiles and the five number summary.
 
 -  See boxplot documentation at <https://r-graph-gallery.com/boxplot.html>.
@@ -322,8 +322,8 @@ barplot(cat.prop,  # input table of proportions
 
 ---
 
-- <span style="color:tomato">The input into `prop.table()` must be a table rather than a vector or data frame column.</span>
--  The code cell below does return a relative frequency table as we would expect since we did not <span style="color:dodgerblue">first create a table of counts from `storms$category`</span>.
+- <span style="color:#C62828">The input into `prop.table()` must be a table rather than a vector or data frame column.</span>
+-  The code cell below does return a relative frequency table as we would expect since we did not <span style="color:#005FCC">first create a table of counts from `storms$category`</span>.
 :::
 
 
@@ -338,7 +338,7 @@ head(temp)  #  print first several entries of result
 
 ---
 
-<span style="color:dodgerblue">**Pie charts**</span> can also be used to illustrate the distribution of one qualitative variable.
+<span style="color:#005FCC">**Pie charts**</span> can also be used to illustrate the distribution of one qualitative variable.
 
 -   See <https://r-graph-gallery.com/pie-plot.html>.
 -   For help and a list of options, you can run `?pie`.
@@ -361,7 +361,7 @@ pie(cat.table,  # input table
 
 One common issue with a qualitative variable is that it is often stored as the wrong datatype.
 
--  <span style="color:dodgerblue">**Qualitative data should typically be stored as a `factor`.**</span>
+-  <span style="color:#005FCC">**Qualitative data should typically be stored as a `factor`.**</span>
 
 Another way we can create a bar chart of the counts in each category is to:
 
@@ -396,7 +396,7 @@ plot(storms2$category,  # input a factor
      col = "steelblue")  # color of fill of ba
 ```
 
-- <span style="color:tomato">**Recall without first changing `category` to a `factor`, `plot()` will create a different graph.**</span>
+- <span style="color:#C62828">**Recall without first changing `category` to a `factor`, `plot()` will create a different graph.**</span>
 
 ```{r}
 #| eval: true
@@ -442,7 +442,7 @@ plot(wind ~ status,  # quantitative first ~ categorical second
 
 - There are a lot of different status of storms.
 - It is not easy (or possible) to tell which boxplot corresponds to which storm status.
-- Adding a <span style="color:dodgerblue">**legend**</span> to the plot will help!
+- Adding a <span style="color:#005FCC">**legend**</span> to the plot will help!
 
 
 ```{r}
@@ -472,7 +472,7 @@ legend(x = "topright",  # place legend in top right corner
 There are many classes of storms status in `storms`. Often, we want to only focus on a smaller subset of classes. We can restrict our attention to compare the wind speeds of three of the classes: "tropical storm", "tropical depression", and "hurricane".
 
 
--   We can <span style="color:dodgerblue">**subset**</span> `storms` data frame into three separate data frames, one for each status of storm, using the `subset()` function.
+-   We can <span style="color:#005FCC">**subset**</span> `storms` data frame into three separate data frames, one for each status of storm, using the `subset()` function.
   - Curious to learn more about `subset`? Run `?subset` in a code cell to access help documentation.
 -   Then we can create three separate boxplots of the wind speeds for each status.
 
@@ -533,7 +533,7 @@ con.table  # print output to screen
 
 ---
 
-After creating a two-way table, we can present the results visually in a <span style="color:dodgerblue">**grouped bar chart**</span>.
+After creating a two-way table, we can present the results visually in a <span style="color:#005FCC">**grouped bar chart**</span>.
 
 -  See documentation at <https://r-graph-gallery.com/211-basic-grouped-or-stacked-barplot.html>.
 
@@ -668,7 +668,7 @@ legend(x="topleft",  # place legend in top left
 
 Imagine we would like to compare the wind speeds (`wind`) to the pressure (`pressure`). In this case, we would like to compare two quantitative variables.
 
-A <span style="color:dodgerblue">**scatter plot**</span> can be
+A <span style="color:#005FCC">**scatter plot**</span> can be
 used to identify the relationship between two quantitative variables.
 
 -  **If both variables are quantitative, the `plot()` function by default will create a scatter plot to compare the two variables.**
@@ -746,26 +746,26 @@ legend(x = "topright",  # place legend in top right corner
 
 ---
 
-The previous plots were created using R’s <span style="color:dodgerblue">**base** graphics system</span>.
+The previous plots were created using R’s <span style="color:#005FCC">**base** graphics system</span>.
 
 -   **base** graphics are fast and simple to produce while looking
     professional.
 
-A <span style="color:dodgerblue">fancier alternative is to construct plots using the `ggplot2` package.</span>
+A <span style="color:#005FCC">fancier alternative is to construct plots using the `ggplot2` package.</span>
 
 -   The `gg` stands for **Grammar of Graphics**.
 
 In its simplest form, to construct a (useful) plot in `ggplot2`, you
 need to provide:
 
--   <span style="color:dodgerblue">A `ggplot` object.</span>
+-   <span style="color:#005FCC">A `ggplot` object.</span>
     -   This is usually the object that holds your data frame.
     -   The data frame is passed to `ggplot` via the first `data` argument.
 
--   <span style="color:dodgerblue">A geometry object.</span>
+-   <span style="color:#005FCC">A geometry object.</span>
     -   Roughly speaking, this is the *kind* of plot you want.
     -   e.g., `geom_histogram` for a histogram, `geom_point` for a scatter plot, `geom_density` for a density plot.
--   <span style="color:dodgerblue">An aesthetic mapping.</span>
+-   <span style="color:#005FCC">An aesthetic mapping.</span>
     -   Aesthetic mappings describe how variables in the data are mapped to visual properties of a geometry.
     -   This is where you specify which variable with be the `x` variable, the `y` variable, which variable will control color in the plots, etc.
 -   See <https://ggplot2.tidyverse.org> for documentation.
@@ -854,7 +854,7 @@ ggplot(storms) +
 ------------------------------------------------------------------------
 
 
-In general, <span style="color:dodgerblue">**scaling**</span> is the process by which `ggplot2` maps variables to unique values. When this is done for discrete numeric or qualitative variables, `ggplot2` will often scale the variable to distinct colors,
+In general, <span style="color:#005FCC">**scaling**</span> is the process by which `ggplot2` maps variables to unique values. When this is done for discrete numeric or qualitative variables, `ggplot2` will often scale the variable to distinct colors,
 symbols, or sizes, depending on the aesthetic mapped.
 
 In the example below, we map the `status` variable to the `color` aesthetic, which is then scaled to different colors for the different `status` levels.
@@ -913,7 +913,7 @@ ggplot(storms) +
 
 ------------------------------------------------------------------------
 
-<span style="color:dodgerblue">**Faceting**</span> creates separate panels (facets) of a data frame based on one or more faceting variables.
+<span style="color:#005FCC">**Faceting**</span> creates separate panels (facets) of a data frame based on one or more faceting variables.
 
 To create various scatter plots (one for each category) to compare two quantitative variables such as wind speed and pressure of storms, we can add a `facet_grid`.
 

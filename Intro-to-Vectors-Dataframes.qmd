@@ -50,7 +50,7 @@ To explore some fundamentals of working with data in R, we will use the `storms`
 
 -   The `dplyr` package is already installed in Google Colaboratory
 -   We still need to use a `library` command to load the package.
--   <span style="color:dodgerblue">**Run the code cell below to load the `dplyr` package.**</span>
+-   <span style="color:#005FCC">**Run the code cell below to load the `dplyr` package.**</span>
 
 ```{r}
 #| eval: true
@@ -101,7 +101,7 @@ summary(storms)
 
 ------------------------------------------------------------------------
 
-A <span style="color:dodgerblue">**missing value**</span> occurs when the value of something isn't known.
+A <span style="color:#005FCC">**missing value**</span> occurs when the value of something isn't known.
 R uses the special object `NA` to represent missing value. If you have a missing value, you should represent that value as `NA`. Note: The character string `"NA"` is not the same thing as `NA`.
 
 - The `storms` data has properly coded 15,678 missing values for `category` since storms that are not hurricanes do not have a category.
@@ -120,7 +120,7 @@ Some comments:
 
 -   In general, both `<-` and `=` *can* be used for assignment.
 -   `<-` and `=` can be used identically most of the time, but not always.
--   <span style="color:dodgerblue">**It's safer and more conventional to use `<-` for assignment**</span>.
+-   <span style="color:#005FCC">**It's safer and more conventional to use `<-` for assignment**</span>.
 
 
 In the following code, we compute the mean of a vector.
@@ -165,12 +165,12 @@ print(xbar.w)  # print the mean with print() command
 
 R has 6 basic [data types](https://cran.r-project.org/doc/manuals/r-release/R-lang.html#Basic-types):
 
-1.  <span style="color:dodgerblue">**character**</span>: collections of characters. E.g., `"a"`, `"hello world!"`
-2.  <span style="color:dodgerblue">**double**</span>: decimal numbers. e.g., `1.2`, `1.0`
-3.  <span style="color:dodgerblue">**integer**</span>: whole numbers. In R, you must add `L` to the end of a number to specify it as an integer. E.g., `1L` is an integer but `1` is a double.
-4.  <span style="color:dodgerblue">**logical**</span>: Boolean values, `TRUE` and `FALSE`
-5.  <span style="color:dodgerblue">**complex**</span>: complex numbers. E.g., `1+3i`
-6.  <span style="color:dodgerblue">**raw**</span>: a type to hold raw bytes.
+1.  <span style="color:#005FCC">**character**</span>: collections of characters. E.g., `"a"`, `"hello world!"`
+2.  <span style="color:#005FCC">**double**</span>: decimal numbers. e.g., `1.2`, `1.0`
+3.  <span style="color:#005FCC">**integer**</span>: whole numbers. In R, you must add `L` to the end of a number to specify it as an integer. E.g., `1L` is an integer but `1` is a double.
+4.  <span style="color:#005FCC">**logical**</span>: Boolean values, `TRUE` and `FALSE`
+5.  <span style="color:#005FCC">**complex**</span>: complex numbers. E.g., `1+3i`
+6.  <span style="color:#005FCC">**raw**</span>: a type to hold raw bytes.
 
 ## Checking Data Type Using `typeof()` {#sec-typeof}
 
@@ -281,16 +281,16 @@ typeof(storms$month)
 
 ------------------------------------------------------------------------
 
-R operates on <span style="color:dodgerblue">**data structures**</span>.
+R operates on <span style="color:#005FCC">**data structures**</span>.
 A data structure is simply some sort of "container" that holds certain kinds of information
 
 R has 5 basic data structures:
 
--   <span style="color:dodgerblue">**vector**</span>: One dimensional object of a single data type.
--   <span style="color:dodgerblue">**matrix**</span>: Two dimensional object of a single data type.
--   <span style="color:dodgerblue">**array**</span>: $n$ dimensional object of a single data type.
--   <span style="color:dodgerblue">**data frame**</span>: Two dimensional object where each column can be a different data type.
--   <span style="color:dodgerblue">**list**</span>: An object that contains elements of different types like (and possibly another list inside it).
+-   <span style="color:#005FCC">**vector**</span>: One dimensional object of a single data type.
+-   <span style="color:#005FCC">**matrix**</span>: Two dimensional object of a single data type.
+-   <span style="color:#005FCC">**array**</span>: $n$ dimensional object of a single data type.
+-   <span style="color:#005FCC">**data frame**</span>: Two dimensional object where each column can be a different data type.
+-   <span style="color:#005FCC">**list**</span>: An object that contains elements of different types like (and possibly another list inside it).
 
 [See R documentation](https://cran.r-project.org/doc/manuals/r-release/R-lang.html#List-objects) for more info.
 
@@ -298,7 +298,7 @@ R has 5 basic data structures:
 
 ------------------------------------------------------------------------
 
-A <span style="color:dodgerblue">**vector**</span> is a single-dimensional set of data of the same type.
+A <span style="color:#005FCC">**vector**</span> is a single-dimensional set of data of the same type.
 
 ### Creating Vectors from Scratch {#sec-createvector}
 
@@ -332,14 +332,14 @@ is.vector(x4)
 
 ------------------------------------------------------------------------
 
-<span style="color:dodgerblue">**Data frames**</span> are two-dimensional data objects and are the **fundamental** data structure used by most of R's libraries of functions and data sets.
+<span style="color:#005FCC">**Data frames**</span> are two-dimensional data objects and are the **fundamental** data structure used by most of R's libraries of functions and data sets.
 
--   Tabular data is <span style="color:dodgerblue">**tidy**</span> if each row corresponds to a different observation and column corresponds to a different variable.
+-   Tabular data is <span style="color:#005FCC">**tidy**</span> if each row corresponds to a different observation and column corresponds to a different variable.
 
-Each column of a data frame is a <span style="color:dodgerblue">**variable**</span> (stored as a **vector**). If the variable:
+Each column of a data frame is a <span style="color:#005FCC">**variable**</span> (stored as a **vector**). If the variable:
 
--   Is measured or counted by a number, it is a <span style="color:dodgerblue">**quantitative**</span> or <span style="color:dodgerblue">**numerical**</span> variable.
--   Groups observations into different categories or rankings, it is a <span style="color:dodgerblue">**qualitative**</span> or <span style="color:dodgerblue">**categorical**</span> variable.
+-   Is measured or counted by a number, it is a <span style="color:#005FCC">**quantitative**</span> or <span style="color:#005FCC">**numerical**</span> variable.
+-   Groups observations into different categories or rankings, it is a <span style="color:#005FCC">**qualitative**</span> or <span style="color:#005FCC">**categorical**</span> variable.
 
 ### Creating Data Frames from Scratch {#sec-createdf}
 
@@ -424,7 +424,7 @@ df$Color  # prints column of data frame df named Color
 
 Part of a data frame can also be extracted by thinking of at as a general matrix and specifying the desired rows or columns in square brackets after the object name.
 
--   <span style="color:dodgerblue">**Note R starts with index 1 which is different from Python which indexes starting from 0.**</span>
+-   <span style="color:#005FCC">**Note R starts with index 1 which is different from Python which indexes starting from 0.**</span>
 
 For example, if we had a data frame named `df`:
 

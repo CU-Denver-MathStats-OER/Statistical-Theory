@@ -26,7 +26,7 @@ output:
 
 ---
 
-The data set *spotify-hits.csv*^[Downloaded from [Kaggle](https://www.kaggle.com/datasets/paradisejoy/top-hits-spotify-from-20002019){target="_blank"} May 4, 2023] is stored online and contains audio statistics of the top 2000 tracks on Spotify from 2000-2019. The data is stored in a <span style="color:dodgerblue">**comma separated file (csv)**</span>. We can use the function `read.csv()` to import the csv file into an R data frame we call `hits`.
+The data set *spotify-hits.csv*^[Downloaded from [Kaggle](https://www.kaggle.com/datasets/paradisejoy/top-hits-spotify-from-20002019){target="_blank"} May 4, 2023] is stored online and contains audio statistics of the top 2000 tracks on Spotify from 2000-2019. The data is stored in a <span style="color:#005FCC">**comma separated file (csv)**</span>. We can use the function `read.csv()` to import the csv file into an R data frame we call `hits`.
 
 ```{r}
 #| eval: true
@@ -107,13 +107,13 @@ head(playlist)  # print the playlist
 > How likely is it that none of the songs are classified in the genre "pop"? 
 > How likely is it that at most three songs are classified in the genre "pop"?
 
-How can we connect these questions about our data to the concepts of sample spaces and events to answer these question? The link can be made using <span style="color:dodgerblue">**random variables**</span>!
+How can we connect these questions about our data to the concepts of sample spaces and events to answer these question? The link can be made using <span style="color:#005FCC">**random variables**</span>!
 
 ## Definition of a Random Variable
 
 ---
 
-A <span style="color:dodgerblue">**random variable**</span> is a function that maps each outcome $\omega$ in the sample space $\Omega$ to a real number $X(\omega)$.
+A <span style="color:#005FCC">**random variable**</span> is a function that maps each outcome $\omega$ in the sample space $\Omega$ to a real number $X(\omega)$.
 
 $$ X: \Omega \to \mathbb{R} $$
 
@@ -122,7 +122,7 @@ In the music playlist example, each playlist is a different outcome in the sampl
 - We can define random variable $X$ to be the number of songs in the playlist from the pop genre.
   - For example, we could randomly select 5 songs with genres $\omega =$ (hip hop, country, pop, rock, pop)
   - Random variable $X$ is $X(\omega) = 2$ since there are 2 pop songs in the playlist.
-- The set of possible values for $X$ is the <span style="color:dodgerblue">**discrete**</span> set $\left\{ 0, 1, 2, 3, 4, 5 \right\}$.
+- The set of possible values for $X$ is the <span style="color:#005FCC">**discrete**</span> set $\left\{ 0, 1, 2, 3, 4, 5 \right\}$.
 
 
 ### Counting Pop Songs
@@ -175,13 +175,13 @@ You can use an R code cell to help with the calculation.
 
 ---
 
-If $X$ is a <span style="color:dodgerblue">**discrete**</span> random variable, we define the probability function or <span style="color:dodgerblue">**probability distribution**</span> or <span style="color:dodgerblue">**probability mass function (pmf)**</span> for $X$ by
+If $X$ is a <span style="color:#005FCC">**discrete**</span> random variable, we define the probability function or <span style="color:#005FCC">**probability distribution**</span> or <span style="color:#005FCC">**probability mass function (pmf)**</span> for $X$ by
 
-$$\color{dodgerblue}{p(x) = P(X=x)}.$$
+$$\color{#005FCC}{p(x) = P(X=x)}.$$
 
-If $X$ is a discrete random variable, we define the <span style="color:dodgerblue">**cumulative distribution function (cdf)**</span> as the function
+If $X$ is a discrete random variable, we define the <span style="color:#005FCC">**cumulative distribution function (cdf)**</span> as the function
 
-$$\color{dodgerblue}{F(x)=P(X \leq x) = \sum_{k=\rm{min \ value}}^x p(k) }.$$
+$$\color{#005FCC}{F(x)=P(X \leq x) = \sum_{k=\rm{min \ value}}^x p(k) }.$$
 
 
 ## The PMF and CDF for the Number of Pop Songs
@@ -354,7 +354,7 @@ axis(2, at = seq(0, 650, 50))  # set custom ticks on y-axis
 
 ---
 
-Our initial frequency histogram of tempos in [Question 6] measured the count or frequency of songs that fall in each bin of the histogram. A <span style="color:dodgerblue">**relative frequency histogram**</span> rescales the vertical axis to units **proportion per unit of $X$**. 
+Our initial frequency histogram of tempos in [Question 6] measured the count or frequency of songs that fall in each bin of the histogram. A <span style="color:#005FCC">**relative frequency histogram**</span> rescales the vertical axis to units **proportion per unit of $X$**. 
 
 - We can create a relative frequency histogram by adding the option `freq = FALSE` in the `hist()` function.
 
@@ -404,7 +404,7 @@ axis(2, at = seq(0, 0.025, 0.005))  # set custom ticks on y-axis
 ---
 
 
-A <span style="color:dodgerblue">**density plot**</span> can informally be considered as a relative frequency histogram where we choose incredibly small widths for each bin range. One way to create a density plot in R is to:
+A <span style="color:#005FCC">**density plot**</span> can informally be considered as a relative frequency histogram where we choose incredibly small widths for each bin range. One way to create a density plot in R is to:
 
 1.  First convert the values of a quantitative variable to densities with the `density()` function.
 
@@ -430,8 +430,8 @@ plot(density(hits$tempo),  # convert to density and then plot
 
 If we want to use a density plot compute $P(X < 85)$, the probability that a random selected song in `hits` has a tempo less than 85 BPM:
 
-- <span style="color:dodgerblue">**We approximate the AREA below the density curve over the interval from 0 to 85 BPM.**</span>
--   If we have a theoretical model $f(x)$ for the density, <span style="color:dodgerblue">**we can use definite integrals to compute these proportions!**</span>
+- <span style="color:#005FCC">**We approximate the AREA below the density curve over the interval from 0 to 85 BPM.**</span>
+-   If we have a theoretical model $f(x)$ for the density, <span style="color:#005FCC">**we can use definite integrals to compute these proportions!**</span>
 - Run the code cell below to sketch an area corresponding to $P(X<85)$. There is nothing to edit in the code cell.
 
 ```{r}
@@ -468,7 +468,7 @@ axis(1, at = seq(0, value, value))  # set custom ticks on x-axis
 
 ---
 
-If $X$ is a **continuous** random variable, the <span style="color:dodgerblue">**probability density function (pdf)**</span>, denoted $f(x)$, satisfies the following properties:
+If $X$ is a **continuous** random variable, the <span style="color:#005FCC">**probability density function (pdf)**</span>, denoted $f(x)$, satisfies the following properties:
 
 -   $f(x) \geq 0$ for all $x$,
 -   $\displaystyle \int_{-\infty}^{\infty} f(x) = 1$, and
@@ -479,14 +479,14 @@ If $X$ is a **continuous** random variable, the <span style="color:dodgerblue">*
 
 ---
 
-If $X$ is a **continuous** random variable, the <span style="color:dodgerblue">**cumulative distribution function (cdf)**</span>, denoted $F(x)$, is
+If $X$ is a **continuous** random variable, the <span style="color:#005FCC">**cumulative distribution function (cdf)**</span>, denoted $F(x)$, is
 
-$$\color{dodgerblue}{F(x) = P(X < x) = \int_{-\infty}^x f(t) \, dt}.$$
+$$\color{#005FCC}{F(x) = P(X < x) = \int_{-\infty}^x f(t) \, dt}.$$
 
 Thus we have the important relations between a pdf and cdf of a continuous random variable X: 
 
-- <span style="color:mediumseagreen">**The cdf $F(x)$ is an antiderivative of the pdf $f$.**</span>
-- <span style="color:tomato">**The pdf $f(x)$ is the derivative of $F(x)$.**</span>
+- <span style="color:#18794E">**The cdf $F(x)$ is an antiderivative of the pdf $f$.**</span>
+- <span style="color:#C62828">**The pdf $f(x)$ is the derivative of $F(x)$.**</span>
 
 ## Question 8
 

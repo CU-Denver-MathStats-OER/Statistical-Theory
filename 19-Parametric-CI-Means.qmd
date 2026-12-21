@@ -27,7 +27,7 @@ output:
 
 We have been investigating [resampling methods](16-Bootstrap-Dist.qmd) as a tool to estimate the variability in sample statistics.  Statistics such as means and proportions are linear combinations of random variables, and using [theory from probability](06-Expected-Value-and-Variance.qmd#sec-prop-exp), we are able the derive the [Central Limit Theorem (CLT) formulas](10-Sampling-Dist-Mean.qmd#sec-cltmeans) to model sampling distributions for means and proportions. In this section we will construct confidence intervals by applying a *parametric* approach that uses formulas from the CLT to measure the uncertainty (standard error) in our estimate.
 
-- With <span style="color:dodgerblue">**parametric methods**</span>, we perform inference using formulas derived from theory to model the shape, center and spread of sampling distributions.
+- With <span style="color:#005FCC">**parametric methods**</span>, we perform inference using formulas derived from theory to model the shape, center and spread of sampling distributions.
 - Monte Carlo methods such as bootstrap resampling are non-parametric since they use simulations to estimate sampling distributions.
 
 ::: {.callout-note}
@@ -76,7 +76,7 @@ population <- storms$wind
 
 When performing statistical inference, we do not have complete data from the entire population. We typically have data from one sample picked randomly from the population. Based on the sample data, we try to estimate unknown parameters for the population. To begin our exploration of confidence intervals, suppose the `r length(storms$wind)` wind speeds in the `population` data represents the full population of all storms at all times in the North Atlantic. We investigate the following statistical question:
 
-> <span style="color:dodgerblue">What is the average wind speed of all storms in the North Atlantic, $\mu_{\rm{wind}}$?</span>
+> <span style="color:#005FCC">What is the average wind speed of all storms in the North Atlantic, $\mu_{\rm{wind}}$?</span>
 
 - Assume we do not have access to all the `population` data and cannot directly calculate $\mu_{\rm{wind}}$.
 - We will pick one random sample of 36 wind speeds from the `population`.
@@ -177,7 +177,7 @@ upper.boot.wind
 
 Based on the output from the previous code cell, we have a 95% bootstrap percentile confidence interval for the mean wind speed of all North Atlantic storms, namely from `r round(lower.boot.wind, 2)` knots to `r round(upper.boot.wind, 2)` knots. *Note the interval estimates may vary, so you likely have a slightly different interval estimate if you are working with a different sample.* 
 
-In the code cell below, we plot the bootstrap distribution with the <span style="color:tomato">original sample mean</span> of `my.sample` marked with a red vertical line and the <span style="color:dodgerblue">cutoffs for the confidence interval</span> marked with blue vertical lines.
+In the code cell below, we plot the bootstrap distribution with the <span style="color:#C62828">original sample mean</span> of `my.sample` marked with a red vertical line and the <span style="color:#005FCC">cutoffs for the confidence interval</span> marked with blue vertical lines.
 
 
 ```{r}
@@ -463,11 +463,11 @@ Include supporting work/code to explain how you determined your answer.
 
 ---
 
-For a sample of size $n$ randomly picked from a normal distribution with unknown $\mu$ and known $\mbox{Var}(X)=\sigma^2$, a <span style="color:dodgerblue">**95% confidence interval for the mean**</span> is
+For a sample of size $n$ randomly picked from a normal distribution with unknown $\mu$ and known $\mbox{Var}(X)=\sigma^2$, a <span style="color:#005FCC">**95% confidence interval for the mean**</span> is
 
-$${\color{dodgerblue}{\boxed{ \large \overline{X} - 1.96 \frac{\sigma}{\sqrt{n}} < \mu <  \overline{X} + 1.96 \frac{\sigma}{\sqrt{n}}}}}.$$
+$${\color{#005FCC}{\boxed{ \large \overline{X} - 1.96 \frac{\sigma}{\sqrt{n}} < \mu <  \overline{X} + 1.96 \frac{\sigma}{\sqrt{n}}}}}.$$
 
-If we draw 1000's of random samples each size $n$ from a normal distribution with parameters $\mu$ and $\sigma^2$ and compute a 95% confidence interval from each sample, then <span style="color:dodgerblue">**about 95% of the intervals would successfully contain** $\mu$</span>. The 95% is the <span style="color:dodgerblue">**confidence level**</span> of the interval and gives the success rate of the interval estimate.
+If we draw 1000's of random samples each size $n$ from a normal distribution with parameters $\mu$ and $\sigma^2$ and compute a 95% confidence interval from each sample, then <span style="color:#005FCC">**about 95% of the intervals would successfully contain** $\mu$</span>. The 95% is the <span style="color:#005FCC">**confidence level**</span> of the interval and gives the success rate of the interval estimate.
 
 
 ## Question 5
@@ -569,10 +569,10 @@ Without checking, which point estimate ([Question 2] or [Question 5b])  do you b
 
 It can be easy to confuse the terms *uncertain* and *unknown*. In a less formal setting, people may use these terms interchangeably. In statistical inference, there is a clear distinction in their meaning that is important to clarify:
 
-- Each <span style="color:dodgerblue">**sample statistic is a known value that is uncertain**</span> due to sampling.
+- Each <span style="color:#005FCC">**sample statistic is a known value that is uncertain**</span> due to sampling.
   - Each climatologist has a different sample.
   - The sample means will be different for different researchers.
-- The <span style="color:dodgerblue">**population parameter is an unknown value that is certain**</span> (not variable).
+- The <span style="color:#005FCC">**population parameter is an unknown value that is certain**</span> (not variable).
   - The parameter we are trying to estimate is a fixed (certain) value.
   - The value of the parameter is however unknown.
 - Each climatologist has a different estimate but both are trying to hit the same fixed target.
@@ -684,11 +684,11 @@ $$\overline{X} - 1.96 \frac{\sigma}{\sqrt{n}} < \mu_{\rm{wind}} <  \overline{X} 
 - Each sample results is a different interval estimate (all with the same width).
 - The true population mean is marked with a blue vertical line at $\mu_{\rm{wind}} = 50.02$ knots.
 - The goal of each interval is to contain the same, fixed value of the population parameter.
-  - The confidence intervals that <span style="color:mediumseagreen">successfully contain $\mu_{\rm{wind}} = 50.02$</span> are marked in green.
-  - The unsuccessful confidence intervals that <span style="color:tomato">do not contain $\mu_{\rm{wind}} = 50.02$</span> are marked in red.
-      - <span style="color:tomato">2 out of the 100 interval estimates are underestimates.</span>
-      - <span style="color:tomato">2 out of the 100 interval estimates are overestimates.</span>
-  - <span style="color:mediumseagreen">We have a success rate of 96 out of 100 in this simulation.</span>
+  - The confidence intervals that <span style="color:#18794E">successfully contain $\mu_{\rm{wind}} = 50.02$</span> are marked in green.
+  - The unsuccessful confidence intervals that <span style="color:#C62828">do not contain $\mu_{\rm{wind}} = 50.02$</span> are marked in red.
+      - <span style="color:#C62828">2 out of the 100 interval estimates are underestimates.</span>
+      - <span style="color:#C62828">2 out of the 100 interval estimates are overestimates.</span>
+  - <span style="color:#18794E">We have a success rate of 96 out of 100 in this simulation.</span>
 - If we ran this simulation many more times, the success rate would converge to 95%.
 
 ```{r}
@@ -804,21 +804,21 @@ As we **decrease the confidence level of the interval** from 95% in [Question 4f
 
 ---
 
-For a sample of size $n$ randomly picked from a normal distribution with unknown $\mu$ and known $\mbox{Var}(X)=\sigma^2$, then a <span style="color:dodgerblue">**confidence interval for the mean**</span> is given by
+For a sample of size $n$ randomly picked from a normal distribution with unknown $\mu$ and known $\mbox{Var}(X)=\sigma^2$, then a <span style="color:#005FCC">**confidence interval for the mean**</span> is given by
 
-$$\boxed{ \large \overline{X} - {\color{tomato}{z_{\alpha/2}}} \cdot \frac{\sigma}{\sqrt{n}} < \mu < \overline{X} + {\color{tomato}{z_{\alpha/2}}} \cdot \frac{\sigma}{\sqrt{n}}},$$
+$$\boxed{ \large \overline{X} - {\color{#C62828}{z_{\alpha/2}}} \cdot \frac{\sigma}{\sqrt{n}} < \mu < \overline{X} + {\color{#C62828}{z_{\alpha/2}}} \cdot \frac{\sigma}{\sqrt{n}}},$$
 
-where the area under $N(0,1)$ between $\pm z_{\alpha/2}$ is equal to the <span style="color:dodgerblue">**confidence level**</span> of the estimate.
+where the area under $N(0,1)$ between $\pm z_{\alpha/2}$ is equal to the <span style="color:#005FCC">**confidence level**</span> of the estimate.
 
 -   The confidence level is the success rate of the estimate.
--   The distance ${\color{dodgerblue}{\mbox{MoE} = z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}}}$ is called the <span style="color:dodgerblue">**Margin of Error (MoE)**</span> of the confidence interval.
+-   The distance ${\color{#005FCC}{\mbox{MoE} = z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}}}$ is called the <span style="color:#005FCC">**Margin of Error (MoE)**</span> of the confidence interval.
 
-$$\boxed{ \large  \mu \approx  \overline{X} \pm {\color{dodgerblue}{\mbox{MoE}}}}$$
+$$\boxed{ \large  \mu \approx  \overline{X} \pm {\color{#005FCC}{\mbox{MoE}}}}$$
 
-Let <span style="color:dodgerblue">**CL**</span> denote a selected <span style="color:dodgerblue">**confidence level**</span> that is the proportion of <span style="color:dodgerblue">**area in the middle**</span>.
+Let <span style="color:#005FCC">**CL**</span> denote a selected <span style="color:#005FCC">**confidence level**</span> that is the proportion of <span style="color:#005FCC">**area in the middle**</span>.
 
--   We have ${\color{mediumseagreen}{\alpha = 1 - CL}}$ is the <span style="color:mediumseagreen">**area in the two tails**</span>.
--   The <span style="color:tomato">**area in each tail**</span> is therefore $\color{tomato}{\dfrac{\alpha}{2}}$.
+-   We have ${\color{#18794E}{\alpha = 1 - CL}}$ is the <span style="color:#18794E">**area in the two tails**</span>.
+-   The <span style="color:#C62828">**area in each tail**</span> is therefore $\color{#C62828}{\dfrac{\alpha}{2}}$.
 
 ```{r}
 #| eval: true
@@ -841,13 +841,13 @@ xmin <- mux - 3*sdx
 
 ggplot(NULL, aes(c(-4, 4))) + 
   geom_area(stat = "function",   fun = dnorm, args = list(mean = mux, sd = sdx),
-            color = "black", fill = "dodgerblue", 
+            color = "black", fill = "#005FCC", 
             xlim = c(-2, 2)) +
   geom_area(stat = "function",   fun = dnorm, args = list(mean = mux, sd = sdx),
-            color = "black", fill = "tomato", 
+            color = "black", fill = "#C62828", 
             xlim = c(-4, -2)) +
   geom_area(stat = "function",   fun = dnorm, args = list(mean = mux, sd = sdx),
-            color = "black", fill = "tomato", 
+            color = "black", fill = "#C62828", 
             xlim = c(2, 4)) +
 #  geom_area(stat = "function",   fun = dnorm, args = list(mean = mux, sd = sdx), 
 #            color = "black", fill = NA, 
@@ -888,15 +888,15 @@ ggplot(NULL, aes(c(-4, 4))) +
 
 When estimating a population mean, in addition to $\mu$ being unknown, we often **do not know the population variance, $\sigma^2$, either.** We pick a random sample size $n$, and we can plug-in the sample mean $\bar{x}$ as our point estimate for $\mu$. How can we find the margin of error if $\sigma$ is unknown? 
 
-- We can use the <span style="color:tomato">**sample standard deviation**</span> $\color{tomato}{s}$ in place of $\sigma$.
+- We can use the <span style="color:#C62828">**sample standard deviation**</span> $\color{#C62828}{s}$ in place of $\sigma$.
 
-From the CLT for means, as long as the sample is normally distributed or if $n \geq 30$, then we know the distribution of sample means $\overline{X}$ is normally distributed with mean ${\color{mediumseagreen}{\mu_{\overline{X}} = \mu_X}}$ and standard error ${\color{dodgerblue}{\sigma_{\overline{X}} = \frac{\sigma}{\sqrt{n}}}}$. Thus, the standardized distribution of $z$-scores corresponding the sampling distribution for the sample mean $\overline{X}$ is normal:
+From the CLT for means, as long as the sample is normally distributed or if $n \geq 30$, then we know the distribution of sample means $\overline{X}$ is normally distributed with mean ${\color{#18794E}{\mu_{\overline{X}} = \mu_X}}$ and standard error ${\color{#005FCC}{\sigma_{\overline{X}} = \frac{\sigma}{\sqrt{n}}}}$. Thus, the standardized distribution of $z$-scores corresponding the sampling distribution for the sample mean $\overline{X}$ is normal:
 
-$$Z = \frac{\overline{X} - \color{mediumseagreen}{\mu_{\overline{X}}}}{{\color{dodgerblue}{\sigma_{\overline{X}}}}} = \frac{\overline{X} - \color{mediumseagreen}{\mu_{X}}}{{\color{dodgerblue}{\sigma_{X}/\sqrt{n}}}} \sim N(0,1).$$
+$$Z = \frac{\overline{X} - \color{#18794E}{\mu_{\overline{X}}}}{{\color{#005FCC}{\sigma_{\overline{X}}}}} = \frac{\overline{X} - \color{#18794E}{\mu_{X}}}{{\color{#005FCC}{\sigma_{X}/\sqrt{n}}}} \sim N(0,1).$$
 
-Let's apply our <span style="color:tomato">substitution of $s$ in place of $\sigma_{X}$</span> and consider the resulting distribution of standardized statistics denoted $W$:
+Let's apply our <span style="color:#C62828">substitution of $s$ in place of $\sigma_{X}$</span> and consider the resulting distribution of standardized statistics denoted $W$:
 
-$$Z = \frac{\overline{X} - \mu_{X}}{{\color{tomato}{\sigma_{X}}}/\sqrt{n}} \quad \xrightarrow{\text{plug-in } {\color{tomato}{s}} \text{ for } {\color{tomato}{\sigma_{X}}}}  \quad W = \frac{\overline{X}-\mu_X}{{\color{tomato}{s}}/\sqrt{n}} \sim \mbox{ ?}$$
+$$Z = \frac{\overline{X} - \mu_{X}}{{\color{#C62828}{\sigma_{X}}}/\sqrt{n}} \quad \xrightarrow{\text{plug-in } {\color{#C62828}{s}} \text{ for } {\color{#C62828}{\sigma_{X}}}}  \quad W = \frac{\overline{X}-\mu_X}{{\color{#C62828}{s}}/\sqrt{n}} \sim \mbox{ ?}$$
 
 - The plot on the left gives a histogram for the standardized sampling distribution $W$.
 - The plot on the right is a QQ-plot comparing the distribution of $W$ to $Z \sim N(0,1)$.
@@ -965,7 +965,7 @@ legend("topright", c("df = 1", "df = 3", "df = 8", "df = 30", "normal"),
 
 ---
 
-When the population is known to be normally distributed, the distribution $W$ is a <span style="color:dodgerblue">**$t$-distribution with $n-1$ degrees of freedom**</span>, where $n$ denotes the sample size. If the underlying population is known to be symmetric (but not necessarily normal), a $t$-distribution with $n-1$ degrees of freedom is still a good estimate. 
+When the population is known to be normally distributed, the distribution $W$ is a <span style="color:#005FCC">**$t$-distribution with $n-1$ degrees of freedom**</span>, where $n$ denotes the sample size. If the underlying population is known to be symmetric (but not necessarily normal), a $t$-distribution with $n-1$ degrees of freedom is still a good estimate. 
 
 -   The larger our sample size $n$, the better (less biased) the estimate $s$ is for $\sigma$.
 -   The larger the sample size $n$, the closer the $t$-distribution is to $Z \sim N(0,1)$.
@@ -982,14 +982,14 @@ In cases where the sample is small ($n < 30$) and skewed, a bootstrap confidence
 
 For a sample of size $n$ randomly picked from a normal distribution with unknown $\mu$ and unknown $\mbox{Var}(X)=\sigma^2$, we construct a confidence interval for $\mu$ using: 
 
-- The <span style="color:tomato">sample standard deviation $s$</span> in place of $\sigma$, and   
-- A <span style="color:dodgerblue">$t$-distribution to find $t_{\alpha/2}$</span> instead of using $N(0,1)$ to find $z_{\alpha/2}$
+- The <span style="color:#C62828">sample standard deviation $s$</span> in place of $\sigma$, and   
+- A <span style="color:#005FCC">$t$-distribution to find $t_{\alpha/2}$</span> instead of using $N(0,1)$ to find $z_{\alpha/2}$
 
 A corresponding $t$-distribution confidence interval is given by
 
-$${\large \boxed{ \overline{X} - {\color{dodgerblue}{t_{\alpha/2}}} \cdot \frac{{\color{tomato}{s}}}{\sqrt{n}} < \mu < \overline{X} + {\color{dodgerblue}{t_{\alpha/2}}} \cdot \frac{{\color{tomato}{s}}}{\sqrt{n}}}},$$
+$${\large \boxed{ \overline{X} - {\color{#005FCC}{t_{\alpha/2}}} \cdot \frac{{\color{#C62828}{s}}}{\sqrt{n}} < \mu < \overline{X} + {\color{#005FCC}{t_{\alpha/2}}} \cdot \frac{{\color{#C62828}{s}}}{\sqrt{n}}}},$$
 
-where the area under the $t$-distribution with $n-1$ degrees of freedom between ${\color{dodgerblue}{\pm t_{\alpha/2}}}$ is equal to the confidence level.
+where the area under the $t$-distribution with $n-1$ degrees of freedom between ${\color{#005FCC}{\pm t_{\alpha/2}}}$ is equal to the confidence level.
 
 
 ## Question 9
@@ -1071,7 +1071,7 @@ Use the R code cell below to construct a 99% confidence interval for mean weight
 
 ---
 
-- Use the formula $\displaystyle \overline{X} - {\color{dodgerblue}{t_{\alpha/2}}} \cdot \frac{{\color{tomato}{s}}}{\sqrt{n}} < \mu < \overline{X} + {\color{dodgerblue}{t_{\alpha/2}}} \cdot \frac{{\color{tomato}{s}}}{\sqrt{n}}$.
+- Use the formula $\displaystyle \overline{X} - {\color{#005FCC}{t_{\alpha/2}}} \cdot \frac{{\color{#C62828}{s}}}{\sqrt{n}} < \mu < \overline{X} + {\color{#005FCC}{t_{\alpha/2}}} \cdot \frac{{\color{#C62828}{s}}}{\sqrt{n}}$.
 
   - Use the `qt()` function in R to find the value of $t_{\alpha/2}$, or
   - Use a [$t$-distribution table](https://www.sjsu.edu/faculty/gerstman/StatPrimer/t-table.pdf) to estimate values for $t_{\alpha/2}$.
@@ -1128,11 +1128,11 @@ $$E(\overline{X}-\overline{Y}) = \mu_1-\mu_2 \qquad \mbox{and} \qquad \mbox{Var}
 Let $X_1, X_2, \ldots , X_{n_1}$ be independent and identically distributed (i.i.d.) random variables picked from $X \sim N(\mu_1, \sigma_1^2)$ and let $Y_1, Y_2, \ldots , Y_{n_2}$ be i.i.d. random variables picked from $Y \sim N(\mu_2, \sigma_1^2)$. An approximate confidence interval for the difference in means $\mu_1 - \mu_2$ is given by:
 
 
-$${\large \boxed{ {\color{mediumseagreen}{(\overline{X} - \overline{Y})}} -  {\color{tomato}{t_{\alpha/2}}} \cdot  {\color{dodgerblue}{\sqrt{\frac{s_1^2}{n_1} +  \frac{s_2^2}{n_2}}}} < \mu_1 - \mu_2 < {\color{mediumseagreen}{(\overline{X} - \overline{Y})}} +  {\color{tomato}{t_{\alpha/2}}} \cdot  {\color{dodgerblue}{\sqrt{\frac{s_1^2}{n_1} +  \frac{s_2^2}{n_2}}}}}}. $$
+$${\large \boxed{ {\color{#18794E}{(\overline{X} - \overline{Y})}} -  {\color{#C62828}{t_{\alpha/2}}} \cdot  {\color{#005FCC}{\sqrt{\frac{s_1^2}{n_1} +  \frac{s_2^2}{n_2}}}} < \mu_1 - \mu_2 < {\color{#18794E}{(\overline{X} - \overline{Y})}} +  {\color{#C62828}{t_{\alpha/2}}} \cdot  {\color{#005FCC}{\sqrt{\frac{s_1^2}{n_1} +  \frac{s_2^2}{n_2}}}}}}. $$
 
-- <span style="color:mediumseagreen">Use $\bar{x} - \bar{y}$ as the point estimate for $\mu_1 - \mu_2$.</span>
-- <span style="color:dodgerblue">Approximate the standard error using $s_1$ and $s_2$ in place of unknown standard deviations $\sigma_1$ and $\sigma_2$.</span>
-- <span style="color:tomato">The area under the $t$-distribution with $df$ degrees of freedom between $\pm t_{\alpha/2}$ is equal to the confidence level.</span>
+- <span style="color:#18794E">Use $\bar{x} - \bar{y}$ as the point estimate for $\mu_1 - \mu_2$.</span>
+- <span style="color:#005FCC">Approximate the standard error using $s_1$ and $s_2$ in place of unknown standard deviations $\sigma_1$ and $\sigma_2$.</span>
+- <span style="color:#C62828">The area under the $t$-distribution with $df$ degrees of freedom between $\pm t_{\alpha/2}$ is equal to the confidence level.</span>
   - Informally, we can use the smaller of $n_1-1$ and $n_2-1$ as the degrees of freedom.
   - Many R functions use the more accurate *Welch's approximation* for the degrees of freedom,
   
@@ -1194,7 +1194,7 @@ tapply(storms$wind, storms$month, mean)
 
 Notice September (9) and October (10) are the two months with the highest mean wind speeds of $54.56$ knots and $51.58$ knots, respectively. The two means are close, and we only have a subset of population data. Is the observed difference in sample means greater than the margin of error we can expect due to the uncertainty of sampling? We can use a confidence interval to answer this question!
 
-> <span style="color:dodgerblue">Give a 95% confidence interval to estimate the difference in the mean wind speed of storms in September compared to October?</span>
+> <span style="color:#005FCC">Give a 95% confidence interval to estimate the difference in the mean wind speed of storms in September compared to October?</span>
 
 
 ## Subsetting into Two Independent Samples
@@ -1408,7 +1408,7 @@ t.test(?? ~ ??, data = ??, conf.level = ??)$conf.int
 ---
 
 
-The variable `month` in the original sample `storms` has observations from **10 different months**. If you try running the command `t.test(wind ~ month, data = storms, conf.level = 0.95)$conf.int` you will receive an error since the categorical variable `month` has more than two classes. <span style="color:dodgerblue">**The categorical variable used to split the data must have exactly 2 different classes**</span>. In solving [Question 15] we avoided this error by: 
+The variable `month` in the original sample `storms` has observations from **10 different months**. If you try running the command `t.test(wind ~ month, data = storms, conf.level = 0.95)$conf.int` you will receive an error since the categorical variable `month` has more than two classes. <span style="color:#005FCC">**The categorical variable used to split the data must have exactly 2 different classes**</span>. In solving [Question 15] we avoided this error by: 
 
 - First creating the `pooled` sample that included only two months, September and October.
 - Then using `t.test()` with the `pooled` sample instead of the full `storms` data set.

@@ -60,10 +60,10 @@ We have discussed [Steps 1 and 2](21-Intro-Hypothesis-Tests.qmd) and used [resam
 
 ---
 
-The <span style="color:dodgerblue">**significance level**</span> of a test, denoted ${\color{dodgerblue}{\alpha}}$, is the value **we choose** that is used to **determine whether the p-value is small enough** to claim the result is statistically significant and reject $H_0$.
+The <span style="color:#005FCC">**significance level**</span> of a test, denoted ${\color{#005FCC}{\alpha}}$, is the value **we choose** that is used to **determine whether the p-value is small enough** to claim the result is statistically significant and reject $H_0$.
 
-- <span style="color:mediumseagreen">If p-value $\leq \alpha$, we reject $H_0$.</span>
-- <span style="color:tomato">If p-value $> \alpha$, we do not reject $H_0$.</span>
+- <span style="color:#18794E">If p-value $\leq \alpha$, we reject $H_0$.</span>
+- <span style="color:#C62828">If p-value $> \alpha$, we do not reject $H_0$.</span>
 
 Generally speaking, $H_0$ is a claim we currently accept as true. $H_a$ is some new and interesting result that if true would contradict the currently accepted belief in $H_0$. We typically require compelling evidence, beyond a "reasonable doubt", to reject the currently accepted claim in $H_0$ in favor of a new and competing claim in $H_a$. 
 
@@ -81,12 +81,12 @@ The significance level is not something we compute. We choose the significance l
 
 There are two possible results with hypothesis tests:
 
-- If <span style="color:mediumseagreen">p-value $\leq \alpha$</span>, the test is <span style="color:mediumseagreen">statistically significant</span>.
+- If <span style="color:#18794E">p-value $\leq \alpha$</span>, the test is <span style="color:#18794E">statistically significant</span>.
 
   - There is strong enough evidence to reject $H_0$.
   - And thus, we accept the competing claim  in $H_a$.
 
-- If <span style="color:tomato">p-value $> \alpha$</span>, the test is <span style="color:tomato">not statistically significant</span> and there is not sufficient evidence to reject $H_0$:
+- If <span style="color:#C62828">p-value $> \alpha$</span>, the test is <span style="color:#C62828">not statistically significant</span> and there is not sufficient evidence to reject $H_0$:
 
   - We fail to reject $H_0$ (which is different from accepting $H_0$).
   - The test is inconclusive regarding the claims in $H_0$ and $H_a$.
@@ -246,7 +246,7 @@ Summarize the result of the test to a general audience if a 5% significance leve
 
 ---
 
-Let $X$ be a binomial random variable and let <span style="color:tomato">$p_0$ denote the value of $p$ claimed in $H_0$</span>. If we observe $X=x$ successes out of a sample of $n$ independent and identical trials, then we can find the p-value using the  <span style="color:dodgerblue">**binomial null distribution**</span> ${\color{dodgerblue}{X \sim \mbox{Binom}(n, {\color{tomato}{p_0}})}}$.
+Let $X$ be a binomial random variable and let <span style="color:#C62828">$p_0$ denote the value of $p$ claimed in $H_0$</span>. If we observe $X=x$ successes out of a sample of $n$ independent and identical trials, then we can find the p-value using the  <span style="color:#005FCC">**binomial null distribution**</span> ${\color{#005FCC}{X \sim \mbox{Binom}(n, {\color{#C62828}{p_0}})}}$.
 
 
 # Test for a Single Mean: Known $\sigma^2$
@@ -361,12 +361,12 @@ Shade area(s) under the graph of a null distribution corresponding to the p-valu
 
 ---
 
-Suppose a random sample size $n$ is picked from a population with known population variance $\sigma^2$ but unknown mean $\mu$. If we are doing a hypothesis test on a single mean with null claim ${\color{tomato}{H_0: \mu = \mu_0}}$, then as long as the population is symmetric or the sample size is large enough $(n \geq 30)$, we can use the Central Limit Theorem for means to:
+Suppose a random sample size $n$ is picked from a population with known population variance $\sigma^2$ but unknown mean $\mu$. If we are doing a hypothesis test on a single mean with null claim ${\color{#C62828}{H_0: \mu = \mu_0}}$, then as long as the population is symmetric or the sample size is large enough $(n \geq 30)$, we can use the Central Limit Theorem for means to:
 
-- Model the **null distribution** with the sampling distribution ${\color{dodgerblue}{\overline{X} \sim N \left( {\color{tomato}{\mu_0}}, \frac{\sigma}{\sqrt{n}} \right)}}$.
+- Model the **null distribution** with the sampling distribution ${\color{#005FCC}{\overline{X} \sim N \left( {\color{#C62828}{\mu_0}}, \frac{\sigma}{\sqrt{n}} \right)}}$.
 - Calculate the **standardized test statistic** which is the $z$-score of the sample mean:
 
-$${\color{dodgerblue}{z = \frac{\mbox{sample stat}- {\color{tomato}{\mbox{null claim}}}}{\mbox{SE}(\overline{X})} = \dfrac{\bar{x} - {\color{tomato}{\mu_0}}}{\frac{\sigma}{\sqrt{n}}}}}.$$
+$${\color{#005FCC}{z = \frac{\mbox{sample stat}- {\color{#C62828}{\mbox{null claim}}}}{\mbox{SE}(\overline{X})} = \dfrac{\bar{x} - {\color{#C62828}{\mu_0}}}{\frac{\sigma}{\sqrt{n}}}}}.$$
 
 
 # Test for a Single Mean: Unknown $\sigma^2$
@@ -505,11 +505,11 @@ If a 5% significance level is chosen, summarize the result in practical terms.
 
 Suppose a random sample size $n$ is picked from a population with unknown population mean and variance. If we are doing a hypothesis test on a single mean with null claim $H_0: \mu = \mu_0$, then as long as the population is symmetric or the sample size is large enough $(n \geq 30)$:
 
-- The **standardized test statistic** is called the <span style="color:dodgerblue">**t-test statistic**</span>:
+- The **standardized test statistic** is called the <span style="color:#005FCC">**t-test statistic**</span>:
 
-$${\large \boxed{{\color{dodgerblue}{{\color{tomato}{t}} = \frac{\mbox{sample stat}-\mbox{null claim}}{\mbox{SE}(\overline{X})} = \dfrac{\bar{x} - \mu_0}{\frac{{\color{tomato}{s}}}{\sqrt{n}}}}}}}.$$
+$${\large \boxed{{\color{#005FCC}{{\color{#C62828}{t}} = \frac{\mbox{sample stat}-\mbox{null claim}}{\mbox{SE}(\overline{X})} = \dfrac{\bar{x} - \mu_0}{\frac{{\color{#C62828}{s}}}{\sqrt{n}}}}}}}.$$
 
-- The **null distribution** is the distribution of t-test statistics that we model using a <span style="color:dodgerblue">**$t$-distribution**</span> with <span style="color:dodgerblue">**$n-1$ degrees of freedom**</span>.
+- The **null distribution** is the distribution of t-test statistics that we model using a <span style="color:#005FCC">**$t$-distribution**</span> with <span style="color:#005FCC">**$n-1$ degrees of freedom**</span>.
 
 
 In R, we can use the command `t.test(x, mu = [null], alt = [direction])`.
@@ -595,7 +595,7 @@ If we are performing a two-tailed hypothesis test using a significance level $\a
 We can adjust the statements above for a hypothesis test performed at other significance levels. For example, if we are conducting a two-tailed test at a 1% significance level, we can use 99% confidence interval instead of calculating a p-value.
 
 ::: {.callout-caution}
-Confidence intervals include the middle 95% of samples by excluding the most extreme values in both tails, each with area $\frac{\alpha}{2}$. If we are performing a one-tailed test, then we only focus on area in one tail of the null distribution and if the area in one tail is less than or equal to $\alpha$.  Thus, <span style="color:tomato">**we cannot interpret confidence intervals in the same fashion for one-tailed tests.**</span>
+Confidence intervals include the middle 95% of samples by excluding the most extreme values in both tails, each with area $\frac{\alpha}{2}$. If we are performing a one-tailed test, then we only focus on area in one tail of the null distribution and if the area in one tail is less than or equal to $\alpha$.  Thus, <span style="color:#C62828">**we cannot interpret confidence intervals in the same fashion for one-tailed tests.**</span>
 :::
 
 
@@ -605,30 +605,30 @@ Confidence intervals include the middle 95% of samples by excluding the most ext
 ---
 
 
-1. State the <span style="color:dodgerblue">**hypotheses**</span> and identify (from the alternative claim in $H_a$) if it is a one or two-tailed test.
+1. State the <span style="color:#005FCC">**hypotheses**</span> and identify (from the alternative claim in $H_a$) if it is a one or two-tailed test.
   
     - $H_0$ is the "boring" claim. Express using an equal sign $=$.
     - $H_a$ is the claim we want to show is likely true. Use inequality sign ($>$, $<$, or $\ne$).
     - State both $H_0$ and $H_a$ in terms of population parameters such as $\mu$ and $p$.
 
-2. Compute the <span style="color:dodgerblue">**test statistic**</span>.
+2. Compute the <span style="color:#005FCC">**test statistic**</span>.
 
     - If the observed sample contradicts the null claim, the result is significant.
     - A standardized test statistic measures how many SE's the observed stat is from the null claim.
     - A standardized test statistic with a large absolute value is supporting evidence to reject $H_0$.
 
-3. Using the null distribution, compute the <span style="color:dodgerblue">**p-value**</span>. The p-value is the probability of getting a sample with a test statistic as or more extreme than the observed sample assuming $H_0$ is true.
+3. Using the null distribution, compute the <span style="color:#005FCC">**p-value**</span>. The p-value is the probability of getting a sample with a test statistic as or more extreme than the observed sample assuming $H_0$ is true.
 
     - The p-value is the area in one or both tails beyond the test statistic.
     - The p-value is a probability, so we have $0 < \mbox{p-value} < 1$.
     - The smaller the p-value, the stronger the evidence to reject $H_0$.
 
-4. Based on the <span style="color:dodgerblue">**significance level**</span>, $\alpha$, make a decision to reject or not reject the null hypothesis
+4. Based on the <span style="color:#005FCC">**significance level**</span>, $\alpha$, make a decision to reject or not reject the null hypothesis
 
     - If p-value $\leq \alpha$, we reject $H_0$.
     - If p-value $> \alpha$, we do not reject $H_0$.
 
-5.  <span style="color:dodgerblue">**Summarize the results**</span> in practical terms, **in the context of the example**.
+5.  <span style="color:#005FCC">**Summarize the results**</span> in practical terms, **in the context of the example**.
 
     - If we reject $H_0$, this means there is enough evidence to support the claim in $H_a$.
     - If we do not reject $H_0$, this means there is not evidence to reject $H_0$ nor support $H_a$. The test is inconclusive.
@@ -653,10 +653,10 @@ library(ggplot2)
 
 If we are performing a hypothesis test on a single mean for a population whose variance is known, then we can either use:
 
-- The null distribution is ${\color{dodgerblue}{\overline{X} \sim N \left( \mu_0, \frac{\sigma}{\sqrt{n}} \right)}}$ with test statistic is $\bar{x}$, or
+- The null distribution is ${\color{#005FCC}{\overline{X} \sim N \left( \mu_0, \frac{\sigma}{\sqrt{n}} \right)}}$ with test statistic is $\bar{x}$, or
 - The standardized normal distribution $Z \sim N(0,1)$ with standardized test statistic 
 
-$${\color{dodgerblue}{z =  \dfrac{\bar{x} - \mu_0}{\frac{\sigma}{\sqrt{n}}}}}.$$
+$${\color{#005FCC}{z =  \dfrac{\bar{x} - \mu_0}{\frac{\sigma}{\sqrt{n}}}}}.$$
 
 
 - In the code cell below, enter values for the mean and standard error of the null distribution as well as the test statistic.
@@ -790,9 +790,9 @@ ggplot(NULL, aes(c(xmin, xmax))) +
 
 ---
 
-If we are performing a hypothesis test on a single mean for a population whose variance is unknown, then we use <span style="color:dodgerblue">**$\mathbf{t_{n-1}}$, a $t$-distribution with $n-1$ degrees of freedoms**</span>, for the null distribution and have <span style="color:dodgerblue">**t-test statistic**</span>
+If we are performing a hypothesis test on a single mean for a population whose variance is unknown, then we use <span style="color:#005FCC">**$\mathbf{t_{n-1}}$, a $t$-distribution with $n-1$ degrees of freedoms**</span>, for the null distribution and have <span style="color:#005FCC">**t-test statistic**</span>
 
-$${\color{dodgerblue}{{\color{tomato}{t}} = \dfrac{\bar{x} - \mu_0}{\frac{{\color{tomato}{s}}}{\sqrt{n}}}}}.$$
+$${\color{#005FCC}{{\color{#C62828}{t}} = \dfrac{\bar{x} - \mu_0}{\frac{{\color{#C62828}{s}}}{\sqrt{n}}}}}.$$
 
 
 - In the code cell below, enter the value of the t-test statistic and the degrees of freedom.

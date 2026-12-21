@@ -74,6 +74,7 @@ format:
     theme: cosmo
 #    number-depth: 1
     number-sections: false
+    css: styles.css
 #  pdf:
 #    documentclass: scrreprt
 #    number-sections: false

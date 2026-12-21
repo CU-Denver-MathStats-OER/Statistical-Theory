@@ -30,7 +30,7 @@ Additional Reading:
 
 ---
 
-<span style="color:dodgerblue">**Exploratory data analysis**</span>, or <span style="color:dodgerblue">**EDA**</span> for short, can be thought of as a cycle:
+<span style="color:#005FCC">**Exploratory data analysis**</span>, or <span style="color:#005FCC">**EDA**</span> for short, can be thought of as a cycle:
 
 - Generate questions about our data.
 - Search for answers by visualizing, transforming, and modeling our data.
@@ -43,7 +43,7 @@ The main goal of EDA is to develop an understanding of your data. When we ask a 
 
 ---
 
-The `dplyr` package is perhaps one of the most useful R packages for <span style="color:dodgerblue">**data wrangling**</span> and EDA. Data wrangling is generally the cleaning, reorganizing, and transforming data so it can be more easily analyzed. `dplyr` also contains data sets that we can use to practice our wrangling and visualization skills. In this lab, we will work with the data set called `storms`.
+The `dplyr` package is perhaps one of the most useful R packages for <span style="color:#005FCC">**data wrangling**</span> and EDA. Data wrangling is generally the cleaning, reorganizing, and transforming data so it can be more easily analyzed. `dplyr` also contains data sets that we can use to practice our wrangling and visualization skills. In this lab, we will work with the data set called `storms`.
 
 - See [official dplyr documentation](https://dplyr.tidyverse.org/articles/dplyr.html){target="_blank"} for a comprehensive tutorial.
 - **Run the code cell below to load the `dplyr` package.**
@@ -77,19 +77,19 @@ help(package = "dplyr")
 
 ---
 
-<span style="color:dodgerblue">**Data frames**</span> are two-dimensional data objects and are the **fundamental** data structure used by most of R's libraries of functions and data sets.
+<span style="color:#005FCC">**Data frames**</span> are two-dimensional data objects and are the **fundamental** data structure used by most of R's libraries of functions and data sets.
 
--   Tabular data is <span style="color:dodgerblue">**tidy**</span> if each row corresponds to a different observation and each column corresponds to a different variable.
+-   Tabular data is <span style="color:#005FCC">**tidy**</span> if each row corresponds to a different observation and each column corresponds to a different variable.
 
-Each column of a data frame is a <span style="color:dodgerblue">**variable**</span> (stored as a **vector**) of possibly different data types.
+Each column of a data frame is a <span style="color:#005FCC">**variable**</span> (stored as a **vector**) of possibly different data types.
 
-- If a variable is measured or counted by a number, it is called a <span style="color:dodgerblue">**quantitative**</span> or <span style="color:dodgerblue">**numerical**</span> variable.
-  - Quantitative variables may be <span style="color:dodgerblue">**discrete**</span> (integers) or <span style="color:dodgerblue">**continuous**</span> (decimals).
-- If a variable groups observations into different categories or rankings, it is a <span style="color:dodgerblue">**qualitative**</span> or <span style="color:dodgerblue">**categorical**</span> variable.
-  - The different categories of a qualitative variable are called <span style="color:dodgerblue">**levels**</span> or <span style="color:dodgerblue">**classes**</span>.
+- If a variable is measured or counted by a number, it is called a <span style="color:#005FCC">**quantitative**</span> or <span style="color:#005FCC">**numerical**</span> variable.
+  - Quantitative variables may be <span style="color:#005FCC">**discrete**</span> (integers) or <span style="color:#005FCC">**continuous**</span> (decimals).
+- If a variable groups observations into different categories or rankings, it is a <span style="color:#005FCC">**qualitative**</span> or <span style="color:#005FCC">**categorical**</span> variable.
+  - The different categories of a qualitative variable are called <span style="color:#005FCC">**levels**</span> or <span style="color:#005FCC">**classes**</span>.
     - Levels are typically labeled with descriptive character strings or integers.
     - Levels may or may not have an ordering.
-  - An <span style="color:dodgerblue">**ordinal variable**</span> is when the levels of a categorical variable do have a specified order.
+  - An <span style="color:#005FCC">**ordinal variable**</span> is when the levels of a categorical variable do have a specified order.
 
 # Exploring Our Data
 
@@ -103,7 +103,7 @@ Below are some common functions used to get a first introduction to our data:
 -   `head(df)` view first 6 rows in data frame.
 -   `tail(df)` view last 6 rows in data frame.
 -   `View(df)` to view the full data frame.
-  - <span style="color:tomato">It typically is not recommended to include a `View()` command in your work</span> since that opens the entire data set.
+  - <span style="color:#C62828">It typically is not recommended to include a `View()` command in your work</span> since that opens the entire data set.
   - The goal of EDA is to provide nice summaries of a data set so we do not need to look at all the raw data!
 
 
@@ -119,7 +119,7 @@ Let's get to know the `storms` data set. Using some (or all) of the commands abo
   - Which categorical variables have a ranking? Which do not?
 - Hint: Avoid using the `View()` function. Instead, use `head()` or `tail()` if you want to get a sense of what the raw data looks like.
   
-<span style="color:dodgerblue">**Experiment with some of the functions in the code cell below to answer the questions. Then type your answer in the space below.**</span>
+<span style="color:#005FCC">**Experiment with some of the functions in the code cell below to answer the questions. Then type your answer in the space below.**</span>
 
 
 ```{r}
@@ -163,12 +163,12 @@ What additional information would you like to know about the `storms` data set t
 
 R has 6 basic [data types](https://cran.r-project.org/doc/manuals/r-release/R-lang.html#Basic-types){target="_blank"}:
 
-1.  <span style="color:dodgerblue">**character**</span>: collections of characters. E.g., `"a"`, `"hello world!"`
-2.  <span style="color:dodgerblue">**double**</span>: decimal numbers. e.g., `1.2`, `1.0`
-3.  <span style="color:dodgerblue">**integer**</span>: whole numbers. In R, you must add `L` to the end of a number to specify it as an integer. E.g., `1L` is an integer but `1` is a double.
-4.  <span style="color:dodgerblue">**logical**</span>: Boolean values, `TRUE` and `FALSE`
-5.  <span style="color:dodgerblue">**complex**</span>: complex numbers. E.g., `1+3i`
-6.  <span style="color:dodgerblue">**raw**</span>: a type to hold raw bytes.
+1.  <span style="color:#005FCC">**character**</span>: collections of characters. E.g., `"a"`, `"hello world!"`
+2.  <span style="color:#005FCC">**double**</span>: decimal numbers. e.g., `1.2`, `1.0`
+3.  <span style="color:#005FCC">**integer**</span>: whole numbers. In R, you must add `L` to the end of a number to specify it as an integer. E.g., `1L` is an integer but `1` is a double.
+4.  <span style="color:#005FCC">**logical**</span>: Boolean values, `TRUE` and `FALSE`
+5.  <span style="color:#005FCC">**complex**</span>: complex numbers. E.g., `1+3i`
+6.  <span style="color:#005FCC">**raw**</span>: a type to hold raw bytes.
 
 See the Appendix for an [Fundamentals of Working with Data](Intro-to-Vectors-Dataframes.qmd) for more information.
 
@@ -195,7 +195,7 @@ typeof(storms$name)
 
 ---
 
-In the command `typeof(storms$status)`, notice we refer to just the `status` variable of the `storms` data frame. <span style="color:dodgerblue">**A variable from a data frame may be extracted using `$` and then specifying the name of the desired variable**.</span>
+In the command `typeof(storms$status)`, notice we refer to just the `status` variable of the `storms` data frame. <span style="color:#005FCC">**A variable from a data frame may be extracted using `$` and then specifying the name of the desired variable**.</span>
 
 - First indicate the name of the data frame, `storms`.
 - Followed by a dollar sign `$`.
@@ -217,7 +217,7 @@ is.vector(storms$wind)  # status is a vector
 -   The `is.numeric(x)` function tests whether or not an object `x` is numeric.
 -   The `is.character(x)` function tests whether `x` is a character or not.
 -   The `is.factor(x)` function tests whether `x` is a factor or not.
-  - <span style="color:dodgerblue">**Note: Categorical data is typically stored as a `factor` in R.**</span>
+  - <span style="color:#005FCC">**Note: Categorical data is typically stored as a `factor` in R.**</span>
 
 
 ```{r}
@@ -274,7 +274,7 @@ summary(storms$category)
 ```
 
 
-The summary of `category` computes statistics such as mean and median. <span style="color:dodgerblue">**Typically with categorical data, we prefer to count how many observations are in each class of the variable.**</span>
+The summary of `category` computes statistics such as mean and median. <span style="color:#005FCC">**Typically with categorical data, we prefer to count how many observations are in each class of the variable.**</span>
 
 - In the code cell below, we convert `category` to a factor, and then observe the resulting summary.
 
@@ -295,7 +295,7 @@ Notice in the code cell above, we replace the original integers in the `category
 
 - To store a data structure in the computer's memory we must assign it a name.
   - In this case, we choose to give the variable the same name, an therefore overwrite the original `category` column.
-- <span style="color:dodgerblue">**Data structures can be stored using the assignment operator `<-`.**</span>
+- <span style="color:#005FCC">**Data structures can be stored using the assignment operator `<-`.**</span>
 
 
 

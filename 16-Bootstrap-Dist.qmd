@@ -29,13 +29,13 @@ output:
 
 Rarely, we have access to data from the entire population of interest, in which case we are able to calculate the actual value(s) of population parameter(s). We can generate a sampling distribution by simulating the selection of many different random samples from the population data, and we can compute the standard error of the sampling distribution to measure how much uncertainty we can expect due to the randomness of sampling. If we have access to data from the entire population, there is no need for statistics to estimate parameters since we know the values of the parameters! Recall the distinction and connection and between parameters and statistics:
 
-- A <span style="color:dodgerblue">**parameter**</span> is a characteristic of a population (which may be a probability distribution).
+- A <span style="color:#005FCC">**parameter**</span> is a characteristic of a population (which may be a probability distribution).
   - The values of population parameters are unknown, but their values are fixed and not random.
-- A <span style="color:dodgerblue">**statistic**</span> is a characteristic of a sample that we can use to approximate a parameter.
+- A <span style="color:#005FCC">**statistic**</span> is a characteristic of a sample that we can use to approximate a parameter.
   - Statistics are not fixed values. They will vary due to the randomness of sampling.
 - Recall we use different notation for parameters and statistics.
   - We typically use $\theta$ to denote a generic population parameter.
-  - We use <span style="color:dodgerblue">**hat notation**</span>, $\color{dodgerblue}{\hat{\theta}}$, to denote estimators of $\theta$.
+  - We use <span style="color:#005FCC">**hat notation**</span>, $\color{#005FCC}{\hat{\theta}}$, to denote estimators of $\theta$.
 
 In some situations, we have a known probability distribution that we can use to build a model and make predictions. For example, characteristics such as height ([normal](08-Common-Continuous-Distributions.qmd#sec-append-normal)), time between successive events ([exponential](08-Common-Continuous-Distributions.qmd#sec-append-exp)), and counting the number of times an event occurs over an interval of time all behave predictably ([Poisson](07-Common-Discrete-RandVar.qmd#sec-append-pois)). We can pick random sample and use point estimators such as [MLE](13-Estimation-MLE.qmd) and [MoM](14-Estimation-MOM.qmd) to estimate unknown population parameters. *What happens if the data does not follow a known distribution?*
 
@@ -48,7 +48,7 @@ Suppose we would like to estimate the value of a parameter for a population abou
 
 In any of these cases, how certain can/should we be in our estimate? In practice, we do not repeatedly pick 1000's of random samples from the population. That is likely impractical, expensive, and time consuming. We have only collected data from a single random sample.
 
-> <span style="color:dodgerblue">**How can we account for the uncertainty in our estimate if we only have one random sample?**</span>
+> <span style="color:#005FCC">**How can we account for the uncertainty in our estimate if we only have one random sample?**</span>
 
 
 ## Question 1
@@ -130,7 +130,7 @@ The code cell below displays the distribution of mandible lengths separately for
 #| eval: true
 # side by side box plots
 plot(Length ~ Sex, data = jackal, 
-     col = c("dodgerblue", "mediumseagreen"),
+     col = c("#005FCC", "#18794E"),
      main = "Mandible Length of Golden Jackals",
      ylab = "Length (in mm)")  
 ```
@@ -185,7 +185,7 @@ How much confidence do you have in your estimate in [Question 2]? Any suggestion
 
 ---
 
-A <span style="color:dodgerblue">**statistical question**</span> is one that can be answered by collecting data and where there will be variability in that data.
+A <span style="color:#005FCC">**statistical question**</span> is one that can be answered by collecting data and where there will be variability in that data.
 
 > Based on a random sample of $n=20$ adult golden jackals, what is the mean mandible length of all adult golden jackals?
 
@@ -205,16 +205,16 @@ A <span style="color:dodgerblue">**statistical question**</span> is one that can
 
 ---
 
-We have explored the <span style="color:dodgerblue">**sampling distributions**</span> of [sample means](10-Sampling-Dist-Mean.qmd), [proportions](11-Sampling-Dist-Prop.qmd), [medians, variances](12-Sampling-Dist-Other.qmd) and other [estimators](15-Properties-Estimators.qmd) as a tool to assess the variability in those statistics and measure the level of uncertainty or precision in the estimate we obtain from the sample. In particular, the variance of a sampling distribution or the <span style="color:dodgerblue">**standard error**</span> (which is the square root of the variance of a sampling distribution) are commonly used to assess the variability in sample statistics.
+We have explored the <span style="color:#005FCC">**sampling distributions**</span> of [sample means](10-Sampling-Dist-Mean.qmd), [proportions](11-Sampling-Dist-Prop.qmd), [medians, variances](12-Sampling-Dist-Other.qmd) and other [estimators](15-Properties-Estimators.qmd) as a tool to assess the variability in those statistics and measure the level of uncertainty or precision in the estimate we obtain from the sample. In particular, the variance of a sampling distribution or the <span style="color:#005FCC">**standard error**</span> (which is the square root of the variance of a sampling distribution) are commonly used to assess the variability in sample statistics.
 
-In the case of the mean mandible length of all golden jackals, we have collected one sample of $n=20$ adult golden jackals. We do not have access to data from the entire population, so we cannot construct a sampling distribution by picking many different random samples each size $n=20$. Collecting unbiased samples can be quite expensive, time-consuming, and logistically difficult.  <span style="color:tomato">**If we only have one sample and know very little about the population, how can we generate a sampling distribution from this limited information?**</span>
+In the case of the mean mandible length of all golden jackals, we have collected one sample of $n=20$ adult golden jackals. We do not have access to data from the entire population, so we cannot construct a sampling distribution by picking many different random samples each size $n=20$. Collecting unbiased samples can be quite expensive, time-consuming, and logistically difficult.  <span style="color:#C62828">**If we only have one sample and know very little about the population, how can we generate a sampling distribution from this limited information?**</span>
 
 
 ## Bootstrap Distributions
 
 ---
 
-<span style="color:dodgerblue">**Bootstrapping**</span> is the process of generating  many different random samples from one random sample to obtain an estimate for a population parameter. For each randomly selected resample, we calculate a statistic of interest. Then we construct a new distribution of bootstrap statistics that approximates a sampling distribution for some sample statistic (such as a mean, proportion, variance, and others).  We can use bootstrapping with any sample, even small ones. We can bootstrap any statistic. Thus, bootstrapping provides a robust method for performing statistical inference that we can adapt to many different situations in statistics and data science.
+<span style="color:#005FCC">**Bootstrapping**</span> is the process of generating  many different random samples from one random sample to obtain an estimate for a population parameter. For each randomly selected resample, we calculate a statistic of interest. Then we construct a new distribution of bootstrap statistics that approximates a sampling distribution for some sample statistic (such as a mean, proportion, variance, and others).  We can use bootstrapping with any sample, even small ones. We can bootstrap any statistic. Thus, bootstrapping provides a robust method for performing statistical inference that we can adapt to many different situations in statistics and data science.
 
 ### A Bootstrapping Algorithm
 
@@ -222,11 +222,11 @@ In the case of the mean mandible length of all golden jackals, we have collected
 
 Given an original sample of size $n$ from a population:
 
-1.  Draw a <span style="color:dodgerblue">**bootstrap resample**</span> of the same size, $n$, with replacement from the original sample.
+1.  Draw a <span style="color:#005FCC">**bootstrap resample**</span> of the same size, $n$, with replacement from the original sample.
 2.  Compute the relevant statistic (mean, proportion, max, variance, etc) of that sample.
 3.  Repeat this many times (say $100,\!000$ times).
 
--   A distribution of statistics from the bootstrap samples is called a <span style="color:dodgerblue">**bootstrap distribution**</span>.
+-   A distribution of statistics from the bootstrap samples is called a <span style="color:#005FCC">**bootstrap distribution**</span>.
 -   A bootstrap distribution gives an *approximation* for the sampling distribution.
 -   We can inspect the center, spread and shape of the bootstrap distribution and do statistical inference.
 
@@ -342,7 +342,7 @@ How many possible bootstrap resamples can be constructed from an original sample
 
 ---
 
-<span style="color:dodgerblue">**Monte Carlo methods**</span> are computational algorithms that rely on repeated random sampling. A bootstrap distribution is one example of a Monte Carlo method. A bootstrap distribution theoretically would contain the sample statistics from *all possible bootstrap resamples*. If we pick an initial sample size $n$, then there exists a total of $n^n$ possible bootstrap resamples. In the case of $n=20$, we have $20^{20} \approx 1.049 \times 10^{26}$ possible resamples. If we ignore the ordering in which we pick the sample, when $n=20$, we have a total of $68,\!923,\!264,\!410$ (almost 69 billion!) distinct bootstrap resamples.
+<span style="color:#005FCC">**Monte Carlo methods**</span> are computational algorithms that rely on repeated random sampling. A bootstrap distribution is one example of a Monte Carlo method. A bootstrap distribution theoretically would contain the sample statistics from *all possible bootstrap resamples*. If we pick an initial sample size $n$, then there exists a total of $n^n$ possible bootstrap resamples. In the case of $n=20$, we have $20^{20} \approx 1.049 \times 10^{26}$ possible resamples. If we ignore the ordering in which we pick the sample, when $n=20$, we have a total of $68,\!923,\!264,\!410$ (almost 69 billion!) distinct bootstrap resamples.
 
 For small samples, we could write out all possible bootstrap resamples. For larger values of $n$ (and we see $n=20$ is already extremely large), it is really not practical or feasible to generate all possible bootstrap resamples while avoiding duplicates. Instead, we use Monte Carlo methods to repeatedly pick random samples that we use to approximate a sampling distribution. The Monte Carlo method of generating many (but necessarily all) bootstrap resamples introduces additional uncertainty and variability into the analysis. The more bootstrap resamples we choose, the less uncertainty we have.
 
@@ -399,9 +399,9 @@ mean(temp.samp)  # mean of bootstrap resample
 
 In the code cell below, we repeat steps 1 and 2 over and over again. The sample means we calculate from each bootstrap resample are stored in a vector named `boot.dist`. Run the code cell below to generate a bootstrap distribution for the sample mean.
 
-- A <span style="color:tomato">solid red line</span> marks the location of the <span style="color:tomato">sample mean from the original sample</span>.
-- A <span style="color:dodgerblue">dashed blue line</span> marks the location of the <span style="color:dodgerblue">mean of the bootstrap distribution</span>.
-- A <span style="color:mediumseagreen">solid green line</span> marks the location of <span style="color:mediumseagreen">another published estimate for the population mean</span>^[Ali Louei Monfared, "Macro-Anatomical Investigation of the Skull of Golden Jackal (Canis aureus) and its Clinical Application during Regional Anesthesia",  *Global Veterinaria* 10 (5): 547-550, 2013.].
+- A <span style="color:#C62828">solid red line</span> marks the location of the <span style="color:#C62828">sample mean from the original sample</span>.
+- A <span style="color:#005FCC">dashed blue line</span> marks the location of the <span style="color:#005FCC">mean of the bootstrap distribution</span>.
+- A <span style="color:#18794E">solid green line</span> marks the location of <span style="color:#18794E">another published estimate for the population mean</span>^[Ali Louei Monfared, "Macro-Anatomical Investigation of the Skull of Golden Jackal (Canis aureus) and its Clinical Application during Regional Anesthesia",  *Global Veterinaria* 10 (5): 547-550, 2013.].
 
 
 ```{r}
@@ -433,7 +433,7 @@ abline(v = mean(jaw.sample), col = "firebrick2", lwd = 2, lty = 1)
 abline(v = mean(boot.dist), col = "blue", lwd = 2, lty = 2)
 
 # green line at the population mean, 112 mm
-abline(v = 112, col = "mediumseagreen", lwd = 2, lty = 1)
+abline(v = 112, col = "#18794E", lwd = 2, lty = 1)
 ```
 
 ## Question 6
@@ -461,17 +461,17 @@ What are the mean and standard error of the bootstrap distribution? Use the code
 
 ---
 
-Recall if ${\color{tomato}{\widehat{\theta}}}$ is an <span style="color:tomato">estimator</span> for the <span style="color:mediumseagreen">parameter</span> ${\color{mediumseagreen}{\theta}}$, then we define the <span style="color:dodgerblue">**bias**</span> of an estimator as
+Recall if ${\color{#C62828}{\widehat{\theta}}}$ is an <span style="color:#C62828">estimator</span> for the <span style="color:#18794E">parameter</span> ${\color{#18794E}{\theta}}$, then we define the <span style="color:#005FCC">**bias**</span> of an estimator as
 
-$${\large \color{dodgerblue}{ \boxed{\mbox{Bias}(\widehat{\theta}) = {\color{tomato}{E \left( \widehat{\theta} \right)}} - {\color{mediumseagreen}{\theta}}}.}}$$
+$${\large \color{#005FCC}{ \boxed{\mbox{Bias}(\widehat{\theta}) = {\color{#C62828}{E \left( \widehat{\theta} \right)}} - {\color{#18794E}{\theta}}}.}}$$
 
 **In the case of bootstrapping:**
 
-- We use the <span style="color:tomato">mean of the bootstrap distribution</span>, ${\color{tomato}{\overline{\theta^*}}}$, to approximate the expected value $E(\hat{\theta})$.
-- We use the <span style="color:mediumseagreen">statistic computed from the original sample</span>, ${\color{mediumseagreen}{\hat{\theta}}}$, in place of the unknown population parameter $\theta$.
-- We define the <span style="color:dodgerblue">**bootstrap estimate of bias**</span> as:
+- We use the <span style="color:#C62828">mean of the bootstrap distribution</span>, ${\color{#C62828}{\overline{\theta^*}}}$, to approximate the expected value $E(\hat{\theta})$.
+- We use the <span style="color:#18794E">statistic computed from the original sample</span>, ${\color{#18794E}{\hat{\theta}}}$, in place of the unknown population parameter $\theta$.
+- We define the <span style="color:#005FCC">**bootstrap estimate of bias**</span> as:
 
-$${\large \boxed{ {\color{dodgerblue}{ \widehat{\text{Bias}}_{\rm boot} ( \widehat{\theta} )}} = {\color{tomato}{\overline{\theta^{\ast}}}} - {\color{mediumseagreen}{\widehat{\theta}.}}}}$$
+$${\large \boxed{ {\color{#005FCC}{ \widehat{\text{Bias}}_{\rm boot} ( \widehat{\theta} )}} = {\color{#C62828}{\overline{\theta^{\ast}}}} - {\color{#18794E}{\widehat{\theta}.}}}}$$
 
 **For example, when estimating a population mean $\mu$, we use the original sample mean $\bar{x}$ as our point estimate.** The bootstrap estimate of bias is
 
@@ -642,7 +642,7 @@ Solution to part b:
 
 ---
 
-<span style="color:dodgerblue">**The Plug-in Principle:**</span> If something (such as a characteristic of a population) is unknown, substitute (plug-in) an estimate. For example, if we do not know the population mean $\mu$, the sample mean $\bar{x}$ is a nice, unbiased substitute. If a population standard deviation $\sigma$ is unknown, we can use substitute the sample standard deviation, $s$.
+<span style="color:#005FCC">**The Plug-in Principle:**</span> If something (such as a characteristic of a population) is unknown, substitute (plug-in) an estimate. For example, if we do not know the population mean $\mu$, the sample mean $\bar{x}$ is a nice, unbiased substitute. If a population standard deviation $\sigma$ is unknown, we can use substitute the sample standard deviation, $s$.
 
 - Bootstrapping is an extreme application of this principle.
 - We replace the entire population (not just one parameter) by the entire set of data from the sample.
@@ -657,7 +657,7 @@ Each bootstrap resample is picked from the same "population", the original sampl
 - Bootstrap distributions approximate sampling distributions, but their centers need not equal the unknown population parameter.
   - The mean of a bootstrap distribution is not generally used as the point estimate of the population parameter.
   - Instead, bootstrap distributions help us estimate the variability and bias of the original estimator.
-- For most common statistics, bootstrap distributions provide good estimates for the true <span style="color:dodgerblue">**spread**</span>, <span style="color:dodgerblue">**shape**</span>, and <span style="color:dodgerblue">**bias**</span> of a sampling distribution for the statistic of interest.
+- For most common statistics, bootstrap distributions provide good estimates for the true <span style="color:#005FCC">**spread**</span>, <span style="color:#005FCC">**shape**</span>, and <span style="color:#005FCC">**bias**</span> of a sampling distribution for the statistic of interest.
 
 ## Question 11: Arsenic Case Study
 

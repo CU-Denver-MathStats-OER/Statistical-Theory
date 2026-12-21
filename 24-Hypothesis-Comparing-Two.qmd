@@ -30,9 +30,9 @@ When we [discussed parametric methods](23-Hypothesis-Single-Population.qmd) for 
 
 If we are using one variable to help us understand or predict the values (or category) of another variable:
 
--   We call the first variable the <span style="color:dodgerblue">**explanatory, independent, or predictor variable**</span>.
--   The second the <span style="color:dodgerblue">**response or dependent variable**</span>.
--   Different categories of a predictor variable are called <span style="color:dodgerblue">**treatments or levels**</span>.
+-   We call the first variable the <span style="color:#005FCC">**explanatory, independent, or predictor variable**</span>.
+-   The second the <span style="color:#005FCC">**response or dependent variable**</span>.
+-   Different categories of a predictor variable are called <span style="color:#005FCC">**treatments or levels**</span>.
 
 
 In this section, we develop a parametric method to perform hypothesis tests that compare the response of one variable for two different levels of an explanatory variable.  
@@ -69,7 +69,7 @@ Q1: **Is a new medication more effective at preventing disease than current trea
 
 In general, we might be interested in comparing several treatments. For example, the variable *Medication Type* could have four different levels: Treatment A, Treatment B, Treatment C, and No Treatment. Within our hypothesis test framework, we can compare two different treatments types. Set up hypotheses for the following question:
 
-> <span style="color:dodgerblue">Does xylitol (a sweetener) reduce ear infections in children compared to no treatment (control)?</span>
+> <span style="color:#005FCC">Does xylitol (a sweetener) reduce ear infections in children compared to no treatment (control)?</span>
 
 
 
@@ -93,7 +93,7 @@ Q2: **Is there a gender pay gap in the US?**
 
 The explanatory variable *Gender* may be gathered using different methods: free response question, multiple choice question (with various ways of defining the choices), or pulled directly from available records. Suppose we would like to focus on identifying if there is a pay gap between men and women that have just completed a bachelor's degree in the US. Set up hypothesis for the following question:
 
-> <span style="color:dodgerblue">Do women that have recently completed a bachelor's degree in the US get paid less, on average, compared to men that have recently completed a bachelor's degree?</span>
+> <span style="color:#005FCC">Do women that have recently completed a bachelor's degree in the US get paid less, on average, compared to men that have recently completed a bachelor's degree?</span>
 
 ::: {.callout-note}
 The **median** is often used as the measure of center to summarize income since the distribution of income is typically heavily skewed. Outliers will have a bigger influence in the analysis if we compare means. With the median,  outliers have as much influence as any other observation. However, there is no parametric method for testing claims about medians.
@@ -122,7 +122,7 @@ Q3:   **Is there a region in the North Atlantic where storm strength is greatest
 
 The explanatory variable *Latitude* is typically a quantitative variable given in degrees north or south of the equator. There are many different ways a researcher can define different regions, and how they define those regions depends on the data available and their research goals. Set up hypothesis for the following question:
 
-> <span style="color:dodgerblue">Is the storm pressure different, on average, for storms in the North Atlantic above the Tropic of Cancer compared to those below the Tropic of Cancer?</span>
+> <span style="color:#005FCC">Is the storm pressure different, on average, for storms in the North Atlantic above the Tropic of Cancer compared to those below the Tropic of Cancer?</span>
 
 #### Solution to Question 1c
 
@@ -144,8 +144,8 @@ The explanatory variable *Latitude* is typically a quantitative variable given i
 When doing a hypothesis test for a difference between population means or two population proportions, we apply the same steps as with previous tests. See [Appendix A](#sec-appenda) for a summary of the steps below.
 
 1. Set up hypotheses.
-    - <span style="color:tomato">$H_0$: There is no difference between the two levels.</span>
-    - <span style="color:mediumseagreen">$H_a$: There is a difference between the two levels.</span>
+    - <span style="color:#C62828">$H_0$: There is no difference between the two levels.</span>
+    - <span style="color:#18794E">$H_a$: There is a difference between the two levels.</span>
 2. Collect data, calculate the difference in sample statistics, and find a test statistic.
 3. Calculate the p-value.
 4. Based on the significance level, $\alpha$, make a conclusion.
@@ -160,11 +160,11 @@ In our previous work with hypothesis tests on two populations, we used  [two-sam
 
 We can apply the Central Limit Theorem, CLT, to standardize the test statistic and calculate p-values using the same strategy as the parametric approach for testing claims about a [single population](23-Hypothesis-Single-Population.qmd).  We begin by assuming the claim in the null hypothesis is true:
 
-- <span style="color:tomato">$H_0$: There is no difference. For example, $\mu_1 - \mu_2 =0$ or $p_1 -p_2 = 0$.</span>
+- <span style="color:#C62828">$H_0$: There is no difference. For example, $\mu_1 - \mu_2 =0$ or $p_1 -p_2 = 0$.</span>
 
-The <span style="color:dodgerblue">**standardized test statistic**</span> is the $z$-score or t-test statistic corresponding to the observed difference in sample statistics:
+The <span style="color:#005FCC">**standardized test statistic**</span> is the $z$-score or t-test statistic corresponding to the observed difference in sample statistics:
 
-$${\color{dodgerblue}{\mbox{stand test stat} = \frac{ (\mbox{diff in sample stats}) - ({\color{tomato}{\mbox{diff in null claim}}})}{\mbox{SE of Null Dist}} = \frac{ (\mbox{diff in sample stats}) - {\color{tomato}{0}}}{\mbox{SE of Null Dist}}}}.$$
+$${\color{#005FCC}{\mbox{stand test stat} = \frac{ (\mbox{diff in sample stats}) - ({\color{#C62828}{\mbox{diff in null claim}}})}{\mbox{SE of Null Dist}} = \frac{ (\mbox{diff in sample stats}) - {\color{#C62828}{0}}}{\mbox{SE of Null Dist}}}}.$$
 
 To calculate the standardized test statistic, we consider the following questions:
 
@@ -183,9 +183,9 @@ To calculate the standardized test statistic, we consider the following question
 ---
 
 
-If we are doing a test on a difference of means from two independent populations, then the null claim is <span style="color:tomato">$H_0$: $\mu_1 - \mu_2=0$</span> and recall the [CLT for a difference in means](19-Parametric-CI-Means.qmd#sec-clt-diff-means) is
+If we are doing a test on a difference of means from two independent populations, then the null claim is <span style="color:#C62828">$H_0$: $\mu_1 - \mu_2=0$</span> and recall the [CLT for a difference in means](19-Parametric-CI-Means.qmd#sec-clt-diff-means) is
 
-$$\overline{X}_1 - \overline{X}_2  \sim N \left( {\color{tomato}{\mu_1 - \mu_2}} , {\color{dodgerblue}{\mbox{SE}}} \right) = N \left( {\color{tomato}{0}} , {\color{dodgerblue}{\sqrt{\frac{\sigma_1^2}{n_1} + \frac{\sigma_2^2}{n_2}}} } \right).$$
+$$\overline{X}_1 - \overline{X}_2  \sim N \left( {\color{#C62828}{\mu_1 - \mu_2}} , {\color{#005FCC}{\mbox{SE}}} \right) = N \left( {\color{#C62828}{0}} , {\color{#005FCC}{\sqrt{\frac{\sigma_1^2}{n_1} + \frac{\sigma_2^2}{n_2}}} } \right).$$
 Suppose we are performing a test on the difference of two independent means, $\mu_1 - \mu_2$, and the **population variances $\sigma_1^2$ and $\sigma_2^2$ are unknown**.
 
 - What are reasonable estimates to use in place of $\sigma_1^2$ and $\sigma_2^2$?
@@ -195,7 +195,7 @@ Suppose we are performing a test on the difference of two independent means, $\m
 Based on your answers to the previous questions, fill in the blanks label (i), (ii), (iii), and (iv) to give a formula for standardized test statistic.  *In blank (i), enter either $z$ or $t$ depending on whether a normal or t-distribution is appropriate.*
 
 
-$${\color{dodgerblue}{\mbox{(i)} = \frac{ (\mbox{diff in sample stats}) - ({\color{tomato}{\mbox{diff in null claim}}})}{\mbox{SE of Null Dist}} = \frac{ \mbox{(ii)} - {\color{tomato}{\mbox{(iii)}}}}{\mbox{(iv)}}}}.$$
+$${\color{#005FCC}{\mbox{(i)} = \frac{ (\mbox{diff in sample stats}) - ({\color{#C62828}{\mbox{diff in null claim}}})}{\mbox{SE of Null Dist}} = \frac{ \mbox{(ii)} - {\color{#C62828}{\mbox{(iii)}}}}{\mbox{(iv)}}}}.$$
 
 ### Solution to Question 2
 
@@ -274,9 +274,9 @@ c.  Make a decision and summarize the results in the context of this example.
 
 ---
 
-To calculate a p-value for a test on the difference of means from two independent populations with unknown variances, we can calculate the <span style="color:dodgerblue">**t-test statistic**</span> 
+To calculate a p-value for a test on the difference of means from two independent populations with unknown variances, we can calculate the <span style="color:#005FCC">**t-test statistic**</span> 
 
-$${\boxed{\color{dodgerblue}{{\color{tomato}{t}} = \frac{ \mbox{diff in sample stats} - 0}{\mbox{SE of Null Dist}} = \dfrac{(\bar{x}_1 - \bar{x}_2) - 0 }{\sqrt{\frac{{\color{tomato}{s_1}}^2}{n_1} + \frac{{\color{tomato}{s_2}}^2}{n_2}}}}}}.$$
+$${\boxed{\color{#005FCC}{{\color{#C62828}{t}} = \frac{ \mbox{diff in sample stats} - 0}{\mbox{SE of Null Dist}} = \dfrac{(\bar{x}_1 - \bar{x}_2) - 0 }{\sqrt{\frac{{\color{#C62828}{s_1}}^2}{n_1} + \frac{{\color{#C62828}{s_2}}^2}{n_2}}}}}}.$$
 
 In [Question 3], you were conveniently provided numerical summaries of each sample that we substituted into the formula for the t-test statistic. Then we can err on the side caution and choose the **degrees of freedom**, $df$, to be the **smaller of either** $\mathbf{n_1-1}$ or $\mathbf{n_2-1}$.
 
@@ -430,14 +430,14 @@ Based on the output in [Question 4c], summarize the result of this test in pract
 
 ---
 
-If we are doing a test on a difference of two proportions, then the null claim is <span style="color:tomato">$H_0$: $p_1 - p_2=0$</span>. We use the difference in sample proportions, ${\color{dodgerblue}{\hat{p}_1 - \hat{p}_2}}$, as the test statistic:
+If we are doing a test on a difference of two proportions, then the null claim is <span style="color:#C62828">$H_0$: $p_1 - p_2=0$</span>. We use the difference in sample proportions, ${\color{#005FCC}{\hat{p}_1 - \hat{p}_2}}$, as the test statistic:
 
 
-$${\color{dodgerblue}{\mbox{stand test stat} = \frac{ (\mbox{diff in sample stats}) - ({\color{tomato}{\mbox{diff in null claim}}})}{\mbox{SE of Null Dist}} = \frac{ (\hat{p}_1 - \hat{p}_2) - {\color{tomato}{0}}}{\mbox{SE of Null Dist}}}}.$$
+$${\color{#005FCC}{\mbox{stand test stat} = \frac{ (\mbox{diff in sample stats}) - ({\color{#C62828}{\mbox{diff in null claim}}})}{\mbox{SE of Null Dist}} = \frac{ (\hat{p}_1 - \hat{p}_2) - {\color{#C62828}{0}}}{\mbox{SE of Null Dist}}}}.$$
 
 From the [CLT for a difference in proportions](20-Parametric-CI-Proportions.qmd#sec-clt-diffprop) we have
 
-$$\widehat{P}_1 - \widehat{P}_2  \sim N \left( {\color{tomato}{p_1 - p_2}} , {\color{dodgerblue}{\mbox{SE}}} \right) = N \left( {\color{tomato}{0}} , {\color{dodgerblue}{\sqrt{\frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}}} } \right).$$
+$$\widehat{P}_1 - \widehat{P}_2  \sim N \left( {\color{#C62828}{p_1 - p_2}} , {\color{#005FCC}{\mbox{SE}}} \right) = N \left( {\color{#C62828}{0}} , {\color{#005FCC}{\sqrt{\frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}}} } \right).$$
 
 ## Question 5
 
@@ -467,15 +467,15 @@ When doing a test on the difference of two proportions, the null hypothesis is t
 Let $X_1$ and $X_2$ denote the number of successes in samples 1 and 2 with sizes $n_1$ and $n_2$, respectively.
 
 
-- We use a <span style="color:dodgerblue">**normal distribution**</span> to model the null distribution (as long as both samples are [large enough](#sec-samp-size)).
-- In $H_0$, we assume there is no difference in the two groups, so we pool the samples together and calculate the <span style="color:dodgerblue">**sample pooled proportion**</span>:
+- We use a <span style="color:#005FCC">**normal distribution**</span> to model the null distribution (as long as both samples are [large enough](#sec-samp-size)).
+- In $H_0$, we assume there is no difference in the two groups, so we pool the samples together and calculate the <span style="color:#005FCC">**sample pooled proportion**</span>:
 
-$${\color{tomato}{\mbox{sample pooled proportion} = \hat{p}_p = \frac{X_1 + X_2}{n_1 + n_2}}}.$$
+$${\color{#C62828}{\mbox{sample pooled proportion} = \hat{p}_p = \frac{X_1 + X_2}{n_1 + n_2}}}.$$
 
-- To estimate the standard error, we use  ${\color{tomato}{\hat{p}_p}}$ in place of both $p_1$ and $p_2$.
+- To estimate the standard error, we use  ${\color{#C62828}{\hat{p}_p}}$ in place of both $p_1$ and $p_2$.
 - The standardized test statistic is the z-score of the difference in sample proportions:
 
-$$\boxed{{\color{dodgerblue}{z = \dfrac{ (\mbox{diff in sample stats}) - (\mbox{diff in null claim})}{\mbox{SE of Null Dist}}= \dfrac{(\hat{p}_1 - \hat{p}_2) - 0 }{\sqrt{{\color{tomato}{\hat{p}_p}}(1 -{\color{tomato}{\hat{p}_p}})\left( \frac{1}{n_1} + \frac{1}{n_2} \right)}}}}}.$$
+$$\boxed{{\color{#005FCC}{z = \dfrac{ (\mbox{diff in sample stats}) - (\mbox{diff in null claim})}{\mbox{SE of Null Dist}}= \dfrac{(\hat{p}_1 - \hat{p}_2) - 0 }{\sqrt{{\color{#C62828}{\hat{p}_p}}(1 -{\color{#C62828}{\hat{p}_p}})\left( \frac{1}{n_1} + \frac{1}{n_2} \right)}}}}}.$$
 
 
 ## Calculating the p-Value
@@ -553,7 +553,7 @@ d.  Make a decision and summarize the results in the context of this example.
 ---
 
 -   The CLT approximation uses a continuous normal distribution to estimate a discrete distribution.
--   We can improve the approximation using a <span style="color:dodgerblue">**continuity correction**</span> that [we saw earlier](11-Sampling-Dist-Prop.qmd#sec-cont-corr).
+-   We can improve the approximation using a <span style="color:#005FCC">**continuity correction**</span> that [we saw earlier](11-Sampling-Dist-Prop.qmd#sec-cont-corr).
 -   **Add or subtract $0.5$ from each success count** so the **difference in proportions becomes closer to 0**, and thus gives a larger p-value.
 
 
@@ -860,30 +860,30 @@ Write one possible claim that could be tested by a hypothesis test for a **singl
 ---
 
 
-1. State the <span style="color:dodgerblue">**hypotheses**</span> and identify (from the alternative claim in $H_a$) if it is a one or two-tailed test.
+1. State the <span style="color:#005FCC">**hypotheses**</span> and identify (from the alternative claim in $H_a$) if it is a one or two-tailed test.
   
     - $H_0$ is the "boring" claim. Express using an equal sign $=$.
     - $H_a$ is the claim we want to show is likely true. Use inequality sign ($>$, $<$, or $\ne$).
     - State both $H_0$ and $H_a$ in terms of population parameters such as $\mu_1-\mu_2$ and $p_1-p_2$.
 
-2. Compute the <span style="color:dodgerblue">**test statistic**</span>.
+2. Compute the <span style="color:#005FCC">**test statistic**</span>.
 
     - If the observed sample contradicts the null claim, the result is significant.
     - A standardized test statistic measures how many SE's the observed stat is from the null claim.
     - A standardized test statistic with a large absolute value is supporting evidence to reject $H_0$.
 
-3. Using the null distribution, compute the <span style="color:dodgerblue">**p-value**</span>. The p-value is the probability of getting a sample with a test statistic as or more extreme than the observed sample assuming $H_0$ is true.
+3. Using the null distribution, compute the <span style="color:#005FCC">**p-value**</span>. The p-value is the probability of getting a sample with a test statistic as or more extreme than the observed sample assuming $H_0$ is true.
 
     - The p-value is the area in one or both tails beyond the test statistic.
     - The p-value is a probability, so we have $0 < \mbox{p-value} < 1$.
     - The smaller the p-value, the stronger the evidence to reject $H_0$.
 
-4. Based on the <span style="color:dodgerblue">**significance level**</span>, $\alpha$, make a decision to reject or not reject the null hypothesis
+4. Based on the <span style="color:#005FCC">**significance level**</span>, $\alpha$, make a decision to reject or not reject the null hypothesis
 
     - If p-value $\leq \alpha$, we reject $H_0$.
     - If p-value $> \alpha$, we do not reject $H_0$.
 
-5.  <span style="color:dodgerblue">**Summarize the results**</span> in practical terms, **in the context of the example**.
+5.  <span style="color:#005FCC">**Summarize the results**</span> in practical terms, **in the context of the example**.
 
     - If we reject $H_0$, this means there is enough evidence to support the claim in $H_a$.
     - If we do not reject $H_0$, this means there is not evidence to reject $H_0$ nor support $H_a$. The test is inconclusive.
@@ -920,11 +920,11 @@ Write one possible claim that could be tested by a hypothesis test for a **singl
 | Parameter(s)     | Sample Stat | Standard Error | Distribution |
 |------------------|------------|-----------------|--------------|
 | A single mean <br> ($\sigma^2$ known) | $\bar{x}$ | $\dfrac{\sigma}{\sqrt{n}}$ | $N(0,1)$ |
-| A single mean <br> ($\sigma^2$ unknown) | $\bar{x}$ | $\dfrac{{\color{tomato}{s}}}{\sqrt{n}}$ | ${\color{tomato}{t_{n-1}}}$ |
+| A single mean <br> ($\sigma^2$ unknown) | $\bar{x}$ | $\dfrac{{\color{#C62828}{s}}}{\sqrt{n}}$ | ${\color{#C62828}{t_{n-1}}}$ |
 | A single proportion | $\hat{p}$ | Not Applicable | $\mbox{Binom}(n, p_0)$ | 
-| A difference in two means (unknown $\sigma_1^2$ and $\sigma_2^2$) | $\bar{x}_1 - \bar{x}_2$ | $\sqrt{\dfrac{{\color{tomato}{s_1}}^2}{n_1} + \dfrac{{\color{tomato}{s_2}}^2}{n_2}}$ | ${\color{tomato}{t_{n_{\rm min}-1}}}$ |
-| A difference in two proportions | $\hat{p}_1 - \hat{p}_2$ | $\sqrt{{\color{tomato}{\hat{p}_p}}(1 -{\color{tomato}{\hat{p}_p}})\left( \frac{1}{n_1} + \frac{1}{n_2} \right)}$ | $N(0,1)$ |
-| Mean difference between matched-pairs | $\bar{x}_{\rm diff}$ | $\dfrac{{\color{tomato}{s_{\rm diff}}}}{\sqrt{n}}$  | ${\color{tomato}{t_{n-1}}}$ |
+| A difference in two means (unknown $\sigma_1^2$ and $\sigma_2^2$) | $\bar{x}_1 - \bar{x}_2$ | $\sqrt{\dfrac{{\color{#C62828}{s_1}}^2}{n_1} + \dfrac{{\color{#C62828}{s_2}}^2}{n_2}}$ | ${\color{#C62828}{t_{n_{\rm min}-1}}}$ |
+| A difference in two proportions | $\hat{p}_1 - \hat{p}_2$ | $\sqrt{{\color{#C62828}{\hat{p}_p}}(1 -{\color{#C62828}{\hat{p}_p}})\left( \frac{1}{n_1} + \frac{1}{n_2} \right)}$ | $N(0,1)$ |
+| Mean difference between matched-pairs | $\bar{x}_{\rm diff}$ | $\dfrac{{\color{#C62828}{s_{\rm diff}}}}{\sqrt{n}}$  | ${\color{#C62828}{t_{n-1}}}$ |
 
 ---
 

@@ -23,7 +23,7 @@ output:
 ![Credit: Linnaea Mallette, ["Two Paths Background"](https://www.publicdomainpictures.net/en/view-image.php?image=107495&picture=two-paths-background), [CC-0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)](https://www.publicdomainpictures.net/pictures/110000/velka/two-paths-background.jpg){fig-align="left" width=50% fig-alt="Two Paths"} <nbsp>
 
 
-In this section, we continue our study of estimators of population parameters. An <span style="color:dodgerblue">**estimator**</span>, denoted $\color{dodgerblue}{\hat{\theta}}$, is a formula or rule that we use to estimate the value of an unknown population parameter $\theta$. For a single parameter $\theta$, there are many (possibly infinite) different estimators $\hat{\theta}$ from which to choose from. We have more deeply investigated two particularly useful methods: [maximum likelihood estimates (MLE)](13-Estimation-MLE.qmd){target="_blank"} and [method of moments](14-Estimation-MOM.qmd){target="_blank"} estimation. 
+In this section, we continue our study of estimators of population parameters. An <span style="color:#005FCC">**estimator**</span>, denoted $\color{#005FCC}{\hat{\theta}}$, is a formula or rule that we use to estimate the value of an unknown population parameter $\theta$. For a single parameter $\theta$, there are many (possibly infinite) different estimators $\hat{\theta}$ from which to choose from. We have more deeply investigated two particularly useful methods: [maximum likelihood estimates (MLE)](13-Estimation-MLE.qmd){target="_blank"} and [method of moments](14-Estimation-MOM.qmd){target="_blank"} estimation. 
 
 We can think of different estimators, $\hat{\theta}$, as different paths attempting to arrive at the same destination, the value of $\theta$. Different statisticians might prefer different paths, which path is optimal? Sometimes different methods lead to the same result, and sometimes they differ. When they differ, how do we decide which estimate is best? 
 
@@ -105,7 +105,7 @@ Rank the results of the four dart methods from best to worst overall. Explain yo
 
 ---
 
-Four different sampling distributions of the results of the four dart throwing methods are plotted in @fig-dartdist. The location of the <span style="color:tomato">population parameter</span> (the center of the dart board) is indicated by the <span style="color:tomato">dashed red line</span>. The <span style="color:dodgerblue">mean of the sampling distribution</span> is indicated by the <span style="color:dodgerblue">solid blue vertical line</span>. Match each of the distributions labeled A-D below to one of the four dart boards displayed in [Question 1].
+Four different sampling distributions of the results of the four dart throwing methods are plotted in @fig-dartdist. The location of the <span style="color:#C62828">population parameter</span> (the center of the dart board) is indicated by the <span style="color:#C62828">dashed red line</span>. The <span style="color:#005FCC">mean of the sampling distribution</span> is indicated by the <span style="color:#005FCC">solid blue vertical line</span>. Match each of the distributions labeled A-D below to one of the four dart boards displayed in [Question 1].
 
 
 
@@ -136,7 +136,7 @@ dart.plot1 <- ggplot(data = data.frame(x = 0), mapping = aes(x = x)) +
 # vertical lines
   geom_vline(
     xintercept = 0,
-    col = "dodgerblue",
+    col = "#005FCC",
     linetype = "solid",
     linewidth=1) +
   geom_vline(
@@ -165,7 +165,7 @@ dart.plot2 <- ggplot(data = data.frame(x = 0), mapping = aes(x = x)) +
 # vertical lines
   geom_vline(
     xintercept = 0,
-    col = "dodgerblue",
+    col = "#005FCC",
     linetype = "solid",
     linewidth=1) +
   geom_vline(
@@ -193,7 +193,7 @@ dart.plot3 <- ggplot(data = data.frame(x = 0), mapping = aes(x = x)) +
 # vertical lines
   geom_vline(
     xintercept = 0,
-    col = "dodgerblue",
+    col = "#005FCC",
     linetype = "solid",
     linewidth=1) +
   geom_vline(
@@ -221,7 +221,7 @@ dart.plot4 <- ggplot(data = data.frame(x = 0), mapping = aes(x = x)) +
 # vertical lines
   geom_vline(
     xintercept = 0,
-    col = "dodgerblue",
+    col = "#005FCC",
     linetype = "solid",
     linewidth=1) +
   geom_vline(
@@ -322,7 +322,7 @@ The random sample of diastolic blood pressure values is
 $$\mathbf{x} = (58, 64, 64, 80, 68, 76, 72, 102, 68, 52, 90, 70, 56, 62, 74, 74, 76, 82, 85, 52).$$
 Consider the following estimates for the population mean $\mu$:
 
-<span style="color:dodgerblue">1. The **sample mean**: $\hat{\mu}_1 = \bar{X} = \dfrac{\sum_{i=1}^n X_i}{n}$.</span>
+<span style="color:#005FCC">1. The **sample mean**: $\hat{\mu}_1 = \bar{X} = \dfrac{\sum_{i=1}^n X_i}{n}$.</span>
 
 ```{r}
 #| eval: true
@@ -332,7 +332,7 @@ mu.hat1
 ```
 
 
-<span style="color:tomato">2. The **sample median**, denoted $\hat{\mu}_2 = \mbox{median}$.</span>
+<span style="color:#C62828">2. The **sample median**, denoted $\hat{\mu}_2 = \mbox{median}$.</span>
 
 ```{r}
 #| eval: true
@@ -342,7 +342,7 @@ mu.hat2
 ```
 
 
-<span style="color:mediumseagreen">3. The **mid-range** of the sample, $\hat{\mu}_3 = \dfrac{X_{\rm{max}} + X_{\rm{min}}}{2}$.</span>
+<span style="color:#18794E">3. The **mid-range** of the sample, $\hat{\mu}_3 = \dfrac{X_{\rm{max}} + X_{\rm{min}}}{2}$.</span>
 
 ```{r}
 #| eval: true
@@ -352,7 +352,7 @@ mu.hat3
 ```
 
 
-<span style="color:mediumpurple">4. The **sample trimmed (10%) mean**, $\bar{x}_{\rm{tr}(10)}$.</span>
+<span style="color:#7C3AED">4. The **sample trimmed (10%) mean**, $\bar{x}_{\rm{tr}(10)}$.</span>
 
   - We exclude the smallest 10% of the values. The smallest 2 values, 52 and 52, are excluded.
   - We exclude the largest 10% of the values. The largest 2 values, 102 and 90, are excluded.
@@ -387,7 +387,7 @@ Which estimator (mean, median, mid-range, or trimmed mean) do you believe is bes
 
 ---
 
-To help decide which estimator performs best, we can consider the sampling distribution of estimates obtained from many different random samples (each of size $n=20$) chosen independently from the same population. Based on the sampling distributions for $\hat{\mu}_1$, $\hat{\mu}_2$, $\hat{\mu}_3$, and $\hat{\mu}_4$  (mean, median, mid-range, and trimmed mean, respectively) in @fig-bpnormal, rank the four estimators from least to most bias and from most to least precise. <span style="color:dodgerblue">The blue vertical line represents the actual value of $\mu$.</span> <span style="color:tomato">The red vertical line marks the expected value of the estimator.</span> Explain your reasoning.
+To help decide which estimator performs best, we can consider the sampling distribution of estimates obtained from many different random samples (each of size $n=20$) chosen independently from the same population. Based on the sampling distributions for $\hat{\mu}_1$, $\hat{\mu}_2$, $\hat{\mu}_3$, and $\hat{\mu}_4$  (mean, median, mid-range, and trimmed mean, respectively) in @fig-bpnormal, rank the four estimators from least to most bias and from most to least precise. <span style="color:#005FCC">The blue vertical line represents the actual value of $\mu$.</span> <span style="color:#C62828">The red vertical line marks the expected value of the estimator.</span> Explain your reasoning.
 
 
 ```{r}
@@ -428,8 +428,8 @@ hist(hat1,
      xlab = "x-bar",
      main = "Dist. of Sample Means, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(hat1), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(hat1), col = "#C62828", lwd = 2)  # expected value of estimator
 
 hist(hat2, 
      breaks = 20,
@@ -437,8 +437,8 @@ hist(hat2,
      xlab = "Sample Median",
      main = "Dist. of Sample Medians, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(hat2), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(hat2), col = "#C62828", lwd = 2)  # expected value of estimator
 
 
 hist(hat3, 
@@ -447,8 +447,8 @@ hist(hat3,
      xlab = "Sample Mid-range",
      main = "Dist. of Sample Mid-ranges, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(hat3), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(hat3), col = "#C62828", lwd = 2)  # expected value of estimator
 
 
 hist(hat4, 
@@ -457,8 +457,8 @@ hist(hat4,
      xlab = "Sample Trimmed (10%) Mean",
      main = "Dist. of Sample Trimmed Mean, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(hat4), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(hat4), col = "#C62828", lwd = 2)  # expected value of estimator
 
 ```
 
@@ -482,7 +482,7 @@ abline(v = mean(hat4), col = "tomato", lwd = 2)  # expected value of estimator
 We still let $X$ denote the diastolic blood pressure (in mm Hg) of a randomly selected woman from the Pima Indian Community. However, now we suppose blood pressure is **uniformly distributed** over the interval $\lbrack 41.26, 101.26 \rbrack$. Although a uniform distribution would not make practical sense for blood pressure, we make this assumption in order to investigate how the shape of the population may affect which estimator works best.
 
 
-Consider the sampling distribution of estimates obtained from many different random samples (each of size $n=20$) chosen independently from a  **uniformly distributed population**. Based on the sampling distributions for $\hat{\mu}_1$, $\hat{\mu}_2$, $\hat{\mu}_3$, and $\hat{\mu}_4$  (mean, median, mid-range, and trimmed mean, respectively) in @fig-bpunif, rank the four estimators again from least to most bias and from most to least precise. <span style="color:dodgerblue">The blue vertical line represents the actual value of $\mu$.</span> <span style="color:tomato">The red vertical line marks the expected value of the estimator.</span> **Compare your updated rankings to those from [Question 2b]. Did your rankings change?**
+Consider the sampling distribution of estimates obtained from many different random samples (each of size $n=20$) chosen independently from a  **uniformly distributed population**. Based on the sampling distributions for $\hat{\mu}_1$, $\hat{\mu}_2$, $\hat{\mu}_3$, and $\hat{\mu}_4$  (mean, median, mid-range, and trimmed mean, respectively) in @fig-bpunif, rank the four estimators again from least to most bias and from most to least precise. <span style="color:#005FCC">The blue vertical line represents the actual value of $\mu$.</span> <span style="color:#C62828">The red vertical line marks the expected value of the estimator.</span> **Compare your updated rankings to those from [Question 2b]. Did your rankings change?**
 
 
 
@@ -526,8 +526,8 @@ hist(y.hat1,
      xlab = "x-bar",
      main = "Dist. of Sample Means, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(y.hat1), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(y.hat1), col = "#C62828", lwd = 2)  # expected value of estimator
 
 hist(y.hat2, 
      breaks = 20,
@@ -535,8 +535,8 @@ hist(y.hat2,
      xlab = "Sample Median",
      main = "Dist. of Sample Medians, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(y.hat2), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(y.hat2), col = "#C62828", lwd = 2)  # expected value of estimator
 
 
 hist(y.hat3, 
@@ -545,8 +545,8 @@ hist(y.hat3,
      xlab = "Sample Mid-range",
      main = "Dist. of Sample Mid-ranges, n=20",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(y.hat3), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(y.hat3), col = "#C62828", lwd = 2)  # expected value of estimator
 
 
 hist(y.hat4, 
@@ -555,8 +555,8 @@ hist(y.hat4,
      xlab = "Sample Trimmed (10%) Mean, n=20",
      main = "Dist. of Sample Trimmed Mean",
      cex.lab=1.5, cex.axis=1.5, cex.main=1.5)
-abline(v = actual.mean, col = "dodgerblue", lwd = 2)  # actual value of mu
-abline(v = mean(y.hat4), col = "tomato", lwd = 2)  # expected value of estimator
+abline(v = actual.mean, col = "#005FCC", lwd = 2)  # actual value of mu
+abline(v = mean(y.hat4), col = "#C62828", lwd = 2)  # expected value of estimator
 
 ```
 
@@ -577,11 +577,11 @@ abline(v = mean(y.hat4), col = "tomato", lwd = 2)  # expected value of estimator
 
 ---
 
-No matter what formula we choose as an estimator, the estimate we obtain will vary from sample to sample. We like an estimator to be, on average, equal to the parameter it is estimating. The <span style="color:dodgerblue">**bias**</span> of an estimator $\hat{\theta }$ for parameter $\theta$ is defined as the difference in the average (expected) value of the estimator and the parameter $\theta$,
+No matter what formula we choose as an estimator, the estimate we obtain will vary from sample to sample. We like an estimator to be, on average, equal to the parameter it is estimating. The <span style="color:#005FCC">**bias**</span> of an estimator $\hat{\theta }$ for parameter $\theta$ is defined as the difference in the average (expected) value of the estimator and the parameter $\theta$,
 
-$${\large \color{dodgerblue}{\boxed{ \mbox{Bias} = E(\hat{\theta}) - \theta.}}}$$
+$${\large \color{#005FCC}{\boxed{ \mbox{Bias} = E(\hat{\theta}) - \theta.}}}$$
 
-- $\hat{\theta}$ is an <span style="color:dodgerblue">**unbiased estimator**</span> if $\color{dodgerblue}{\mbox{Bias} = E(\hat{\theta}) - \theta =0}$.
+- $\hat{\theta}$ is an <span style="color:#005FCC">**unbiased estimator**</span> if $\color{#005FCC}{\mbox{Bias} = E(\hat{\theta}) - \theta =0}$.
 - If the bias is positive, then on average $\hat{\theta}$ gives an overestimate for $\theta$.
 - If the bias is negative, then on average $\hat{\theta}$ gives an underestimate for $\theta$.
 
@@ -659,7 +659,7 @@ Prove the following statement:
 
 If $X_1$, $X_2$, $\ldots$ , $X_n$ are independently and identically distributed random variables with $E(X_i) = \mu$ and $\mbox{Var}(X_i) = \sigma^2$, then 
 
-$${\color{dodgerblue}{\boxed{E \bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] = (n-1)\sigma^2.}}}$$
+$${\color{#005FCC}{\boxed{E \bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] = (n-1)\sigma^2.}}}$$
 
 :::{.callout-tip}
 Use the result of [Theorem 15.1] that states the following:
@@ -680,16 +680,16 @@ $$\boxed{ E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n  E 
 
 We first apply [Theorem 15.1] to begin simplifying the expected value of the sum of the squared deviations,
 
-$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n {\color{dodgerblue}{ E \big[ X_i^2 \big]}} - n {\color{tomato}{E \big[ \overline{X}^2 \big]}}$$
+$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n {\color{#005FCC}{ E \big[ X_i^2 \big]}} - n {\color{#C62828}{E \big[ \overline{X}^2 \big]}}$$
 
 Next we simplify using properties of random variables and summations as follows,
 
 $$\begin{aligned}
-E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &= \sum_{i=1}^n {\color{dodgerblue}{ E \big[ X_i^2 \big]}} - n {\color{tomato}{E \big[ \overline{X}^2 \big]}} & \mbox{by Theorem 15.1}\\
-&=  \sum_{i=1}^n \bigg( {\color{dodgerblue}{ \mbox{Var} \big[ X_i \big] + \left( E \big[ X_i \big] \right)^2 }} \bigg) - n \left( {\color{tomato}{\mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2}} \right) & \mbox{Justification 1 ??}\\
-&=  \sum_{i=1}^n {\color{dodgerblue}{ \left( \sigma^2 + \mu^2 \right)}} - n \left( \mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2 \right) & \mbox{Justification 2 ??}\\
-&=  \sum_{i=1}^n\left( \sigma^2 + \mu^2 \right) - n \left( {\color{tomato}{\frac{\sigma^2}{n}}} + \left( {\color{tomato}{ \mu }}\right)^2 \right) & \mbox{Justification 3 ??} \\
-&= {\color{dodgerblue}{n(\sigma^2 + \mu^2)}} - \sigma^2 - n\mu^2 & \mbox{Justification 4 ??}\\
+E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &= \sum_{i=1}^n {\color{#005FCC}{ E \big[ X_i^2 \big]}} - n {\color{#C62828}{E \big[ \overline{X}^2 \big]}} & \mbox{by Theorem 15.1}\\
+&=  \sum_{i=1}^n \bigg( {\color{#005FCC}{ \mbox{Var} \big[ X_i \big] + \left( E \big[ X_i \big] \right)^2 }} \bigg) - n \left( {\color{#C62828}{\mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2}} \right) & \mbox{Justification 1 ??}\\
+&=  \sum_{i=1}^n {\color{#005FCC}{ \left( \sigma^2 + \mu^2 \right)}} - n \left( \mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2 \right) & \mbox{Justification 2 ??}\\
+&=  \sum_{i=1}^n\left( \sigma^2 + \mu^2 \right) - n \left( {\color{#C62828}{\frac{\sigma^2}{n}}} + \left( {\color{#C62828}{ \mu }}\right)^2 \right) & \mbox{Justification 3 ??} \\
+&= {\color{#005FCC}{n(\sigma^2 + \mu^2)}} - \sigma^2 - n\mu^2 & \mbox{Justification 4 ??}\\
 &= (n-1) \sigma^2. & \mbox{Algebraically simplify}
 \end{aligned}$$
 
@@ -751,8 +751,8 @@ Determine whether the estimator $\displaystyle \hat{\sigma}^2 = \dfrac{\sum_{i=1
 
 The variance of random variable $X$ is defined as $\sigma^2=\mbox{Var} (X) = E\big[ (X- \mu)^2 \big]$. If we pick a random sample $X_1, X_, \ldots , X_n$ and want to approximate $\sigma^2$, then a reasonable recipe for estimating $\sigma^2$ could be to approximate $E \big[ (X - \mu)^2 \big]$ using the following process:
 
-1. Use the sample mean ${\color{tomato}{\bar{X} = \frac{1}{n} \sum_{i=1}^n X_i}}$ in place of the unknown value of the parameter ${\color{tomato}{\mu}}$.
-2. Based on the sample data, calculate the average value of $(X_i - {\color{tomato}{\overline{X}}})^2$.
+1. Use the sample mean ${\color{#C62828}{\bar{X} = \frac{1}{n} \sum_{i=1}^n X_i}}$ in place of the unknown value of the parameter ${\color{#C62828}{\mu}}$.
+2. Based on the sample data, calculate the average value of $(X_i - {\color{#C62828}{\overline{X}}})^2$.
 
 $$\hat{\sigma}^2 = \frac{\sum_{i=1}^n \left( X_i- \overline{X} \right)^2}{n}.$$
 
@@ -779,7 +779,7 @@ Although the sample variance $s^2$ is an unbiased estimator for the population v
 ---
 
 
-Let $\hat{\theta}$ be an estimator for a parameter $\theta$. We can measure how precise $\hat{\theta}$ is by considering how "spread out" the estimates obtained by selecting many random samples (each size $n$) and calculating an estimate $\hat{\theta}$.  The <span style="color:dodgerblue">**variance of the sampling distribution**, $\mbox{Var}(\hat{\theta})$</span>, measures the <span style="color:dodgerblue">**variability in estimates**</span> due to the uncertainty in random sampling. The <span style="color:dodgerblue">**standard error**</span> of $\hat{\theta}$ is the standard deviation of the sampling distribution for $\hat{\theta}$ and also commonly used.
+Let $\hat{\theta}$ be an estimator for a parameter $\theta$. We can measure how precise $\hat{\theta}$ is by considering how "spread out" the estimates obtained by selecting many random samples (each size $n$) and calculating an estimate $\hat{\theta}$.  The <span style="color:#005FCC">**variance of the sampling distribution**, $\mbox{Var}(\hat{\theta})$</span>, measures the <span style="color:#005FCC">**variability in estimates**</span> due to the uncertainty in random sampling. The <span style="color:#005FCC">**standard error**</span> of $\hat{\theta}$ is the standard deviation of the sampling distribution for $\hat{\theta}$ and also commonly used.
 
 - In some cases, we can use theory from probability to derive a formula for $\mbox{Var}(\hat{\theta})$.
 - We can also approximate $\mbox{Var}(\hat{\theta})$ by creating a sampling distribution through simulations.
@@ -838,7 +838,7 @@ Recall properties we can apply when finding the [variance of a linear combinatio
 
 ---
 
-If $\hat{\theta}_1$ and $\hat{\theta}_2$ are both unbiased estimators of $\theta$, then <span style="color:dodgerblue">$\hat{\theta}_1$ is said to be more efficient than $\hat{\theta}_2$</span> if ${\color{dodgerblue}{\mbox{Var} ( \hat{\theta}_1)  < \mbox{Var} (\hat{\theta}_2)}}$. For example, in [Question 5] we show the usual sample mean $\hat{\mu}_1=\overline{X}$ is a more efficient estimator than the weighted mean $\hat{\mu}_2$.
+If $\hat{\theta}_1$ and $\hat{\theta}_2$ are both unbiased estimators of $\theta$, then <span style="color:#005FCC">$\hat{\theta}_1$ is said to be more efficient than $\hat{\theta}_2$</span> if ${\color{#005FCC}{\mbox{Var} ( \hat{\theta}_1)  < \mbox{Var} (\hat{\theta}_2)}}$. For example, in [Question 5] we show the usual sample mean $\hat{\mu}_1=\overline{X}$ is a more efficient estimator than the weighted mean $\hat{\mu}_2$.
 
 ## Question 6
 
@@ -897,15 +897,15 @@ Find $\mbox{Var}(\tilde{p}) = \mbox{Var} \left( \frac{X+2}{n+4} \right)$. Your a
 
 We have explored bias and variability of estimators. It is not always possible or reasonable to use an unbiased estimator. Moreover, in some cases an estimator with a little bit of bias and very little variability might be preferred over an unbiased estimator that has a lot of variability. Choosing which estimator is preferred often involves a trade-off between bias and variability. 
 
-The <span style="color:dodgerblue">**Mean Squared Error (MSE)**</span> of an estimator $\hat{\theta}$ measures the average squared distance between the estimator and the parameter $\theta$, 
+The <span style="color:#005FCC">**Mean Squared Error (MSE)**</span> of an estimator $\hat{\theta}$ measures the average squared distance between the estimator and the parameter $\theta$, 
 
-$${\color{dodgerblue}{\mbox{MSE} \big[ \hat{\theta} \big] = E \big[ (\hat{\theta}-\theta)^2 \big]}}.$$ 
+$${\color{#005FCC}{\mbox{MSE} \big[ \hat{\theta} \big] = E \big[ (\hat{\theta}-\theta)^2 \big]}}.$$ 
 
 - **The MSE is a criterion that takes into account both the bias and variability of an estimator!**
 - In the [Appendix](#sec-append) we prove [Theorem 15.3] that gives the relation of the MSE to the variance and bias:
 
 
-$$\boxed{\large {\color{dodgerblue}{ \mbox{MSE} \big[ \hat{\theta} \big] }} = {\color{tomato}{\mbox{Var} \big[ \hat{\theta} \big]}} + {\color{mediumseagreen}{\left( \mbox{Bias}(\hat{\theta}) \right)^2. }}}$$
+$$\boxed{\large {\color{#005FCC}{ \mbox{MSE} \big[ \hat{\theta} \big] }} = {\color{#C62828}{\mbox{Var} \big[ \hat{\theta} \big]}} + {\color{#18794E}{\left( \mbox{Bias}(\hat{\theta}) \right)^2. }}}$$
 
 - In the special case where $\hat{\theta}$ is an unbiased estimator, then $\mbox{MSE} \big[ \hat{\theta} \big]  =\mbox{Var} \big[ \hat{\theta} \big]$.
 
@@ -1019,7 +1019,7 @@ legend(0.37, 0.005,
 
 ---
 
-Using the plots of ${\color{tomato}{\mbox{MSE}(\hat{p})}}$ and ${\color{dodgerblue}{\mbox{MSE}(\tilde{p})}}$ in @fig-mse, identify the interval of $p$ values where the MSE of $\tilde{p}$ is less than the MSE of $\hat{p}$.
+Using the plots of ${\color{#C62828}{\mbox{MSE}(\hat{p})}}$ and ${\color{#005FCC}{\mbox{MSE}(\tilde{p})}}$ in @fig-mse, identify the interval of $p$ values where the MSE of $\tilde{p}$ is less than the MSE of $\hat{p}$.
 
 
 ### Solution to Question 8
@@ -1131,12 +1131,12 @@ E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &= E \bigg[ (X_1 - \overline{
 
 Regrouping terms, using the linearity of the expected value and properties of summation stated above, we have 
 
-$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] = \sum_{i=1}^n E(X_i^2) + E \bigg[ - 2 \overline{X}\left( {\color{tomato}{\sum_{i=1}^n X_i}} \right)  + n \overline{X}^2 \bigg].$$
+$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] = \sum_{i=1}^n E(X_i^2) + E \bigg[ - 2 \overline{X}\left( {\color{#C62828}{\sum_{i=1}^n X_i}} \right)  + n \overline{X}^2 \bigg].$$
 
-Since $\overline{X} = \frac{1}{n} \sum_{i=1}^n X_i$, we have ${\color{tomato}{\sum_{i=1}^n X_i = n \overline{X}}}$, and therefore
+Since $\overline{X} = \frac{1}{n} \sum_{i=1}^n X_i$, we have ${\color{#C62828}{\sum_{i=1}^n X_i = n \overline{X}}}$, and therefore
 
 $$\begin{aligned}
-E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &= \sum_{i=1}^n E(X_i^2) + E \bigg[ - 2 \overline{X}\left( {\color{tomato}{n\overline{X}}} \right)  + n \overline{X}^2 \bigg] \\
+E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &= \sum_{i=1}^n E(X_i^2) + E \bigg[ - 2 \overline{X}\left( {\color{#C62828}{n\overline{X}}} \right)  + n \overline{X}^2 \bigg] \\
 &=  \sum_{i=1}^n E(X_i^2) + E \bigg[ -n \overline{X}^2\bigg]\\
 &= \sum_{i=1}^n E(X_i^2) - n E \big[ \overline{X}^2\big] .\\
 \end{aligned}$$
@@ -1158,16 +1158,16 @@ If $X_1$, $X_2$, $\ldots$ , $X_n$ are independently and identically distributed 
 
 We first apply [Theorem 15.1] to begin simplifying the expected value of the sum of the squared deviations. 
 
-$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n {\color{dodgerblue}{ E \big[ X_i^2 \big]}} - n {\color{tomato}{E \big[ \overline{X}^2 \big]}}$$
+$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n {\color{#005FCC}{ E \big[ X_i^2 \big]}} - n {\color{#C62828}{E \big[ \overline{X}^2 \big]}}$$
 
 From the variance property $\mbox{Var}(Y) = E(Y^2) - \big( E(Y) \big)^2$, we know for any random variable $Y$, we have $E(Y^2) = \mbox{Var}(Y) + \big( E(Y) \big)^2$. Applying this property to each $X_i$ and $\overline{X}$ (which is a linear combination of random variables), we have
 
-$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n \bigg( {\color{dodgerblue}{ \mbox{Var} \big[ X_i \big] + \left( E \big[ X_i \big] \right)^2 }} \bigg) - n \left( {\color{tomato}{\mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2}} \right)$$
+$$E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] =  \sum_{i=1}^n \bigg( {\color{#005FCC}{ \mbox{Var} \big[ X_i \big] + \left( E \big[ X_i \big] \right)^2 }} \bigg) - n \left( {\color{#C62828}{\mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2}} \right)$$
 
-From the first summation on the right side, we have ${\color{dodgerblue}{ \mbox{Var} \big[ X_i \big] + \left( E \big[ X_i \big] \right)^2 = \sigma^2 + \mu^2}}$. Recall from the Central Limit Theorem for Means, we have $\mbox{Var} \big[ \overline{X} \big] = \frac{\sigma^2}{n}$ and  $E \big[  \overline{X} \big] = \mu$, and thus we have ${\color{tomato}{\mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2 =\frac{\sigma^2}{n} + \mu^2 }}$. Thus, we have
+From the first summation on the right side, we have ${\color{#005FCC}{ \mbox{Var} \big[ X_i \big] + \left( E \big[ X_i \big] \right)^2 = \sigma^2 + \mu^2}}$. Recall from the Central Limit Theorem for Means, we have $\mbox{Var} \big[ \overline{X} \big] = \frac{\sigma^2}{n}$ and  $E \big[  \overline{X} \big] = \mu$, and thus we have ${\color{#C62828}{\mbox{Var} \big[ \overline{X} \big] + \left( E \big[  \overline{X} \big]\right)^2 =\frac{\sigma^2}{n} + \mu^2 }}$. Thus, we have
 
 $$\begin{aligned}
-E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &=  \sum_{i=1}^n {\color{dodgerblue}{ \left( \sigma^2 + \mu^2 \right)}} - n \left( {\color{tomato}{\frac{\sigma^2}{n}}} + {\color{tomato}{ \mu^2}} \right) \\
+E\bigg[ \sum_{i=1}^n (X_i - \overline{X})^2 \bigg] &=  \sum_{i=1}^n {\color{#005FCC}{ \left( \sigma^2 + \mu^2 \right)}} - n \left( {\color{#C62828}{\frac{\sigma^2}{n}}} + {\color{#C62828}{ \mu^2}} \right) \\
 &= n(\sigma^2 + \mu^2) - \sigma^2 - n\mu^2 \\
 &= (n-1) \sigma^2.
 \end{aligned}$$
@@ -1188,29 +1188,29 @@ $$\mbox{MSE} \big[ \hat{\theta} \big] = \mbox{Var} \big[\hat{\theta} \big] + \le
 ---
 
 
-We begin with the definition, add and subtract ${\color{tomato}{E \big[ \hat{\theta} \big]}}$ inside the expected value, regroup terms inside the expected value, and finally break up the linear combination inside the expected value to get the result below.
+We begin with the definition, add and subtract ${\color{#C62828}{E \big[ \hat{\theta} \big]}}$ inside the expected value, regroup terms inside the expected value, and finally break up the linear combination inside the expected value to get the result below.
 
 $$\begin{aligned}
 \mbox{MSE} \big[ \hat{\theta} \big] &= E \big[ (\hat{\theta}-\theta)^2 \big] \\
-&= E \bigg[ \left( \hat{\theta} {\color{tomato}{- E \big[ \hat{\theta} \big] + E \big[ \hat{\theta} \big]}} -\theta \right)^2 \bigg] \\
-&= E \bigg[ \left( {\color{tomato}{(\hat{\theta} - E \big[ \hat{\theta} \big])}} + {\color{dodgerblue}{(E \big[ \hat{\theta} \big] -\theta)}} \right)^2 \bigg] \\
-&= E \bigg[ {\color{tomato}{(\hat{\theta} - E \big[ \hat{\theta} \big])}}^2 + 2{\color{tomato}{(\hat{\theta} - E \big[ \hat{\theta} \big])}}{\color{dodgerblue}{(E \big[ \hat{\theta} \big] -\theta)}} +  {\color{dodgerblue}{(E \big[ \hat{\theta} \big] -\theta)}}^2 \bigg] \\
+&= E \bigg[ \left( \hat{\theta} {\color{#C62828}{- E \big[ \hat{\theta} \big] + E \big[ \hat{\theta} \big]}} -\theta \right)^2 \bigg] \\
+&= E \bigg[ \left( {\color{#C62828}{(\hat{\theta} - E \big[ \hat{\theta} \big])}} + {\color{#005FCC}{(E \big[ \hat{\theta} \big] -\theta)}} \right)^2 \bigg] \\
+&= E \bigg[ {\color{#C62828}{(\hat{\theta} - E \big[ \hat{\theta} \big])}}^2 + 2{\color{#C62828}{(\hat{\theta} - E \big[ \hat{\theta} \big])}}{\color{#005FCC}{(E \big[ \hat{\theta} \big] -\theta)}} +  {\color{#005FCC}{(E \big[ \hat{\theta} \big] -\theta)}}^2 \bigg] \\
 &=  E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big])^2 \bigg] + 2 E \bigg[(\hat{\theta} - E \big[ \hat{\theta} \big]) (E \big[ \hat{\theta} \big] -\theta) \bigg] + E \bigg[ (E \big[ \hat{\theta} \big] -\theta)^2 \bigg]
 \end{aligned}$$
 
 
 By definition of the variance, we have
 
-$${\color{tomato}{E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big])^2 \bigg] = \mbox{Var} \big[ \hat{\theta} \big]}}.$$ {#eq-var-hat}
+$${\color{#C62828}{E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big])^2 \bigg] = \mbox{Var} \big[ \hat{\theta} \big]}}.$$ {#eq-var-hat}
 
 By definition of bias of an estimator, we have
 
-$${\color{dodgerblue}{E \bigg[ (E \big[ \hat{\theta} \big] -\theta)^2 \bigg] = E \bigg[ \big( \mbox{Bias}(\hat{\theta}) \big)^2 \bigg] =  \bigg( \mbox{Bias}(\hat{\theta}) \bigg)^2}}.$$ {#eq-bias-hat}
+$${\color{#005FCC}{E \bigg[ (E \big[ \hat{\theta} \big] -\theta)^2 \bigg] = E \bigg[ \big( \mbox{Bias}(\hat{\theta}) \big)^2 \bigg] =  \bigg( \mbox{Bias}(\hat{\theta}) \bigg)^2}}.$$ {#eq-bias-hat}
 
 - Note $\mbox{Bias}(\hat{\theta})$ is a constant value which might be unknown, but it is not a random variable. 
 - The expected value of a constant is the value of the constant, thus $E \bigg[ \big( \mbox{Bias}(\hat{\theta}) \big)^2 \bigg] =  \bigg( \mbox{Bias}(\hat{\theta}) \bigg)^2$.
 
-$${\color{mediumseagreen}{
+$${\color{#18794E}{
 \begin{aligned}
 E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big]) (E \big[ \hat{\theta} \big] -\theta) \bigg] &= E \bigg[ \hat{\theta} \cdot E \big[ \hat{\theta} \big] - \hat{\theta} \cdot \theta - \bigg( E \big[ \hat{\theta} \big] \bigg)^2 + E \big[ \hat{\theta} \big] \cdot \theta \bigg] \\
 &=  E \big[ \hat{\theta} \big]  E \big[ \hat{\theta} \big]  - E \big[ \theta \big] E \big[ \hat{\theta} \big] - \bigg( E \big[ \hat{\theta} \big] \bigg)^2 + E \big[ \theta \big] E \big[ \hat{\theta} \big] \\
@@ -1222,8 +1222,8 @@ E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big]) (E \big[ \hat{\theta} \big]
 Using the results in (@eq-var-hat), (@eq-bias-hat), and (@eq-middle-stuff), we have
 
 $$\begin{aligned}
-\mbox{MSE} \big[ \hat{\theta} \big] &= {\color{tomato}{E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big])^2 \bigg] }} + 2 {\color{mediumseagreen}{ E \bigg[(\hat{\theta} - E \big[ \hat{\theta} \big]) (E \big[ \hat{\theta} \big] -\theta) \bigg] }} + {\color{dodgerblue}{E \bigg[ (E \big[ \hat{\theta} \big] -\theta)^2 \bigg] }} \\
-&= {\color{tomato}{\mbox{Var} \big[ \hat{\theta} \big]}} + 2 \cdot {\color{mediumseagreen}{0}} + {\color{dodgerblue}{\left( \mbox{Bias}(\hat{\theta}) \right)^2}} \\
+\mbox{MSE} \big[ \hat{\theta} \big] &= {\color{#C62828}{E \bigg[ (\hat{\theta} - E \big[ \hat{\theta} \big])^2 \bigg] }} + 2 {\color{#18794E}{ E \bigg[(\hat{\theta} - E \big[ \hat{\theta} \big]) (E \big[ \hat{\theta} \big] -\theta) \bigg] }} + {\color{#005FCC}{E \bigg[ (E \big[ \hat{\theta} \big] -\theta)^2 \bigg] }} \\
+&= {\color{#C62828}{\mbox{Var} \big[ \hat{\theta} \big]}} + 2 \cdot {\color{#18794E}{0}} + {\color{#005FCC}{\left( \mbox{Bias}(\hat{\theta}) \right)^2}} \\
 &= \mbox{Var} \big[ \hat{\theta} \big] + \left( \mbox{Bias}(\hat{\theta}) \right)^2.
 \end{aligned}$$
 

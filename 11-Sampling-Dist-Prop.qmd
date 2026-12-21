@@ -38,7 +38,7 @@ Below are some observations to help guide our investigation in this section:
 - Political affiliation is measured as a categorical variable.
   - In the jury example, we consider two classes: "Independent" and "Not Independent".
   
-There is no natural "mean" to consider in this context since the data is categorical. We can however count the number of Independents in a pool of 20 randomly selected jurors and consider what is fair proportional representation? Constructing a sampling distribution for the <span style="color:dodgerblue">**proportion**</span> of Independents on a randomly selected jury pool is more helpful than considering a distribution of sample means in this situation. 
+There is no natural "mean" to consider in this context since the data is categorical. We can however count the number of Independents in a pool of 20 randomly selected jurors and consider what is fair proportional representation? Constructing a sampling distribution for the <span style="color:#005FCC">**proportion**</span> of Independents on a randomly selected jury pool is more helpful than considering a distribution of sample means in this situation. 
 
 
 # Sampling from a Binomial Distribution
@@ -56,11 +56,11 @@ We can use a sampling distribution of proportions to help analyze statistical qu
 - We have a population in mind. *For example, all eligible jurors.*
 - A sample size. *For example, $n=20$ people in a jury pool.*
 - Count the number of "successes" in each sample. *How many independents, $X$, are in the pool?*
-  - We can model the probability of $X$ "successes" with a <span style="color:dodgerblue">**binomial distribution**</span>. 
-- Calculate the corresponding <span style="color:dodgerblue">**sample proportion**</span> that we denote $\color{dodgerblue}{\hat{p}}$.
+  - We can model the probability of $X$ "successes" with a <span style="color:#005FCC">**binomial distribution**</span>. 
+- Calculate the corresponding <span style="color:#005FCC">**sample proportion**</span> that we denote $\color{#005FCC}{\hat{p}}$.
  
 
-$$\color{dodgerblue}{\boxed{
+$$\color{#005FCC}{\boxed{
 \hat{p} = \frac{\mbox{Number of successes}}{\mbox{Size of sample}} = \frac{X}{n}
 }}.$$
 
@@ -69,7 +69,7 @@ The $\hat{p}$ symbol for a sample proportion is pronounced "p hat".
 :::
 
 
-A <span style="color:dodgerblue">**sampling distribution of proportions**</span> is a distribution of the sample proportions, $\hat{P}$, computed from many (or all) random samples each size $n$ picked independently from the same  population (with probability $p$ of picking a "success").
+A <span style="color:#005FCC">**sampling distribution of proportions**</span> is a distribution of the sample proportions, $\hat{P}$, computed from many (or all) random samples each size $n$ picked independently from the same  population (with probability $p$ of picking a "success").
 
 
 ## Question 1
@@ -379,16 +379,16 @@ Using formulas from [Question 3a] and [properties of expected value and variance
 ---
 
 Let $X \sim \mbox{Binom}(n,p)$ be a binomial random variable, and let $\widehat{P} = \frac{X}{n}$ denote the distribution of sample proportions.
-Then if the sample size $n$ satisfies <span style="color:dodgerblue">**both** $\mathbf{np \geq 10}$ and $\mathbf{n(1-p) \geq 10}$</span> , the sampling distribution for $\widehat{P}$ will:
+Then if the sample size $n$ satisfies <span style="color:#005FCC">**both** $\mathbf{np \geq 10}$ and $\mathbf{n(1-p) \geq 10}$</span> , the sampling distribution for $\widehat{P}$ will:
 
--   Be approximately <span style="color:dodgerblue">**normally distributed**</span>.
--   Have mean $\color{dodgerblue}{E(\hat{P}) = \mu_{\widehat{P}} =p}$.
--   Have <span style="color:dodgerblue">**standard error**</span> $\color{dodgerblue}{\mbox{SE}(\widehat{P}) = \sigma_{\hat{P}} =  \sqrt{\frac{p(1-p)}{n}}}$.
+-   Be approximately <span style="color:#005FCC">**normally distributed**</span>.
+-   Have mean $\color{#005FCC}{E(\hat{P}) = \mu_{\widehat{P}} =p}$.
+-   Have <span style="color:#005FCC">**standard error**</span> $\color{#005FCC}{\mbox{SE}(\widehat{P}) = \sigma_{\hat{P}} =  \sqrt{\frac{p(1-p)}{n}}}$.
   - The standard error measures the variability in sample proportions due to the randomness in sampling.
 
-We summarize the results of the <span style="color:dodgerblue">**Central Limit Theorem (CLT) for Proportions**</span> more concisely below:
+We summarize the results of the <span style="color:#005FCC">**Central Limit Theorem (CLT) for Proportions**</span> more concisely below:
 
-$$\color{dodgerblue}{\boxed{ \widehat{P} \sim N \left( \mu_{\widehat{P}} , \sigma_{\widehat{P}} \right) = N \left( p  , \sqrt{\frac{p(1-p)}{n}} \right) \qquad \mbox{ as long as both } np \geq 10 \mbox{ and } n(1-p) \geq 10.}}$$
+$$\color{#005FCC}{\boxed{ \widehat{P} \sim N \left( \mu_{\widehat{P}} , \sigma_{\widehat{P}} \right) = N \left( p  , \sqrt{\frac{p(1-p)}{n}} \right) \qquad \mbox{ as long as both } np \geq 10 \mbox{ and } n(1-p) \geq 10.}}$$
 
 
 :::{.callout-note}
@@ -477,7 +477,7 @@ sd(samp.prop)
 
 - The code cell below uses a **quantile-quantile plot** to compare the distribution of sample proportions from our simulation to the standard normal distribution.
   
-  - <span style="color:mediumseagreen">**The sampling distribution distribution is fairly close to the line in the qq-plot!**</span>
+  - <span style="color:#18794E">**The sampling distribution distribution is fairly close to the line in the qq-plot!**</span>
 
 ```{r}
 #| eval: true
@@ -485,10 +485,10 @@ qqnorm(samp.prop)
 qqline(samp.prop)
 ```
 
-- We see <span style="color:mediumseagreen">**all three results regarding the center, spread, and shape of the sampling distribution of sample proportions are reasonably accurate**</span> in the jury pool example even though the conditions of the "rule" are not quite satisfied.
+- We see <span style="color:#18794E">**all three results regarding the center, spread, and shape of the sampling distribution of sample proportions are reasonably accurate**</span> in the jury pool example even though the conditions of the "rule" are not quite satisfied.
 
 
-In the statement of the Central Limit Theorem for proportions, we state the theorem applies as long as <span style="color:dodgerblue">**both $np \geq 10$ and $n(1-p) \geq 10$**</span>. 
+In the statement of the Central Limit Theorem for proportions, we state the theorem applies as long as <span style="color:#005FCC">**both $np \geq 10$ and $n(1-p) \geq 10$**</span>. 
 
 ```{r}
 #| eval: true
@@ -531,21 +531,21 @@ qqline(samp.prop.n100)
 ```
 
 
-- The $np \geq 10$ and $n(1-p) \geq 10$ criterion is <span style="color:tomato">not a set rule</span> that *must* be satisfied.
+- The $np \geq 10$ and $n(1-p) \geq 10$ criterion is <span style="color:#C62828">not a set rule</span> that *must* be satisfied.
   - If the conditions are met, then a normal distribution is a good approximation.
   - If the conditions are not met, then a normal distribution *may* still be a good approximation. Compare distributions!
   
-- <span style="color:dodgerblue">**Whether a normal distribution is a good approximation depends on both the sample size $n$ and the proportion $p$.**</span>
+- <span style="color:#005FCC">**Whether a normal distribution is a good approximation depends on both the sample size $n$ and the proportion $p$.**</span>
   - The larger $n$ is, the better the more normal ($p$ closer to 1 or 0 can be okay).
   - The closer $p$ is to $0.5$, the more normal (smaller $n$ can be okay).
   
-- <span style="color:dodgerblue">**It is always a good to compare/check numerical and theoretical results to be sure!**</span>
+- <span style="color:#005FCC">**It is always a good to compare/check numerical and theoretical results to be sure!**</span>
 
 If our sample is not large enough (either $np < 10$ or $n(1-p) < 10$) then sampling distribution of the sample proportions:
 
-- <span style="color:mediumseagreen">**Will still satisfy $E(\widehat{P}) = p$.**</span>
-- <span style="color:mediumseagreen">**Will still have standard error $\mbox{SE}( \widehat{P}) = \sqrt{\frac{p(1-p)}{n}}$.**</span>
-- <span style="color:tomato">**But may NOT be normally distributed.**</span>
+- <span style="color:#18794E">**Will still satisfy $E(\widehat{P}) = p$.**</span>
+- <span style="color:#18794E">**Will still have standard error $\mbox{SE}( \widehat{P}) = \sqrt{\frac{p(1-p)}{n}}$.**</span>
+- <span style="color:#C62828">**But may NOT be normally distributed.**</span>
 
 
 # Comparing Binomial and Normal Distributions
@@ -589,11 +589,11 @@ Consider the same jury pool example where we randomly select a jury from a popul
 
 ---
 
-In the jury pool example, the discrete binomial distribution $X \sim \mbox{Binom}(20, 0.42)$ is used to identify the probability of getting exactly $X$ Independents in a jury of $n=20$. From the CLT for proportions, we have $\color{dodgerblue}{\widehat{P} \sim N \left(p , \sqrt{\frac{p(1-p)}{n}} \right) = N(0.42, 0.1104)}$, which is also equivalent to the approximation $\color{dodgerblue}{X \sim N \left( np , \sqrt{np(1-p)} \right) = N(8.4, 2.2073)}$. The figure below illustrates and compares how we can use different distributions to estimate the same probabilities.
+In the jury pool example, the discrete binomial distribution $X \sim \mbox{Binom}(20, 0.42)$ is used to identify the probability of getting exactly $X$ Independents in a jury of $n=20$. From the CLT for proportions, we have $\color{#005FCC}{\widehat{P} \sim N \left(p , \sqrt{\frac{p(1-p)}{n}} \right) = N(0.42, 0.1104)}$, which is also equivalent to the approximation $\color{#005FCC}{X \sim N \left( np , \sqrt{np(1-p)} \right) = N(8.4, 2.2073)}$. The figure below illustrates and compares how we can use different distributions to estimate the same probabilities.
 
 - The precise, binomial distribution $X \sim \mbox{Binom}(20, 0.42)$ is plotted as a histogram.
   - In [Question 7], we used $X \sim \mbox{Binom}(20, 0.42)$ to calculate $P(X \leq 5) = 0.0922$. 
-  - The <span style="color:dodgerblue">normal approximation for $X$ is $N \big( np, \sqrt{np(1-p)} \big) = N (8.4, 2.2073)$</span> and plotted in blue.
+  - The <span style="color:#005FCC">normal approximation for $X$ is $N \big( np, \sqrt{np(1-p)} \big) = N (8.4, 2.2073)$</span> and plotted in blue.
 
 ```{r}
 #| eval: true
@@ -632,7 +632,7 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
 # first plot normal dist   
   stat_function(fun = dnorm,  # plot gaussian
                 args = c(mean = mean, sd = sd),  
-                col = "dodgerblue",
+                col = "#005FCC",
                 size=1) +
 # next superimpose binomial on top of normal
     geom_bar(stat="identity",  # plot P(X=x) as discrete bars
@@ -644,7 +644,7 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
        y = "Density") +
 # add text annotations  
   annotate("text", x=10, y=0.175,
-           size=5, col="dodgerblue", hjust = 0, 
+           size=5, col="#005FCC", hjust = 0, 
            label= "Normal: X ~ N(8.4, 2.2073)") +  
   annotate("text", x=10, y=0.15, 
            size=5, col="black", hjust = 0, 
@@ -660,17 +660,17 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
 ```
 
 -   In [Question 5], we used the CLT for proportions to approximate $P(\widehat{P} \leq 0.25) \approx P( X \leq 5) \approx 0.0617$.
-  -   The region corresponding to the approximation $\color{tomato}{P( X \leq 5) \approx 0.0617}$ is shaded in red.
+  -   The region corresponding to the approximation $\color{#C62828}{P( X \leq 5) \approx 0.0617}$ is shaded in red.
   - This is the area to right of $X=5$ below graph of the normal approximation for $X$ given by $N (8.4, 2.2073)$. 
 -   Comparing areas in the figure below, we see the area shaded in red is smaller than the actual area of the rectangles over $X=0,1,2,3,4, \mbox{ and } 5$.
-    -   Using a normal distribution to approximate areas below a binomial distribution will result in an <span style="color:dodgerblue">**underestimate**</span>.
+    -   Using a normal distribution to approximate areas below a binomial distribution will result in an <span style="color:#005FCC">**underestimate**</span>.
         
         
 
-- <span style="color:dodgerblue">**Using a normal distribution to approximate the binomial distribution**</span>, we have $\color{dodgerblue}{\widehat{P} \sim N(0.42, 0.1104)}$.
-  - In [Question 5], we used the CLT for proportions to calculate $\color{dodgerblue}{P(\widehat{P} \leq 0.25) = P( X \leq 5) \approx 0.0617}$.
+- <span style="color:#005FCC">**Using a normal distribution to approximate the binomial distribution**</span>, we have $\color{#005FCC}{\widehat{P} \sim N(0.42, 0.1104)}$.
+  - In [Question 5], we used the CLT for proportions to calculate $\color{#005FCC}{P(\widehat{P} \leq 0.25) = P( X \leq 5) \approx 0.0617}$.
   - Comparing areas in the figure below, we see the area shaded in red is smaller than the actual area of the rectangles over $X=0,1,2,3,4, \mbox{ and } 5$.
-  - Using a normal distribution to approximate $P(\widehat{P} \leq 0.25)$ results in an <span style="color:dodgerblue">**underestimate**</span>.
+  - Using a normal distribution to approximate $P(\widehat{P} \leq 0.25)$ results in an <span style="color:#005FCC">**underestimate**</span>.
 
 
 ```{r}
@@ -679,10 +679,10 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
 ggplot(df, aes(x = x, y = y)) +  #  plot df columns along x,y-axes
 # first plot normal dist with parts shaded
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "tomato", size = 1,
+            color = "#005FCC", fill = "#C62828", size = 1,
             xlim = c(xmin, 5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA, size = 1,
+            color = "#005FCC", fill = NA, size = 1,
             xlim = c(5, xmax)) +
 # then superimpose binomial
   geom_bar(stat="identity",  # plot P(X=x) as discrete bars
@@ -694,7 +694,7 @@ ggplot(df, aes(x = x, y = y)) +  #  plot df columns along x,y-axes
        y = "Density") +
 # add text annotations  
   annotate("text", x=10, y=0.175,
-           size=5, col="dodgerblue", hjust = 0, 
+           size=5, col="#005FCC", hjust = 0, 
            label= "Normal: X ~ N(8.4, 2.2073)") +  
   annotate("text", x=10, y=0.15, 
            size=5, col="black", hjust = 0, 
@@ -714,7 +714,7 @@ ggplot(df, aes(x = x, y = y)) +  #  plot df columns along x,y-axes
 
 ---
 
-In the previous plot, we note using a normal distribution to approximate a binomial distribution results in an underestimate since we miss capturing some of the rectangular area below the binomial distribution.  We can improve the estimates we obtain using a normal distribution by including some additional area using a <font color="dodgerblue">**continuity correction**</font> as follows. 
+In the previous plot, we note using a normal distribution to approximate a binomial distribution results in an underestimate since we miss capturing some of the rectangular area below the binomial distribution.  We can improve the estimates we obtain using a normal distribution by including some additional area using a <font color="#005FCC">**continuity correction**</font> as follows. 
 
 To more accurately calculate $P( a \leq X \leq b)$ where $a < b$ are integers, then we apply the following correction:
 
@@ -724,12 +724,12 @@ To more accurately calculate $P( a \leq X \leq b)$ where $a < b$ are integers, t
 If we use the CLT for proportions to approximate the distribution of sample proportions as
 $\widehat{P} \sim N \left( p, \sqrt{\frac{p(1-p)}{n}} \right)$, then using proportions, the two corrected cutoffs will be:
 
-- <span style="color:dodgerblue">**Corrected lower sample proportion is $\hat{p}^*_{\rm lower} = \dfrac{a-0.5}{n}$.**</span>
-- <span style="color:dodgerblue">**Corrected upper sample proportion is $\hat{p}^*_{\rm upper} = \dfrac{b+0.5}{n}$.**</span>
+- <span style="color:#005FCC">**Corrected lower sample proportion is $\hat{p}^*_{\rm lower} = \dfrac{a-0.5}{n}$.**</span>
+- <span style="color:#005FCC">**Corrected upper sample proportion is $\hat{p}^*_{\rm upper} = \dfrac{b+0.5}{n}$.**</span>
 
 Applying a continuity correction to sample proportions, we have an improved estimate:
 
-$$\color{dodgerblue}{P( a \leq X \leq b) \approx  P \left( \frac{a-0.5}{n} < \widehat{P} < \frac{b+0.5}{n} \right)}.$$
+$$\color{#005FCC}{P( a \leq X \leq b) \approx  P \left( \frac{a-0.5}{n} < \widehat{P} < \frac{b+0.5}{n} \right)}.$$
 
 ## Plot of Exact Area Under Binomial Distribution
 
@@ -750,7 +750,7 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
 # first plot normal dist   
   stat_function(fun = dnorm,  # plot gaussian
                 args = c(mean = mean, sd = sd),  
-                col = "dodgerblue",
+                col = "#005FCC",
                 size=1) +
   labs(title = TeX(r"(Exact value of $P(a \leq X \leq b)$ Using Binomial Dist)"),  # main label
        x = "X, number of successes",  # x-axis label
@@ -769,7 +769,7 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
 
 ---
 
-If we use the CLT for proportions we get $\widehat{P} \sim N \left( p, \sqrt{\frac{p(1-p)}{n}} \right)$. Using the CLT for proportions without applying a continuity correction, we get an <span style="color:tomato">**underestimate $P \left( \frac{a}{n} \leq \widehat{P} \leq \frac{b}{n} \right) \approx$ that is shaded in red below**</span>. Notice there is gray shaded area under the binomial distribution that is missing from the shaded region under the normal distribution.
+If we use the CLT for proportions we get $\widehat{P} \sim N \left( p, \sqrt{\frac{p(1-p)}{n}} \right)$. Using the CLT for proportions without applying a continuity correction, we get an <span style="color:#C62828">**underestimate $P \left( \frac{a}{n} \leq \widehat{P} \leq \frac{b}{n} \right) \approx$ that is shaded in red below**</span>. Notice there is gray shaded area under the binomial distribution that is missing from the shaded region under the normal distribution.
 
 
 ```{r}
@@ -780,13 +780,13 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
            fill = Success2,
            color = "black") +  
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA, size = 1,
+            color = "#005FCC", fill = NA, size = 1,
             xlim = c(xmin, 5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "tomato", size = 1,
+            color = "#005FCC", fill = "#C62828", size = 1,
             xlim = c(5, 8)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA, size = 1,
+            color = "#005FCC", fill = NA, size = 1,
             xlim = c(8, xmax)) +
   labs(title = TeX(r"(No Continuiuty Correction: Approximation for $P \left( \frac{a}{n} \leq \widehat{P} \leq \frac{b}{n} \right)$)"), 
        x = "X, number of successes",  # x-axis label
@@ -808,8 +808,8 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
 ---
 
 Using the CLT for proportions along with a continuity correction, we get
-an <span style="color:dodgerblue">**improved estimate
-$P \left( \frac{a-0.5}{n} \leq \widehat{P} \leq \frac{b+0.5}{n} \right)$**</span> which is the <span style="color:tomato">red region</span> plus the <span style="color:dodgerblue">additional area in the two blue strips</span>. The sum of the red and blue areas under the normal distribution is a much better approximation for the exact area under the binomial distribution.
+an <span style="color:#005FCC">**improved estimate
+$P \left( \frac{a-0.5}{n} \leq \widehat{P} \leq \frac{b+0.5}{n} \right)$**</span> which is the <span style="color:#C62828">red region</span> plus the <span style="color:#005FCC">additional area in the two blue strips</span>. The sum of the red and blue areas under the normal distribution is a much better approximation for the exact area under the binomial distribution.
 
 -   There is a little extra area beneath the normal curve that is not included in any of the rectangular bars under the binomial distribution.
 -   The extra area under the normal distribution approximately balances out the remaining gray rectangular areas missed above the normal distribution.
@@ -823,19 +823,19 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
            fill = Success2,
            color = "black") +  
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA, size = 1,
+            color = "#005FCC", fill = NA, size = 1,
             xlim = c(xmin, 4.5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "dodgerblue", size = 1,
+            color = "#005FCC", fill = "#005FCC", size = 1,
             xlim = c(4.5, 5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "tomato", size = 1,
+            color = "#005FCC", fill = "#C62828", size = 1,
             xlim = c(5, 8)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "dodgerblue", size = 1,
+            color = "#005FCC", fill = "#005FCC", size = 1,
             xlim = c(8, 8.5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA, , size = 1,
+            color = "#005FCC", fill = NA, , size = 1,
             xlim = c(8.5, xmax)) +
     labs(title = TeX(r"(Applying Continuiuty Correction:  $P \left( \frac{a-0.5}{n} \leq \widehat{P} \leq \frac{b+0.5}{n} \right)$)"), 
        x = "X, number of successes",  # x-axis label
@@ -1014,7 +1014,7 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
            color = "black") +  
   stat_function(fun = dnorm,  # plot gaussian
                 args = c(mean = mean, sd = sd),  
-                col = "dodgerblue",
+                col = "#005FCC",
                 size=1) +
   labs(title = TeX(r"(Using Binomial Dist:  $P \left( 66 \leq X \leq 72 \right)$)"), 
        x = "X",  # x-axis label
@@ -1056,19 +1056,19 @@ ggplot(df, aes(x = x, y = y)) +  # plot df columns along x,y-axes
            fill = Success3,
            color = "black") +  
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA,  size = 1,
+            color = "#005FCC", fill = NA,  size = 1,
             xlim = c(xmin, 65.5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "dodgerblue",  size = 1,
+            color = "#005FCC", fill = "#005FCC",  size = 1,
             xlim = c(65.5, 66)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "tomato",  size = 1,
+            color = "#005FCC", fill = "#C62828",  size = 1,
             xlim = c(66, 72)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = "dodgerblue",  size = 1,
+            color = "#005FCC", fill = "#005FCC",  size = 1,
             xlim = c(72, 72.5)) +
   geom_area(stat = "function", fun = dnorm, args = c(mean = mean, sd = sd), 
-            color = "dodgerblue", fill = NA, size = 1,
+            color = "#005FCC", fill = NA, size = 1,
             xlim = c(72.5, xmax)) +
     labs(title = TeX(r"(Applying Continuiuty Correction:  $P \left( \frac{65.5}{150} \leq \widehat{P} \leq \frac{72.5}{150} \right)$)"), 
        x = "X",  # x-axis label
