@@ -23,11 +23,11 @@ randomness in the sampling process, and we will need to account for some
 uncertainty in our predictions. Statistics relies on theory and applications 
 from probability to help quantify the uncertainty in our models and estimates. 
 
-- <span style="color:dodgerblue">**If we know the make up of a population, we can use probability to predict the likelihood that certain outcomes occur.**</span>
+- <span style="color:#005FCC">**If we know the make up of a population, we can use probability to predict the likelihood that certain outcomes occur.**</span>
   - If we know a six-sided is fair, what is the probability of rolling the die 10 times and getting exactly 4 rolls that land on 1?
 
   
-- <span style="color:dodgerblue">**We use statistics to go in the reverse direction. Namely, how can we make predictions about a population from a random sample of data.**</span>
+- <span style="color:#005FCC">**We use statistics to go in the reverse direction. Namely, how can we make predictions about a population from a random sample of data.**</span>
   - We want to determine whether or not a six-sided die is fair. We roll the die 100 times and get 40 rolls that land on 1. Is the die fair?
   - We will need to use probability to answer statistical questions and make inferences about a population.
 
@@ -35,11 +35,11 @@ from probability to help quantify the uncertainty in our models and estimates.
 
 ---
 
-A <span style="color:dodgerblue">**statistical experiment or observation**</span> is any random activity that results in a definite outcome.
+A <span style="color:#005FCC">**statistical experiment or observation**</span> is any random activity that results in a definite outcome.
 
--   The <span style="color:dodgerblue">**sample space**</span>, $\color{dodgerblue}{\Omega}$, is the set of all possible outcomes of an experiment.
--   An <span style="color:dodgerblue">**outcome**</span>, $\color{dodgerblue}{\omega}$, is a result from an experiment or observation.
--   An <span style="color:dodgerblue">**event**</span>, $\color{dodgerblue}{A}$, is a collection of one or more outcomes from an experiment or observation.
+-   The <span style="color:#005FCC">**sample space**</span>, $\color{#005FCC}{\Omega}$, is the set of all possible outcomes of an experiment.
+-   An <span style="color:#005FCC">**outcome**</span>, $\color{#005FCC}{\omega}$, is a result from an experiment or observation.
+-   An <span style="color:#005FCC">**event**</span>, $\color{#005FCC}{A}$, is a collection of one or more outcomes from an experiment or observation.
 
 
 ## Example: Rolling a Fair Six-Sided Die
@@ -224,17 +224,17 @@ Use the code cell below to compute each of the probabilities (i)-(v).
 
 Summarize results below
 
-i.  The probability that a randomly selected person in the study was not released is ${\color{dodgerblue}{P(N)=??}}$.
+i.  The probability that a randomly selected person in the study was not released is ${\color{#005FCC}{P(N)=??}}$.
 
-ii. The probability that a randomly selected person in the study was Black is ${\color{dodgerblue}{P(B)=??}}.$
+ii. The probability that a randomly selected person in the study was Black is ${\color{#005FCC}{P(B)=??}}.$
 
-iii. The probability that a randomly selected person in the study was not released and was Black is ${\color{dodgerblue}{P(N \cap B)=??}}$.
+iii. The probability that a randomly selected person in the study was not released and was Black is ${\color{#005FCC}{P(N \cap B)=??}}$.
 
-iv. The probability that a randomly selected person in the study was not released or was Black is ${\color{dodgerblue}{P(N \cup B)=??}}$.
+iv. The probability that a randomly selected person in the study was not released or was Black is ${\color{#005FCC}{P(N \cup B)=??}}$.
 
 v.  Given that a person was Black, what is the probability they were not released?
 
- $${\color{dodgerblue}{P(N \ | \ B)=??}}$$
+ $${\color{#005FCC}{P(N \ | \ B)=??}}$$
 
 
 ### Question 3d
@@ -262,13 +262,13 @@ Based on the data from this study, do you believe Black arrestees are more, less
 
 Let $A$ and $B$ denote two events in sample space $\Omega$, then
 
--   $\color{dodgerblue}{P(A)}$ is the probability that event $A$ occurs.
--   $\color{dodgerblue}{P(A^C) = P(\bar{A}) = P(A')}$ is the probability that event $A$ <span style="color:dodgerblue">**does NOT occur**</span>.
-  -   The notation $\color{dodgerblue}{A^C}$, $\color{dodgerblue}{\bar{A}}$, or $\color{dodgerblue}{A'}$ are used to denote the <span style="color:dodgerblue">**complement**</span> of $A$.
--   $\color{dodgerblue}{P(A \cap B)}$ is the probability that events $A$ <span style="color:dodgerblue">**and**</span> $B$ both occur.
--   $\color{dodgerblue}{P(A \cup B)}$ is the probability that either event $A$ <span style="color:dodgerblue">**or**</span> event $B$ occurs (or both $A$ and $B$ occur).
--   $\color{dodgerblue}{P(B \ | \ A )}$ is the <span style="color:dodgerblue">**conditional probability**</span> that event $B$ occurs <span style="color:dodgerblue">**given that**</span> event $A$ occurs.
--   $\color{dodgerblue}{P(A - B)}$ is the probability that <span style="color:dodgerblue">**event A occurs and event B does not occur**</span>.
+-   $\color{#005FCC}{P(A)}$ is the probability that event $A$ occurs.
+-   $\color{#005FCC}{P(A^C) = P(\bar{A}) = P(A')}$ is the probability that event $A$ <span style="color:#005FCC">**does NOT occur**</span>.
+  -   The notation $\color{#005FCC}{A^C}$, $\color{#005FCC}{\bar{A}}$, or $\color{#005FCC}{A'}$ are used to denote the <span style="color:#005FCC">**complement**</span> of $A$.
+-   $\color{#005FCC}{P(A \cap B)}$ is the probability that events $A$ <span style="color:#005FCC">**and**</span> $B$ both occur.
+-   $\color{#005FCC}{P(A \cup B)}$ is the probability that either event $A$ <span style="color:#005FCC">**or**</span> event $B$ occurs (or both $A$ and $B$ occur).
+-   $\color{#005FCC}{P(B \ | \ A )}$ is the <span style="color:#005FCC">**conditional probability**</span> that event $B$ occurs <span style="color:#005FCC">**given that**</span> event $A$ occurs.
+-   $\color{#005FCC}{P(A - B)}$ is the probability that <span style="color:#005FCC">**event A occurs and event B does not occur**</span>.
 
 
 # Properties of Probability
@@ -279,18 +279,18 @@ We can generalize the calculations from the previous study on people arrested fo
 
 Let $A$ and $B$ denote two events in sample space $\Omega$, then
 
--   <span style="color:dodgerblue">**Additive property**</span>: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
--   <span style="color:dodgerblue">**Bayes' Theorem**</span>: $\displaystyle P(B | A) = \frac{P(A \cap B)}{P(A)}$
--   <span style="color:dodgerblue">**Multiplicative property**</span>: $P(A \cap B) = P(A) \cdot P(B | A)$
--   <span style="color:dodgerblue">**Complement property**</span>: $P(A^C) = 1 - P(A)$
+-   <span style="color:#005FCC">**Additive property**</span>: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
+-   <span style="color:#005FCC">**Bayes' Theorem**</span>: $\displaystyle P(B | A) = \frac{P(A \cap B)}{P(A)}$
+-   <span style="color:#005FCC">**Multiplicative property**</span>: $P(A \cap B) = P(A) \cdot P(B | A)$
+-   <span style="color:#005FCC">**Complement property**</span>: $P(A^C) = 1 - P(A)$
 
 ## Question 4
 
 ---
 
-Match one of the <span style="color:dodgerblue">**Venn diagrams**</span> labelled (i)-(vi) in the table below to one of the set operations below. Note that two of the Venn Diagrams do not match any of the set operations.
+Match one of the <span style="color:#005FCC">**Venn diagrams**</span> labelled (i)-(vi) in the table below to one of the set operations below. Note that two of the Venn Diagrams do not match any of the set operations.
 
-Match one of the <span style="color:dodgerblue">**Venn diagrams**</span> labelled (i)-(vi) in the table below to one of the set
+Match one of the <span style="color:#005FCC">**Venn diagrams**</span> labelled (i)-(vi) in the table below to one of the set
 operations below. Note that two of the Venn Diagrams do not match any of
 the set operations.
 
@@ -429,7 +429,7 @@ Often in statistics we want to investigate questions such as:
 
 ---
 
-Two events $A$ and $B$ are <span style="color:dodgerblue">**independent**</span> if the occurrence of one has no effect on the occurrence of the other:
+Two events $A$ and $B$ are <span style="color:#005FCC">**independent**</span> if the occurrence of one has no effect on the occurrence of the other:
 
 $$ P(B) = P(B \ | \ A) \quad \mbox{or} \quad P(A) = P(A \ | \ B).$$
 
@@ -507,7 +507,7 @@ Can you determine whether having health insurance has any affect on the likeliho
 
 ---
 
-Two events $A$ and $B$ are <span style="color:dodgerblue">**mutually exclusive**</span> (or <span style="color:dodgerblue">**disjoint**</span>) if they cannot occur at the same time, and therefore $P(A \cap B) = 0$.
+Two events $A$ and $B$ are <span style="color:#005FCC">**mutually exclusive**</span> (or <span style="color:#005FCC">**disjoint**</span>) if they cannot occur at the same time, and therefore $P(A \cap B) = 0$.
 
 **Special case:** If events $A$ and $B$ are disjoint then we have $P(A \cup B) = P(A)+P(B)$.
 
@@ -533,7 +533,7 @@ Give an example of two events that are mutually exclusive, and give an example o
 
 ---
 
-A function $P$ that assigns a real number $P(A)$ to each event $A$ is a <span style="color:dodgerblue">**probability distribution**</span> or a <span style="color:dodgerblue">**probability measure**</span> if it satisfies the following three axioms:
+A function $P$ that assigns a real number $P(A)$ to each event $A$ is a <span style="color:#005FCC">**probability distribution**</span> or a <span style="color:#005FCC">**probability measure**</span> if it satisfies the following three axioms:
 
 -   $P(A) \geq 0$ for all $A$.
 -   $P(\mbox{full sample space})=P(\Omega) = 1$.
@@ -550,7 +550,7 @@ $$P \left( A \cup B \right) = P(A) + P(B).$$
 
 ---
 
-A <span style="color:dodgerblue">**partition**</span> of a space $\Omega$ is a collection of disjoint sets such that $\displaystyle \bigcup_{i=1}^{\infty} A_i = \Omega$.
+A <span style="color:#005FCC">**partition**</span> of a space $\Omega$ is a collection of disjoint sets such that $\displaystyle \bigcup_{i=1}^{\infty} A_i = \Omega$.
 
 
 ![Image Credit: Adam Spiegler, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/04fig-venn-totalprob.png/512px-04fig-venn-totalprob.png){fig-alt="Partition of a Probability Space."}

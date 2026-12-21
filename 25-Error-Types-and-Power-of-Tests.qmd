@@ -37,8 +37,8 @@ Type I (on left) and Type II (on right) Errors
 
 The  result of a hypothesis test has one of two possibilities:
 
-- If <span style="color:mediumseagreen">**p-value $\leq \alpha$,  we reject $H_0$**</span>, and we have enough evidence to support the claim in $H_a$.
-- If <span style="color:tomato">**p-value $> \alpha$, we fail to reject $H_0$**</span>. However, in this case we do not accept $H_0$. The test is inconclusive.
+- If <span style="color:#18794E">**p-value $\leq \alpha$,  we reject $H_0$**</span>, and we have enough evidence to support the claim in $H_a$.
+- If <span style="color:#C62828">**p-value $> \alpha$, we fail to reject $H_0$**</span>. However, in this case we do not accept $H_0$. The test is inconclusive.
 
 As with confidence intervals, it is possible we do all of our analysis perfectly without any mistakes, but our conclusion is incorrect due to the randomness in sampling. Rarely, we are unlucky and dealt a biased sample, in which case we arrive at an incorrect conclusion. 
 
@@ -55,11 +55,11 @@ In this section, we explore the following questions:
 
 There are two possible errors in a hypothesis test:
 
-- A <span style="color:dodgerblue">**type I error**</span> occurs if we incorrectly reject $H_0$ when it is true.
-  - This  is known as a <span style="color:dodgerblue">**false positive**</span>.
+- A <span style="color:#005FCC">**type I error**</span> occurs if we incorrectly reject $H_0$ when it is true.
+  - This  is known as a <span style="color:#005FCC">**false positive**</span>.
   - For example, a jury falsely convicts an innocent person.
-- A <span style="color:tomato">**type II error**</span> occurs if we incorrectly fail to reject $H_0$ when it is false.
-  - This  is known as a <span style="color:tomato">**false negative**</span>.
+- A <span style="color:#C62828">**type II error**</span> occurs if we incorrectly fail to reject $H_0$ when it is false.
+  - This  is known as a <span style="color:#C62828">**false negative**</span>.
   - For example, a jury fails to convict a guilty person.
 
 For example, when a jury is deciding a case in court, the hypotheses would be:
@@ -69,8 +69,8 @@ For example, when a jury is deciding a case in court, the hypotheses would be:
 
 A jury can make two possible errors:
 
-- If they falsely convict an innocent person, they have made a <span style="color:dodgerblue">type I error</span>. 
-- If they do not convict a guilty person, they have made a <span style="color:tomato">type II error</span>.
+- If they falsely convict an innocent person, they have made a <span style="color:#005FCC">type I error</span>. 
+- If they do not convict a guilty person, they have made a <span style="color:#C62828">type II error</span>.
 
 
 ## Question 1
@@ -259,7 +259,7 @@ What (if anything) can you conclude about the hypothesis at 10% significance lev
 
 ---
 
-The <span style="color:dodgerblue">**significance level**</span> of a hypothesis test is the **largest value of $\mathbf{\alpha}$ we find acceptable for the probability for a type I error**.
+The <span style="color:#005FCC">**significance level**</span> of a hypothesis test is the **largest value of $\mathbf{\alpha}$ we find acceptable for the probability for a type I error**.
 
 
 
@@ -373,7 +373,7 @@ For what values of $X$ would you reject $H_0$ at a 5% significance level?
 
 ---
 
-When performing a hypothesis test at a significance level of $\alpha$, the <span style="color:dodgerblue">**rejection or critical region**</span>, denoted <span style="color:dodgerblue">$\mathcal{R}$</span>, is the set of all values of the test statistic for which we reject $H_0$. The endpoint(s) of the region are called <span style="color:dodgerblue">**critical values**</span>.
+When performing a hypothesis test at a significance level of $\alpha$, the <span style="color:#005FCC">**rejection or critical region**</span>, denoted <span style="color:#005FCC">$\mathcal{R}$</span>, is the set of all values of the test statistic for which we reject $H_0$. The endpoint(s) of the region are called <span style="color:#005FCC">**critical values**</span>.
 
 ## Question 6
 
@@ -515,11 +515,11 @@ What is the probability of correctly rejecting $H_0$ when $H_a$ is true?
 
 ---
 
-The <span style="color:dodgerblue">**power**</span> of a test is the **probability of correctly rejecting $H_0$**.
+The <span style="color:#005FCC">**power**</span> of a test is the **probability of correctly rejecting $H_0$**.
 
-$${\color{dodgerblue}{\mbox{power} = P(\mbox{Reject } H_0 \  | \  H_a \mbox{ is true}) = 1 - {\color{tomato}{\beta}}}},$$
+$${\color{#005FCC}{\mbox{power} = P(\mbox{Reject } H_0 \  | \  H_a \mbox{ is true}) = 1 - {\color{#C62828}{\beta}}}},$$
 
-where <span style="color:tomato">$\beta$</span> denotes the <span style="color:tomato">probability of a type II error</span>.
+where <span style="color:#C62828">$\beta$</span> denotes the <span style="color:#C62828">probability of a type II error</span>.
 
 
 # Additional Practice
@@ -635,30 +635,30 @@ If actually $\lambda = 0.15$, what is the power of this test?
 
 ---
 
-1. State the <span style="color:dodgerblue">**hypotheses**</span> and identify (from the alternative claim in $H_a$) if it is a one or two-tailed test.
+1. State the <span style="color:#005FCC">**hypotheses**</span> and identify (from the alternative claim in $H_a$) if it is a one or two-tailed test.
   
     - $H_0$ is the "boring" claim. Express using an equal sign $=$.
     - $H_a$ is the claim we want to show is likely true. Use inequality sign ($>$, $<$, or $\ne$).
     - State both $H_0$ and $H_a$ in terms of population parameters such as $\mu_1-\mu_2$ and $p_1-p_2$.
 
-2. Compute the <span style="color:dodgerblue">**test statistic**</span>.
+2. Compute the <span style="color:#005FCC">**test statistic**</span>.
 
     - If the observed sample contradicts the null claim, the result is significant.
     - A standardized test statistic measures how many SE's the observed stat is from the null claim.
     - A standardized test statistic with a large absolute value is supporting evidence to reject $H_0$.
 
-3. Using the null distribution, compute the <span style="color:dodgerblue">**p-value**</span>. The p-value is the probability of getting a sample with a test statistic as or more extreme than the observed sample assuming $H_0$ is true.
+3. Using the null distribution, compute the <span style="color:#005FCC">**p-value**</span>. The p-value is the probability of getting a sample with a test statistic as or more extreme than the observed sample assuming $H_0$ is true.
 
     - The p-value is the area in one or both tails beyond the test statistic.
     - The p-value is a probability, so we have $0 < \mbox{p-value} < 1$.
     - The smaller the p-value, the stronger the evidence to reject $H_0$.
 
-4. Based on the <span style="color:dodgerblue">**significance level**</span>, $\alpha$, make a decision to reject or not reject the null hypothesis
+4. Based on the <span style="color:#005FCC">**significance level**</span>, $\alpha$, make a decision to reject or not reject the null hypothesis
 
     - If p-value $\leq \alpha$, we reject $H_0$.
     - If p-value $> \alpha$, we do not reject $H_0$.
 
-5.  <span style="color:dodgerblue">**Summarize the results**</span> in practical terms, **in the context of the example**.
+5.  <span style="color:#005FCC">**Summarize the results**</span> in practical terms, **in the context of the example**.
 
     - If we reject $H_0$, this means there is enough evidence to support the claim in $H_a$.
     - If we do not reject $H_0$, this means there is not evidence to reject $H_0$ nor support $H_a$. The test is inconclusive.

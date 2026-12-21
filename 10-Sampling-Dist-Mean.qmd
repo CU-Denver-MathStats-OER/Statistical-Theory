@@ -21,7 +21,7 @@ output:
 
 ----
 
-A <span style="color:dodgerblue">**sampling distribution**</span> is the distribution of sample statistics (such as a mean, proportion, median, maximum, etc.) computed for **different samples of the same size from the same population**. A sampling distribution shows us how much the sample statistic varies from sample to sample. The exercises in this section compare the sampling distributions for means from different populations with differently shaped distributions.
+A <span style="color:#005FCC">**sampling distribution**</span> is the distribution of sample statistics (such as a mean, proportion, median, maximum, etc.) computed for **different samples of the same size from the same population**. A sampling distribution shows us how much the sample statistic varies from sample to sample. The exercises in this section compare the sampling distributions for means from different populations with differently shaped distributions.
 
 
 
@@ -194,7 +194,7 @@ Then we repeat this process many, many times:
 2. Calculate the sample mean of the new sample.
 3. Repeat over and over again (for example 1,000 times).
 
-The <span style="color:dodgerblue">**sampling distribution of the means**</span> is the distribution of all sample means obtained by repeatedly picking random samples each of size $n$.
+The <span style="color:#005FCC">**sampling distribution of the means**</span> is the distribution of all sample means obtained by repeatedly picking random samples each of size $n$.
 
 - It is important to note that **each sample must have the same size**, $n$.
 - The sampling distribution for the mean is the distribution of all possible random samples.
@@ -266,7 +266,7 @@ After completing and running the code cell above, comment on how the output comp
 
 ----
 
-We can use a <span style="color:dodgerblue">**quantile-quantile plot**</span> (also called a <span style="color:dodgerblue">**qq-plot**</span>) to compare the shape of our sampling distribution to the standard normal
+We can use a <span style="color:#005FCC">**quantile-quantile plot**</span> (also called a <span style="color:#005FCC">**qq-plot**</span>) to compare the shape of our sampling distribution to the standard normal
 distribution $N(0,1)$. A qq-plot is a great tool for determining how "normal" a distribution is, and we will shortly explore how to read qq-plots plots more carefully. For now we only consider the the following:
 
 -   The closer the points are to the line, the more normal the distribution.
@@ -320,7 +320,7 @@ Fill in values that describe these properties of the sampling distribution for $
 
 ---
 
-Let $Y$ denote all times (in minutes) that people wait before their train arrives at a certain train station. If we know the average wait time between arriving trains is $4$ minutes, then we can use an exponential distribution to model the distribution of wait times between arriving trains. The <span style="color:dodgerblue">**rate parameter**</span> is $\color{dodgerblue}{\lambda = \frac{1}{4}}$. The distribution of wait times between successive trains is therefore $\color{dodgerblue}{Y \sim \mbox{Exp} \left( \frac{1}{4} \right)}$.
+Let $Y$ denote all times (in minutes) that people wait before their train arrives at a certain train station. If we know the average wait time between arriving trains is $4$ minutes, then we can use an exponential distribution to model the distribution of wait times between arriving trains. The <span style="color:#005FCC">**rate parameter**</span> is $\color{#005FCC}{\lambda = \frac{1}{4}}$. The distribution of wait times between successive trains is therefore $\color{#005FCC}{Y \sim \mbox{Exp} \left( \frac{1}{4} \right)}$.
 
 Run the code below to plot the probability density function for the train wait times, $Y \sim \mbox{Exp} \left( \frac{1}{4} \right)$. There is nothing to edit in the code cell below, but be sure to compare the resulting plot with your answer in [Question 1].
 
@@ -470,26 +470,26 @@ Open the app [https://adamspiegler.shinyapps.io/clt_quake/](https://adamspiegler
 
 Before collecting our thoughts, it will be helpful to introduce new notation to help us communicate and share observations. For each of the three contexts (BMI, train wait times, earthquake depths), we have been considering three different distributions:
 
-1. The distribution of values of the entire <span style="color:dodgerblue">**population**</span>.
-2. The distribution of values in <span style="color:tomato">**one random sample**</span> size $n$.
-3. The distribution of <span style="color:mediumseagreen">**sample means for all random samples of size $n$**</span>.
+1. The distribution of values of the entire <span style="color:#005FCC">**population**</span>.
+2. The distribution of values in <span style="color:#C62828">**one random sample**</span> size $n$.
+3. The distribution of <span style="color:#18794E">**sample means for all random samples of size $n$**</span>.
 
 We can avoid some confusion by carefully using different notation when expressing the mean and standard deviation depending on whether we are summarizing a population, a sample, or a sampling distribution. When describing the **mean** of a distribution we use the notation:
 
--   <span style="color:dodgerblue">Population mean: $\mu_X$</span>
--   <span style="color:tomato">Sample mean: $\bar{x}$</span>
--   <span style="color:mediumseagreen">Mean of the sampling distribution for a mean: $\mu_{\overline{X}}$</span>
+-   <span style="color:#005FCC">Population mean: $\mu_X$</span>
+-   <span style="color:#C62828">Sample mean: $\bar{x}$</span>
+-   <span style="color:#18794E">Mean of the sampling distribution for a mean: $\mu_{\overline{X}}$</span>
 
 When describing the **standard deviation** of a distribution we use the
 notation:
 
--   <span style="color:dodgerblue">Population standard deviation: $\sigma_X$</span>
+-   <span style="color:#005FCC">Population standard deviation: $\sigma_X$</span>
 
--   <span style="color:tomato">Sample standard deviation: $s_X$</span>
+-   <span style="color:#C62828">Sample standard deviation: $s_X$</span>
 
--   <span style="color:mediumseagreen">Spread of the sampling distribution is called the **Standard Error**</span>.
+-   <span style="color:#18794E">Spread of the sampling distribution is called the **Standard Error**</span>.
   -   The standard error measures the variability in sample statistics due to randomness.
-  -   We use the notation $\color{mediumseagreen}{\mbox{SE}(\overline{X}) = \sigma_{\overline{X}}}$.
+  -   We use the notation $\color{#18794E}{\mbox{SE}(\overline{X}) = \sigma_{\overline{X}}}$.
 
 
 # Organizing Observations about Sampling Distributions
@@ -501,7 +501,7 @@ notation:
 
 ----
 
-For each of the three sampling distributions we examined in [Question 6], [Question 7], and [Question 8], summarize how the <span style="color:dodgerblue">**shape**</span> of the sampling distribution of the sample means changed as the size of the samples, $n$, increased.
+For each of the three sampling distributions we examined in [Question 6], [Question 7], and [Question 8], summarize how the <span style="color:#005FCC">**shape**</span> of the sampling distribution of the sample means changed as the size of the samples, $n$, increased.
 
 
 ### Solution to Question 9
@@ -519,7 +519,7 @@ For each of the three sampling distributions we examined in [Question 6], [Quest
 ----
 
 
-For each of the three sampling distributions we examined in [Question 6], [Question 7], and [Question 8], summarize how the <span style="color:dodgerblue">**mean**</span> (center) of the sampling distribution changed as the size of the samples, $n$, increased.
+For each of the three sampling distributions we examined in [Question 6], [Question 7], and [Question 8], summarize how the <span style="color:#005FCC">**mean**</span> (center) of the sampling distribution changed as the size of the samples, $n$, increased.
 
 
 ### Solution to Question 10
@@ -537,7 +537,7 @@ For each of the three sampling distributions we examined in [Question 6], [Quest
 
 ----
 
-For each of the three sampling distributions we examined in [Question 6], [Question 7], and [Question 8], summarize how the <span style="color:dodgerblue">**standard error**</span> of the sampling distribution changed as the size of the samples, $n$, increased.
+For each of the three sampling distributions we examined in [Question 6], [Question 7], and [Question 8], summarize how the <span style="color:#005FCC">**standard error**</span> of the sampling distribution changed as the size of the samples, $n$, increased.
 
 
 ### Solution to Question 11
@@ -562,13 +562,13 @@ deviation $\sigma_X$, then as long as $n$ is large enough
 (informally $\mathbf{n \geq 30}$), the sampling distribution for the
 mean $\overline{X} = \frac{x_1 + x_2 + \ldots + x_n}{n}$ will:
 
--   Be (approximately) <span style="color:dodgerblue">**normally distributed**</span>.
--   Have mean equal to the mean of the population, $\color{dodgerblue}{\mu_{\overline{X}}=\mu_X}$.  
--   Have standard error $\color{dodgerblue}{\mbox{SE}(\overline{X}) = \sigma_{\overline{X}} = \frac{\sigma_X}{\sqrt{n}}}$.
+-   Be (approximately) <span style="color:#005FCC">**normally distributed**</span>.
+-   Have mean equal to the mean of the population, $\color{#005FCC}{\mu_{\overline{X}}=\mu_X}$.  
+-   Have standard error $\color{#005FCC}{\mbox{SE}(\overline{X}) = \sigma_{\overline{X}} = \frac{\sigma_X}{\sqrt{n}}}$.
 
 The three statements above become more accurate as $n$ gets larger. We summarize the results more concisely below.
 
-$${\large \color{dodgerblue}{\overline{X} \sim N \left( \mu_{\overline{X}} , \sigma_{\overline{X}} \right) = N \left( \mu_X  , \frac{\sigma_X}{\sqrt{n}} \right)}}$$
+$${\large \color{#005FCC}{\overline{X} \sim N \left( \mu_{\overline{X}} , \sigma_{\overline{X}} \right) = N \left( \mu_X  , \frac{\sigma_X}{\sqrt{n}} \right)}}$$
 
 ## Question 12
 

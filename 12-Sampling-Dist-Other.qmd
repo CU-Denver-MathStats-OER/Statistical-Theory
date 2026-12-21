@@ -326,7 +326,7 @@ In the previous examples involving sample median and variance, we are able to an
 ---
 
 
-Frequently we are interested in the <span style="color:dodgerblue">**sample maximum value**</span>, denoted $\color{dodgerblue}{X_{\rm{max}}}$, of a random sample. For example, if we pick a random sample of five values, $\left\{ 11, 18, 2, 31, 25 \right\}$, then we have the statistics $X_{\rm{min}} = 2$ and $X_{\rm{max}} = 31$. A <span style="color:dodgerblue">**sampling distribution for the sample maximum**</span> would be the distribution of maximum values obtained from samples when we independently pick many random samples, each size $n$, from the same population.
+Frequently we are interested in the <span style="color:#005FCC">**sample maximum value**</span>, denoted $\color{#005FCC}{X_{\rm{max}}}$, of a random sample. For example, if we pick a random sample of five values, $\left\{ 11, 18, 2, 31, 25 \right\}$, then we have the statistics $X_{\rm{min}} = 2$ and $X_{\rm{max}} = 31$. A <span style="color:#005FCC">**sampling distribution for the sample maximum**</span> would be the distribution of maximum values obtained from samples when we independently pick many random samples, each size $n$, from the same population.
 
 
 ## Question 5
@@ -393,8 +393,8 @@ corresponding cdf and pdf, respectively, of $X$.
 Let $F$ denote the cumulative distribution function (cdf) for a
 continuous random variable $X$, and let $X_{\rm{max}}$ denote the maximum of a random sample $X_1,X_2, \ldots, X_n$, where each $X_i$ is independently picked from population $X$. Then the sample maximum, $X_{\rm{max}}$, will have:
 
--   <span style="color:dodgerblue">Cumulative distribution function $\displaystyle F_{X_{\rm{max}}} (a) = \big( F(a) \big)^n$.</span>
--   <span style="color:dodgerblue">Probability density function $\displaystyle f_{X_{\rm{max}}} (a) = n \left( F(a) \right)^{n-1} f(a)$.</span>
+-   <span style="color:#005FCC">Cumulative distribution function $\displaystyle F_{X_{\rm{max}}} (a) = \big( F(a) \big)^n$.</span>
+-   <span style="color:#005FCC">Probability density function $\displaystyle f_{X_{\rm{max}}} (a) = n \left( F(a) \right)^{n-1} f(a)$.</span>
 
 
 ## Question 7
@@ -541,7 +541,7 @@ prop <- c(0.23, 0.29, 0.32, 0.14, 0.02)  # vector of population proportions
 ```
 
 
-In the jury example from our exploration with [sampling distributions for a single proportion](11-Sampling-Dist-Prop.qmd){target="_blank"}, we considered whether people that identify their political party as Independent have fair representation. Political party was a binary variable (Independent or Not). Perhaps a more useful question to explore is whether the jury has a good representation of all political affiliations, not just Independents. When working with a categorical variable that has more than two categories, such as race or political affiliation, we need to consider more than a single proportion. Rather than consider a single proportion, we can conduct a  <span style="color:dodgerblue">**chi-square goodness-of-fit test**</span> to measure how well the random sample resembles the population as far as what proportion of observations are in each category. We assume the categories are mutually exclusive (an observation cannot belong to multiple categories), and thus the sum of all proportions is 1.
+In the jury example from our exploration with [sampling distributions for a single proportion](11-Sampling-Dist-Prop.qmd){target="_blank"}, we considered whether people that identify their political party as Independent have fair representation. Political party was a binary variable (Independent or Not). Perhaps a more useful question to explore is whether the jury has a good representation of all political affiliations, not just Independents. When working with a categorical variable that has more than two categories, such as race or political affiliation, we need to consider more than a single proportion. Rather than consider a single proportion, we can conduct a  <span style="color:#005FCC">**chi-square goodness-of-fit test**</span> to measure how well the random sample resembles the population as far as what proportion of observations are in each category. We assume the categories are mutually exclusive (an observation cannot belong to multiple categories), and thus the sum of all proportions is 1.
 
 ## Question 10
 
@@ -620,9 +620,9 @@ relative.diff  # print values to screen
 
 ---
 
-Finally, sum all the ratios in `relative.diff` together to compute a single statistic called the <span style="color:dodgerblue">**chi-square test statistic**</span> that is denoted $\color{dodgerblue}{\chi^2}$,
+Finally, sum all the ratios in `relative.diff` together to compute a single statistic called the <span style="color:#005FCC">**chi-square test statistic**</span> that is denoted $\color{#005FCC}{\chi^2}$,
 
-$$\color{dodgerblue}{\chi^2 = \sum_{i} \frac{(O_i - E_i)^2}{E_i}}.$$
+$$\color{#005FCC}{\chi^2 = \sum_{i} \frac{(O_i - E_i)^2}{E_i}}.$$
 
 
 - Complete the code cell below to sum together all $\frac{(O_i - E_i)^2}{E_i}$ previously computed and stored in the vector `relative.diff`.
@@ -646,7 +646,7 @@ nyc.chi.sq   # print value to screen
 | White | 1,077 | $0.32$ | $4832.64$ | $2918.7$ |
 | Asian/Pacific Islander | 320 | $0.14$ | $2114.28$ | $1522.7$ |
 | Mixed/Other | 365 | $0.02$ | $302.04$ | $13.124$ |
-| Total | 15102 | 1 | $15102$ | $\color{dodgerblue}{12819.26}$ |
+| Total | 15102 | 1 | $15102$ | $\color{#005FCC}{12819.26}$ |
 
 
 ## Simulating a Distribution of Sample $\chi^2$

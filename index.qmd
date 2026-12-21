@@ -17,7 +17,7 @@ Students are not required to have any previous course work in statistics, probab
 
 ---
 
-These materials are intended as set of activities to experiment and explore statistical theory and methods. Each interactive Jupyter notebooks is a "virtual laboratory" where we perform our experiments and summarize the results. The objectives of experimental mathematics/statistics are generally to make the subject <font color="dodgerblue">**more tangible, lively and fun.**</font>
+These materials are intended as set of activities to experiment and explore statistical theory and methods. Each interactive Jupyter notebooks is a "virtual laboratory" where we perform our experiments and summarize the results. The objectives of experimental mathematics/statistics are generally to make the subject <font color="#005FCC">**more tangible, lively and fun.**</font>
 
 The intent of introducing R is not to avoid a deep and rigorous understanding of statistics or to use R simply as a calculator. There are other sources that skim the surface of statistical concepts and instead focus on the coding side of things. These materials use R as an additional tool for further exploring statistics to gain a deeper insight into statistical models. Some of the objectives of implementing R code cells into the materials are to:
 
@@ -29,7 +29,7 @@ The intent of introducing R is not to avoid a deep and rigorous understanding of
 - Develop and test conjectures.
 - Confirm analytically derived results.
 - Gain further insight and intuition.
-- <font color="dodgerblue">**Bridge the divide between theory and practice.**</font>
+- <font color="#005FCC">**Bridge the divide between theory and practice.**</font>
 
 
 ## How to Access, Edit and Save Notebooks

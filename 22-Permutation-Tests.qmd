@@ -29,12 +29,12 @@ output:
 
 In the section [Introduction to Hypothesis Tests](21-Intro-Hypothesis-Tests.qmd), we walked through the process of performing a statistical hypothesis test:
 
-1. State the <span style="color:dodgerblue">**null and alternative hypotheses**</span> in terms of population parameter(s).
-2. Compute <span style="color:dodgerblue">**test statistic(s)**</span> from random sample(s). 
-3. Calculate the <span style="color:dodgerblue">**p-value**</span> to help assess which claim is more likely to be true.
-4. What <span style="color:dodgerblue">**conclusions**</span> (if any) can we make about the two competing claims?
+1. State the <span style="color:#005FCC">**null and alternative hypotheses**</span> in terms of population parameter(s).
+2. Compute <span style="color:#005FCC">**test statistic(s)**</span> from random sample(s). 
+3. Calculate the <span style="color:#005FCC">**p-value**</span> to help assess which claim is more likely to be true.
+4. What <span style="color:#005FCC">**conclusions**</span> (if any) can we make about the two competing claims?
 
-See [Introduction to Hypothesis Tests](21-Intro-Hypothesis-Tests.qmd) for a refresher on Steps 1 and 2. We also informally explored the concept of [statistical significance](21-Intro-Hypothesis-Tests.qmd#sec-informal-p). Today, we focus on Step 3 and discuss a resampling method, called a <span style="color:dodgerblue">**permutation test**</span>, that we can use to calculate p-values to assess significance.
+See [Introduction to Hypothesis Tests](21-Intro-Hypothesis-Tests.qmd) for a refresher on Steps 1 and 2. We also informally explored the concept of [statistical significance](21-Intro-Hypothesis-Tests.qmd#sec-informal-p). Today, we focus on Step 3 and discuss a resampling method, called a <span style="color:#005FCC">**permutation test**</span>, that we can use to calculate p-values to assess significance.
 
 ## The Null Distribution and p-values
 
@@ -42,10 +42,10 @@ See [Introduction to Hypothesis Tests](21-Intro-Hypothesis-Tests.qmd) for a refr
 
 Recall the logic of hypothesis test. We want to assess which of two competing claims, the null hypothesis $H_0$ or the alternative hypothesis $H_a$, are more likely to be true. We assume $H_0$ is true and consider whether the sample data supports or refutes the null claim.  
 
-- The <span style="color:dodgerblue">**null distribution**</span> is the distribution of the test statistic **if the null hypothesis is true**. We use the null distribution to calculate the p-value.
-- The <span style="color:dodgerblue">**p-value**</span> is the **probability that we would get a random sample** with a test statistic as or more extreme as the observed test statistic **if the null hypothesis were true**.
+- The <span style="color:#005FCC">**null distribution**</span> is the distribution of the test statistic **if the null hypothesis is true**. We use the null distribution to calculate the p-value.
+- The <span style="color:#005FCC">**p-value**</span> is the **probability that we would get a random sample** with a test statistic as or more extreme as the observed test statistic **if the null hypothesis were true**.
 
-$${\large {\color{dodgerblue}{p\mbox{-value} = P( \mbox{test statistic as or more extreme than observed} \ | \ H_0 \mbox{ is true} )}}}.$$
+$${\large {\color{#005FCC}{p\mbox{-value} = P( \mbox{test statistic as or more extreme than observed} \ | \ H_0 \mbox{ is true} )}}}.$$
 
 -   The **smaller the $p$-value**, the **less likely the sample** is assuming $H_0$ is true.
   - There is evidence that **contradicts $H_0$ and supports $H_a$**.
@@ -70,8 +70,8 @@ Researchers wanted to test whether people order more food and beverages when the
 
 ---
 
--   $H_0$: There is no difference in how much people order regardless of how the bill is split. ${\color{dodgerblue}{\mu_{\rm even} - \mu_{\rm control}=0}}.$
--   $H_a$: People order more when the bill is split evenly as opposed to when each person pays for what they order. ${\color{dodgerblue}{\mu_{\rm even} - \mu_{\rm control}>0}}.$
+-   $H_0$: There is no difference in how much people order regardless of how the bill is split. ${\color{#005FCC}{\mu_{\rm even} - \mu_{\rm control}=0}}.$
+-   $H_a$: People order more when the bill is split evenly as opposed to when each person pays for what they order. ${\color{#005FCC}{\mu_{\rm even} - \mu_{\rm control}>0}}.$
 
 
 ## Step 2: Collect Sample Data and Define a Test Statistic
@@ -92,7 +92,7 @@ The results of the study are given in the tables below:
 
 -   **We can use the difference in the two sample means as a test statistic:**
 
-$${\color{dodgerblue}{T= \bar{x}_{\rm even} - \bar{x}_{\rm control} = 2.56}}$$
+$${\color{#005FCC}{T= \bar{x}_{\rm even} - \bar{x}_{\rm control} = 2.56}}$$
 
 ## Step 3: How Extreme Is the Observed Difference?
 
@@ -100,7 +100,7 @@ $${\color{dodgerblue}{T= \bar{x}_{\rm even} - \bar{x}_{\rm control} = 2.56}}$$
 
 The p-value is the probability of getting a difference in sample means between the even-split and self-pay groups as or more extreme than the observed test statistic, $\bar{x}_{\rm even} - \bar{x}_{\rm control} = 2.56$. In this case (one-tailed test), more extreme implies a difference that is even bigger than $\$2.56$.
 
-$${\color{dodgerblue}{\mbox{p-value} = P(\bar{x}_{\rm even} - \bar{x}_{\rm control} \geq 2.56 \ | \ H_0 \mbox{ is true} )}}$$
+$${\color{#005FCC}{\mbox{p-value} = P(\bar{x}_{\rm even} - \bar{x}_{\rm control} \geq 2.56 \ | \ H_0 \mbox{ is true} )}}$$
 
 If $H_0$ is true, then $\mu_{\rm even} - \mu_{\rm control} =0$. Under this assumption, the center of the sampling distribution for the difference in sample means would be $0$. However, we do not know how much variability there is due to the sampling. **Is a difference in sample means equal to $\$2.56$ a "big" difference, or is the difference within the margins we would expect due to the uncertainty of sampling?**
 
@@ -115,7 +115,7 @@ If people order the same amount of food no matter how the bill is split (assumin
 
 | Even Split Group                   | Pay for what you order (control) Group |
 |------------------------------------|----------------------------------------|
-| $\mathbf{\color{dodgerblue}{\$7.43}}$ , $\$8.00$, $\$8.75$, $\$13.17$ | $\$8.50$ , $\$7.90$ , $\$10.85$, $\mathbf{\color{dodgerblue}{\$15.00}}$ |
+| $\mathbf{\color{#005FCC}{\$7.43}}$ , $\$8.00$, $\$8.75$, $\$13.17$ | $\$8.50$ , $\$7.90$ , $\$10.85$, $\mathbf{\color{#005FCC}{\$15.00}}$ |
 
 ### Question 1a
 
@@ -160,15 +160,15 @@ How many different ways can we divide the eight participants into two groups of 
 
 ---
 
-To perform a <span style="color:dodgerblue">**two-sample permutation test**</span> on data collected from two samples size $m$ and $n$:
+To perform a <span style="color:#005FCC">**two-sample permutation test**</span> on data collected from two samples size $m$ and $n$:
 
 1.  Pool the $m+n$ values together.
-2.  Draw a <span style="color:dodgerblue">**permutation resample**</span> of size $m$ (size of first sample), **without replacement**.
+2.  Draw a <span style="color:#005FCC">**permutation resample**</span> of size $m$ (size of first sample), **without replacement**.
 3.  Use the remaining $n$ (size of second sample) observations for the other sample.
 4.  Calculate the difference in means or another statistic to compares samples.
 5.  Repeat the resampling process many times and construct the distribution of test statistics.
 
-<span style="color:dodgerblue">**The p-value is the proportion of times the randomized statistics are as or more extreme than the observed difference.**</span>
+<span style="color:#005FCC">**The p-value is the proportion of times the randomized statistics are as or more extreme than the observed difference.**</span>
 
 ![Permutation resamples of the Unscrupulous Diners Dilemma Data](https://raw.githubusercontent.com/CU-Denver-MathStats-OER/Statistical-Theory/main/Images/22fig-meal-perm.png){width="90%"}
 
@@ -533,11 +533,11 @@ perm.stat
 
 - In practice, it takes a lot of time and energy (and money) to generate all possible resamples (without any duplicate resamples). 
   - Instead we'll generate a lot of resamples rather than all possible resamples.
-- We'll use $N=10^5-1=99,\!999$ as the default number of resamples. <span style="color:tomato">**Why use 99,999 resamples?**</span>
+- We'll use $N=10^5-1=99,\!999$ as the default number of resamples. <span style="color:#C62828">**Why use 99,999 resamples?**</span>
   - We may not generate the original sample as one of the resamples.
   - We want to be sure that we do include the original sample when we calculate the p-value.
   - We will add the original sample back in with the $99,\!999$ resamples giving $100,\!000$ samples.
--   The resulting distribution of test statistics of the permutation resamples is called a <span style="color:dodgerblue">**permutation distribution**</span>.
+-   The resulting distribution of test statistics of the permutation resamples is called a <span style="color:#005FCC">**permutation distribution**</span>.
   - We use the permutation distribution as an estimate for the null distribution to compute the p-value.
 
 
@@ -995,12 +995,12 @@ One possible resample is given below.
 
 |             | 1    | 2    | 3    | 4    | 5    | 6    | 7    | 8    | 9    | 10   |
 |-------------|------|------|------|------|------|------|------|------|------|------|
-| No Smoking Resample  | <span style="color:tomato">1790</span> | 2920 | 3860 | <span style="color:tomato">3317</span> | 2282 | <span style="color:tomato">2665</span> | 3586 | 3487 | 2920 | 2835 |
-| Smoked Resample      | <span style="color:tomato">2750</span> | 2381 | 3940 | <span style="color:tomato">3402</span> | 2125 | <span style="color:tomato">3790</span> | 3572 | 3156 | 2721 | 2225 |
-| Difference Resample | <span style="color:tomato">-960</span>  | 539  | -80  | <span style="color:tomato">-85</span>   | 157  | <span style="color:tomato">-1125</span> | 14   | 331  | 199  | 610  |
+| No Smoking Resample  | <span style="color:#C62828">1790</span> | 2920 | 3860 | <span style="color:#C62828">3317</span> | 2282 | <span style="color:#C62828">2665</span> | 3586 | 3487 | 2920 | 2835 |
+| Smoked Resample      | <span style="color:#C62828">2750</span> | 2381 | 3940 | <span style="color:#C62828">3402</span> | 2125 | <span style="color:#C62828">3790</span> | 3572 | 3156 | 2721 | 2225 |
+| Difference Resample | <span style="color:#C62828">-960</span>  | 539  | -80  | <span style="color:#C62828">-85</span>   | 157  | <span style="color:#C62828">-1125</span> | 14   | 331  | 199  | 610  |
 
 
-To create a permutation distribution for the sample mean difference between matched pairs, <span style="color:dodgerblue">**we randomly choose a sign (positive or negative) for each observed matched-pair difference.**</span> Complete the code cell below to generate a permutation distribution for the sample mean difference between matched pairs.
+To create a permutation distribution for the sample mean difference between matched pairs, <span style="color:#005FCC">**we randomly choose a sign (positive or negative) for each observed matched-pair difference.**</span> Complete the code cell below to generate a permutation distribution for the sample mean difference between matched pairs.
 
 
 

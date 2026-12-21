@@ -23,7 +23,7 @@ output:
 ![Credit: neotam, via Pixabay](https://cdn.pixabay.com/photo/2019/09/07/17/22/yes-4459344_1280.jpg){fig-align="left" width=50% fig-alt="Balancing Yes and No"}
 
 
-In a statistical <span style="color:dodgerblue">**hypothesis test**</span>:
+In a statistical <span style="color:#005FCC">**hypothesis test**</span>:
 
 - A researcher wants to determine which of **two competing claims** is more likely true.
 - Researchers collect data and compare statistics.
@@ -50,10 +50,10 @@ Hypothesis testing provides a statistical framework for analyzing data, determin
 ---
 
 
-We refer to the two competing hypotheses as the <span style="color:dodgerblue">**null hypothesis**</span>, denoted by $\color{dodgerblue}{H_0}$, and the <span style="color:tomato">**alternative hypothesis**</span>, denoted by $\color{tomato}{H_a}$.
+We refer to the two competing hypotheses as the <span style="color:#005FCC">**null hypothesis**</span>, denoted by $\color{#005FCC}{H_0}$, and the <span style="color:#C62828">**alternative hypothesis**</span>, denoted by $\color{#C62828}{H_a}$.
 
--   $\color{dodgerblue}{H_0}$: <span style="color:dodgerblue">The boring claim that nothing interesting is happening.</span>
--   $\color{tomato}{H_a}$: <span style="color:tomato">The new or different result a researcher is trying to establish or find evidence to support.</span>
+-   $\color{#005FCC}{H_0}$: <span style="color:#005FCC">The boring claim that nothing interesting is happening.</span>
+-   $\color{#C62828}{H_a}$: <span style="color:#C62828">The new or different result a researcher is trying to establish or find evidence to support.</span>
 
 
 ## Question 1 {#sec-q1}
@@ -139,8 +139,8 @@ Deciding on a clear and pertinent set of hypotheses is perhaps the most importan
 ---
 
 
-- The <span style="color:dodgerblue">**null hypothesis**</span> is a "boring" claim. If the null hypothesis is true, this would not really affect or change what is currently believed. 
-- The <span style="color:tomato">**alternative hypothesis**</span> is the new or exciting claim a researcher is hoping to establish that is in direct competition with the boring claim in the null hypothesis. 
+- The <span style="color:#005FCC">**null hypothesis**</span> is a "boring" claim. If the null hypothesis is true, this would not really affect or change what is currently believed. 
+- The <span style="color:#C62828">**alternative hypothesis**</span> is the new or exciting claim a researcher is hoping to establish that is in direct competition with the boring claim in the null hypothesis. 
 
 For example, we generally believe coins are "fair" in the sense that when you flip a coin it has a 50% chance of landing on heads and a 50% chance of landing on tails.  It would be more interesting if somebody claimed that a coin was not fair. 
 
@@ -151,9 +151,9 @@ For example, we generally believe coins are "fair" in the sense that when you fl
 Let $p$ denote the proportion **of all flips** of a coin that land on heads. If our goal is to show a coin is not fair, without indicating a direction of the bias, we could set up hypotheses 
 
 - $H_0$: $p=0.5$. The coin is fair (boring).
-- $H_a$: ${\color{tomato}{p \ne 0.5}}$. The coin is not fair (what we want to prove).
+- $H_a$: ${\color{#C62828}{p \ne 0.5}}$. The coin is not fair (what we want to prove).
 
-If we claim a coin is not fair **without specifying a direction of the bias**, we use a ${\color{tomato}{\ne}}$ sign in $H_a$, and we say the test is a <span style="color:tomato">**two-tailed test**</span>. There are other ways we could claim a coin is biased.
+If we claim a coin is not fair **without specifying a direction of the bias**, we use a ${\color{#C62828}{\ne}}$ sign in $H_a$, and we say the test is a <span style="color:#C62828">**two-tailed test**</span>. There are other ways we could claim a coin is biased.
 
 #### One-Tailed Tests
 
@@ -163,12 +163,12 @@ A coin might be more biased to land on heads ($p > 0.5$). A coin might be more b
 
 - If we want to test the claim that a coin is **biased to land on heads**: 
   - $H_0$: $p=0.5$. The coin is fair (boring).
-  - $H_a$: ${\color{tomato}{p > 0.5}}$. The coin is biased to heads (what we want to prove).
+  - $H_a$: ${\color{#C62828}{p > 0.5}}$. The coin is biased to heads (what we want to prove).
 - If we want to test the claim that a coin is **biased to land on tails**: 
   - $H_0$: $p=0.5$. The coin is fair (boring).
-  - $H_a$: ${\color{tomato}{p < 0.5}}$. The coin is biased to tails (what we want to prove).
+  - $H_a$: ${\color{#C62828}{p < 0.5}}$. The coin is biased to tails (what we want to prove).
 
-When we specify a direction of the inequality we use either <span style="color:tomato">$>$ or $<$</span> in $H_a$, and we say the test is a <span style="color:tomato">**one-tailed test**</span>.
+When we specify a direction of the inequality we use either <span style="color:#C62828">$>$ or $<$</span> in $H_a$, and we say the test is a <span style="color:#C62828">**one-tailed test**</span>.
 
 ### Guidelines for Stating Hypotheses
 
@@ -184,8 +184,8 @@ From the examples above, we note some helpful guidelines for setting up hypothes
 - When using notation to state the hypotheses:
   - Use **population parameters** such as $\mu$ and $p$.
   - Do not state hypotheses using statistics such as $\bar{x}$ or $\hat{p}$.
-  - We always use an <span style="color:dodgerblue">equality sign, $=$, in $H_0$</span>.
-  - We always use an <span style="color:tomato">inequality sign ($\ne$, $>$, or $<$) in $H_a$.</span>
+  - We always use an <span style="color:#005FCC">equality sign, $=$, in $H_0$</span>.
+  - We always use an <span style="color:#C62828">inequality sign ($\ne$, $>$, or $<$) in $H_a$.</span>
 
 ## Computing a Test Statistic
 
@@ -214,15 +214,15 @@ The logic in hypothesis testing is similar to a proof technique called proof by 
 
 Based on our test statistic(s) and whether the alternative hypothesis is two-tailed or one-tailed, we assess statistical significance as follows:
 
-- If the <span style="color:tomato">test statistic is likely if $H_0$ is true</span>, then we do not have evidence to reject $H_0$.
-  - The test is <span style="color:tomato">**not statistically significant**</span>.
+- If the <span style="color:#C62828">test statistic is likely if $H_0$ is true</span>, then we do not have evidence to reject $H_0$.
+  - The test is <span style="color:#C62828">**not statistically significant**</span>.
   - The test is inconclusive. 
   - We neither reject nor accept $H_0$.
-- If the <span style="color:mediumseagreen">test statistic is unlikely if $H_0$ is true in the direction of the claim in $H_a$</span>, then we have evidence that refutes $H_0$ and supports $H_a$.
-  - The test is <span style="color:mediumseagreen">**statistically significant**</span>.
+- If the <span style="color:#18794E">test statistic is unlikely if $H_0$ is true in the direction of the claim in $H_a$</span>, then we have evidence that refutes $H_0$ and supports $H_a$.
+  - The test is <span style="color:#18794E">**statistically significant**</span>.
   - We reject $H_0$ and accept $H_a$.
 
-What do we mean be "likely" and "unlikely"? We consider the concept informally at first, and we will [explore this concept more deeply later](#sec-p-formal) using <span style="color:dodgerblue">**p-values**</span>. 
+What do we mean be "likely" and "unlikely"? We consider the concept informally at first, and we will [explore this concept more deeply later](#sec-p-formal) using <span style="color:#005FCC">**p-values**</span>. 
 
 
 ## Making a Conclusion
@@ -240,7 +240,7 @@ In the end, there are two possible results from a hypothesis test. Either:
 
 We will more formally discuss just how unlikely or likely a sample must be in order to for the result to be statistically significant. Informally, we assume the null hypothesis is true and require **evidence beyond a reasonable doubt that $\mathbf{H_0}$ is not true** in order to be convinced we should reject $H_0$. 
 
-We do not want different researchers subjectively choosing what "beyond a reasonable doubt" means to them. We hope to control for confounding variables in our studies, and making this decision as objective as possible helps account for potential bias by the researchers. In statistical hypothesis testing, a <span style="color:dodgerblue">**significance level**</span> is used to make this decision.
+We do not want different researchers subjectively choosing what "beyond a reasonable doubt" means to them. We hope to control for confounding variables in our studies, and making this decision as objective as possible helps account for potential bias by the researchers. In statistical hypothesis testing, a <span style="color:#005FCC">**significance level**</span> is used to make this decision.
 
 ## Question 4: Unscrupulous Diner's Dilemma {#sec-diner}
 
@@ -350,12 +350,12 @@ A 2008 experiment^[Gerber, A., D. Green, and C. Larimer, ["Social Pressure and V
 
 > Voter turnout theories based on rational self-interested behavior generally fail to predict significant turnout unless they account for the utility that citizens receive from performing their civic duty. We distinguish between two aspects of this type of utility,
 
-One group received a mailing emphasizing the <span style="color:mediumseagreen">intrinsic (internal) satisfaction</span> for voting:
+One group received a mailing emphasizing the <span style="color:#18794E">intrinsic (internal) satisfaction</span> for voting:
 
 
 ![Intrinsic Mailing](https://raw.githubusercontent.com/CU-Denver-MathStats-OER/Statistical-Theory/main/Images/21fig-intrinsic.png){width="75%"}
 
-Another group received a mailing placing <span style="color:tomato">extrinsic (outside) pressure</span> on people to vote:
+Another group received a mailing placing <span style="color:#C62828">extrinsic (outside) pressure</span> on people to vote:
 
 ![Extrinsic Mailing](https://raw.githubusercontent.com/CU-Denver-MathStats-OER/Statistical-Theory/main/Images/21fig-extrinsic.png){width="75%"}
 
@@ -396,9 +396,9 @@ What is a possible test statistic the researchers could use to assess the compet
 
 Earlier we informally discussed the [concept of significance](#sec-informal-p). Recall the logic of hypothesis tests, we assume $H_0$ is true and consider whether the sample data supports or refutes the null claim. $p$-values are more formal statistics used to measure significance in hypothesis testing.
 
-The $\color{dodgerblue}{\mathbf{p}}$<span style="color:dodgerblue">**-value**</span> is the **probability that we would get a random sample** with a test statistic as or more extreme as the observed test statistic **if the null hypothesis were true**.
+The $\color{#005FCC}{\mathbf{p}}$<span style="color:#005FCC">**-value**</span> is the **probability that we would get a random sample** with a test statistic as or more extreme as the observed test statistic **if the null hypothesis were true**.
 
-$${\large {\color{dodgerblue}{p\mbox{-value} = P( \mbox{test statistic as or more extreme than observed} \ | \ H_0 \mbox{ is true} )}}}.$$
+$${\large {\color{#005FCC}{p\mbox{-value} = P( \mbox{test statistic as or more extreme than observed} \ | \ H_0 \mbox{ is true} )}}}.$$
 
 -   The **smaller the $p$-value**, the **less likely the sample** is assuming $H_0$ is true.
   - There is evidence that **contradicts $H_0$ and supports $H_a$**.
@@ -465,7 +465,7 @@ Based on the value of the $p$-value, what can we conclude about my telepathy abi
 
 ---
 
-The <span style="color:dodgerblue">**null distribution**</span> is the distribution of the test statistic **if the null hypothesis is true**. We use the null distribution to calculate the p-value.
+The <span style="color:#005FCC">**null distribution**</span> is the distribution of the test statistic **if the null hypothesis is true**. We use the null distribution to calculate the p-value.
 
 ## Question 7
 

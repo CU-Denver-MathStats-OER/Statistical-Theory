@@ -34,7 +34,7 @@ For an automobile policy, the choices are $\$100$ and $\$250$, whereas for a hom
 
 Suppose an individual with both types of policy is selected at random from the agency's files.
 Let $A$ be the deductible amount on the auto policy and $H$ the deductible amount on the homeowner's policy.
-The <span style="color:dodgerblue">**joint probability mass function**</span> for $A$ and $H$ is denoted $\color{dodgerblue}{p(a,h)=P(A=a \mbox{ and } H=h)}$ and can be summarized in two-way tables.
+The <span style="color:#005FCC">**joint probability mass function**</span> for $A$ and $H$ is denoted $\color{#005FCC}{p(a,h)=P(A=a \mbox{ and } H=h)}$ and can be summarized in two-way tables.
 
 | $p(a,h)$ | $H=0$  | $H=100$ | $H=200$ | Total |
 |----------|--------|---------|---------|-------|
@@ -92,11 +92,11 @@ Compute $P(H=100)$ and interpret the meaning in this context.
 
 ---
 
--   The <span style="color:dodgerblue">**marginal probability mass function of X**</span> is given by 
+-   The <span style="color:#005FCC">**marginal probability mass function of X**</span> is given by 
 
 $$p_X(x) = P(X=x) = \sum_y p(x,y). $$
 
--   The <span style="color:dodgerblue">**marginal probability mass function of Y**</span> is given by 
+-   The <span style="color:#005FCC">**marginal probability mass function of Y**</span> is given by 
 
 $$p_Y(y) = P(Y=y) = \sum_x p(x,y).$$
 
@@ -130,15 +130,15 @@ $$p_H(h) = \left\{ \begin{array}{ll}
 
 ---
 
-Let $X$ and $Y$ be continuous random variables with <span style="color:dodgerblue">**joint probability density function**</span> $\color{dodgerblue}{f(x,y)}$.
+Let $X$ and $Y$ be continuous random variables with <span style="color:#005FCC">**joint probability density function**</span> $\color{#005FCC}{f(x,y)}$.
 
--   The <span style="color:dodgerblue">**marginal probability density function of X**</span> is given by 
+-   The <span style="color:#005FCC">**marginal probability density function of X**</span> is given by 
 
-$$\color{dodgerblue}{f_X(x) = \int_{-\infty}^{\infty} f(x,y) \, dy}. $$
+$$\color{#005FCC}{f_X(x) = \int_{-\infty}^{\infty} f(x,y) \, dy}. $$
 
--   The <span style="color:dodgerblue">**marginal probability density function of Y**</span> is given by 
+-   The <span style="color:#005FCC">**marginal probability density function of Y**</span> is given by 
 
-$$\color{dodgerblue}{f_Y(y) = \int_{-\infty}^{\infty} f(x,y) \, dx}. $$
+$$\color{#005FCC}{f_Y(y) = \int_{-\infty}^{\infty} f(x,y) \, dx}. $$
 
 ## Question 3
 
@@ -249,14 +249,14 @@ $$ P \big( (X,Y) \in A \big) = \int \int_A f(x,y) \, dx \, dy .$$
 
 ---
 
-Two random variables $X$ and $Y$ are said to be <span style="color:dodgerblue">**independent**</span> if for every pair of $x$ and $y$ values,
+Two random variables $X$ and $Y$ are said to be <span style="color:#005FCC">**independent**</span> if for every pair of $x$ and $y$ values,
 
 $$\begin{aligned}
-\color{dodgerblue}{f(x,y) = f_X(x) \cdot f_Y(y)} & \qquad \mbox{when } X \mbox{ and } Y \mbox{ are continuous, or}\\
-\color{dodgerblue}{p(x,y) = p_X(x) \cdot p_Y(y)} & \qquad \mbox{when } X \mbox{ and } Y \mbox{ are discrete.}
+\color{#005FCC}{f(x,y) = f_X(x) \cdot f_Y(y)} & \qquad \mbox{when } X \mbox{ and } Y \mbox{ are continuous, or}\\
+\color{#005FCC}{p(x,y) = p_X(x) \cdot p_Y(y)} & \qquad \mbox{when } X \mbox{ and } Y \mbox{ are discrete.}
 \end{aligned}$$
 
-Notice this definition implies when $A$ and $B$ are <span style="color:dodgerblue">**independent events**</span>, then $\color{dodgerblue}{P(A \cap B) = P(A)P(B)}$.
+Notice this definition implies when $A$ and $B$ are <span style="color:#005FCC">**independent events**</span>, then $\color{#005FCC}{P(A \cap B) = P(A)P(B)}$.
 
 ## Question 4
 
@@ -293,14 +293,14 @@ Explain how you determined your answer, and then interpret the practical signifi
 ---
 
 Let $X$ and $Y$ be two random variables with joint pdf $f(x,y)$.
-If $\color{dodgerblue}{Z=h(X,Y)}$, then
+If $\color{#005FCC}{Z=h(X,Y)}$, then
 
-$$E( {\color{dodgerblue}{Z}} ) = E( {\color{dodgerblue}{h(X,Y)}} ) = \left\{ \begin{array}{ll}
-\displaystyle \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} {\color{dodgerblue}{h(x,y)}} \cdot f(x,y) \, dx \, dy , & \mbox{if X and Y are continuous} \\
+$$E( {\color{#005FCC}{Z}} ) = E( {\color{#005FCC}{h(X,Y)}} ) = \left\{ \begin{array}{ll}
+\displaystyle \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} {\color{#005FCC}{h(x,y)}} \cdot f(x,y) \, dx \, dy , & \mbox{if X and Y are continuous} \\
  & \\
-\displaystyle \sum_y \sum_x {\color{dodgerblue}{h(x,y)}} \cdot f(x,y) , &  \mbox{if X and Y are discrete} \end{array} \right. .$$
+\displaystyle \sum_y \sum_x {\color{#005FCC}{h(x,y)}} \cdot f(x,y) , &  \mbox{if X and Y are discrete} \end{array} \right. .$$
 
-This is often referred to as the <span style="color:dodgerblue">*Law of the Unconscious Statistician*</span> since we do not need to know the distribution $f_Z(z)$ in order to compute $E(Z)$.
+This is often referred to as the <span style="color:#005FCC">*Law of the Unconscious Statistician*</span> since we do not need to know the distribution $f_Z(z)$ in order to compute $E(Z)$.
 
 ## Question 6
 
@@ -326,7 +326,7 @@ Calculate $E(Z)$, the expected value of $Z$, the product of the two rolls.
 Let $X$ and $Y$ be two random variables and consider a linear combination $aX+bY$ for $a$ and $b$ two constants.
 Then
 
-$$\color{dodgerblue}{E(aX+bY)=aE(X)+bE(Y)}.$$
+$$\color{#005FCC}{E(aX+bY)=aE(X)+bE(Y)}.$$
 
 :::{.callout-note}
 The property above is true regardless of whether $X$ and $Y$ are independent or dependent.
@@ -348,12 +348,12 @@ Then we have
 
 $$\begin{aligned}
 E(aX+bY) &= \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} (ax+by)f(x,y) \, dx \, dy  & \mbox{Law of the Unconscious Statistician} \\
-&= \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} {\color{dodgerblue}{axf(x,y)}} \, dx \, dy  + \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} {\color{dodgerblue}{byf(x,y)}} \, dx \, dy & \mbox{Explain step 1} \\
-&= {\color{dodgerblue}{a}} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} xf(x,y) \, dx \, dy  + {\color{dodgerblue}{b}} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} yf(x,y) \, dx \, dy & \mbox{Explain step 2} \\
-&= a \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} xf(x,y) \, {\color{dodgerblue}{dy \, dx}}  + b \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} yf(x,y) \, dx \, dy & \mbox{Explain step 3} \\
-&= a \int_{-\infty}^{\infty} {\color{dodgerblue}{x}} \left( \int_{-\infty}^{\infty} f(x,y) \, dy \right) \, dx  + b \int_{-\infty}^{\infty} {\color{dodgerblue}{y}} \left( \int_{-\infty}^{\infty} f(x,y) \, dx \right) \, dy & \mbox{Explain step 4} \\
-&= a \int_{-\infty}^{\infty} x {\color{dodgerblue}{f_X(x)}} \, dx  + b \int_{-\infty}^{\infty} y {\color{dodgerblue}{f_Y(y)}} \, dy & \mbox{Explain step 5} \\
-&= a {\color{dodgerblue}{E(X)}}  + b {\color{dodgerblue}{E(Y)}} & \mbox{Explain step 6} \\
+&= \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} {\color{#005FCC}{axf(x,y)}} \, dx \, dy  + \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} {\color{#005FCC}{byf(x,y)}} \, dx \, dy & \mbox{Explain step 1} \\
+&= {\color{#005FCC}{a}} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} xf(x,y) \, dx \, dy  + {\color{#005FCC}{b}} \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} yf(x,y) \, dx \, dy & \mbox{Explain step 2} \\
+&= a \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} xf(x,y) \, {\color{#005FCC}{dy \, dx}}  + b \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} yf(x,y) \, dx \, dy & \mbox{Explain step 3} \\
+&= a \int_{-\infty}^{\infty} {\color{#005FCC}{x}} \left( \int_{-\infty}^{\infty} f(x,y) \, dy \right) \, dx  + b \int_{-\infty}^{\infty} {\color{#005FCC}{y}} \left( \int_{-\infty}^{\infty} f(x,y) \, dx \right) \, dy & \mbox{Explain step 4} \\
+&= a \int_{-\infty}^{\infty} x {\color{#005FCC}{f_X(x)}} \, dx  + b \int_{-\infty}^{\infty} y {\color{#005FCC}{f_Y(y)}} \, dy & \mbox{Explain step 5} \\
+&= a {\color{#005FCC}{E(X)}}  + b {\color{#005FCC}{E(Y)}} & \mbox{Explain step 6} \\
 \end{aligned}$$
 
 #### Explanation of Steps of Proof:
@@ -374,12 +374,12 @@ Step 6:
 
 ---
 
-**A special case for products:** Let $X$ and $Y$ be two <span style="color:dodgerblue">**independent random variables**</span>.
+**A special case for products:** Let $X$ and $Y$ be two <span style="color:#005FCC">**independent random variables**</span>.
 Then additionally we have the following properties.
 
--   Expected value: $\color{dodgerblue}{E(XY) = E(X) \cdot E(Y)}$
--   Variance of linear combination: $\color{dodgerblue}{\mbox{Var}(aX+bY)=a^2\mbox{Var}(X)+b^2\mbox{Var}(Y)}$
--   Variance of product: $\color{dodgerblue}{\mbox{Var}(XY) = E(X^2Y^2) - \big( E(X)E(Y) \big)^2}$.
+-   Expected value: $\color{#005FCC}{E(XY) = E(X) \cdot E(Y)}$
+-   Variance of linear combination: $\color{#005FCC}{\mbox{Var}(aX+bY)=a^2\mbox{Var}(X)+b^2\mbox{Var}(Y)}$
+-   Variance of product: $\color{#005FCC}{\mbox{Var}(XY) = E(X^2Y^2) - \big( E(X)E(Y) \big)^2}$.
 
 :::{.callout-warning}
 In general these properties do NOT hold if X and Y are dependent. We can only use the properties above if we know $X$ and $Y$ are independent random variables.
@@ -401,24 +401,24 @@ Let $X$ and $Y$ be two independent random variables. Prove $\mbox{Var}(aX+bY)=a^
 
 Let $X$ and $Y$ be two continuous, independent random variables. Then using the property $\mbox{Var}(X) = E(X^2) - \big( E(X) \big)^2$, we have
 
-$$\mbox{Var}(aX+bY) = E \left( {\color{tomato}{??}} \right) - \left( {\color{tomato}{??}} \right)^2.$$
+$$\mbox{Var}(aX+bY) = E \left( {\color{#C62828}{??}} \right) - \left( {\color{#C62828}{??}} \right)^2.$$
 
 Using the previous result, we have
 
-$$\left( E(aX+bY) \right)^2 = {\color{tomato}{??}}$$ 
+$$\left( E(aX+bY) \right)^2 = {\color{#C62828}{??}}$$ 
 
 Next we simplify $E \left( (aX+bY)^2 \right)$ as follows
 
-$$E \left( (aX+bY)^2 \right) = {\color{tomato}{??}}$$
+$$E \left( (aX+bY)^2 \right) = {\color{#C62828}{??}}$$
 
-Since $X$ and $Y$ are independent, we can apply the property that ${\color{mediumseagreen}{E(XY) = E(X) E(Y)}}$. This gives
+Since $X$ and $Y$ are independent, we can apply the property that ${\color{#18794E}{E(XY) = E(X) E(Y)}}$. This gives
 
 $$\begin{aligned}
 \mbox{Var}(aX+bY) &= E \left( (aX+bY)^2 \right) - \left( E(aX+bY) \right)^2\\
-&= \left( {\color{dodgerblue}{a^2 E(X^2)}} + {\color{mediumseagreen}{ab E(X)E(Y)}} + {\color{tomato}{b^2 E(Y^2)}} \right) - \left( {\color{dodgerblue}{a^2 \big( E(X) \big)^2}} + {\color{mediumseagreen}{abE(X)E(Y)}} + {\color{tomato}{b^2 \big( E(Y) \big)^2}} \right) \\
-&= {\color{dodgerblue}{\left( a^2 E(X^2) - a^2 \big( E(X) \big)^2 \right)}} + {\color{tomato}{\left( b^2 E(Y^2) - b^2 \big( E(Y) \big)^2 \right)}}\\
-&=  a^2 {\color{dodgerblue}{\left(E(X^2) - \big( E(X) \big)^2 \right)}} + b^2 {\color{tomato}{\left(  E(Y^2) - \big( E(Y) \big)^2 \right)}}\\
-&= a^2 {\color{dodgerblue}{\mbox{Var}(X)}} + b^2 {\color{tomato}{\mbox{Var}(Y)}} 
+&= \left( {\color{#005FCC}{a^2 E(X^2)}} + {\color{#18794E}{ab E(X)E(Y)}} + {\color{#C62828}{b^2 E(Y^2)}} \right) - \left( {\color{#005FCC}{a^2 \big( E(X) \big)^2}} + {\color{#18794E}{abE(X)E(Y)}} + {\color{#C62828}{b^2 \big( E(Y) \big)^2}} \right) \\
+&= {\color{#005FCC}{\left( a^2 E(X^2) - a^2 \big( E(X) \big)^2 \right)}} + {\color{#C62828}{\left( b^2 E(Y^2) - b^2 \big( E(Y) \big)^2 \right)}}\\
+&=  a^2 {\color{#005FCC}{\left(E(X^2) - \big( E(X) \big)^2 \right)}} + b^2 {\color{#C62828}{\left(  E(Y^2) - \big( E(Y) \big)^2 \right)}}\\
+&= a^2 {\color{#005FCC}{\mbox{Var}(X)}} + b^2 {\color{#C62828}{\mbox{Var}(Y)}} 
 \end{aligned}$$
 
 :::{.callout-note}

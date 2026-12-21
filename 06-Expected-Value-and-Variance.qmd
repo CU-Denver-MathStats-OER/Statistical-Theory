@@ -119,13 +119,13 @@ Somebody offers one free ticket to either raffle $X$ or raffle $Y$ (but not both
 
 ---
 
-The <span style="color:dodgerblue">**expected value**</span> for a discrete random variable $X$ is denoted $\color{dodgerblue}{E(X)}$. We compute
+The <span style="color:#005FCC">**expected value**</span> for a discrete random variable $X$ is denoted $\color{#005FCC}{E(X)}$. We compute
 
-$$\color{dodgerblue}{E(X) = \mu_{X} =  \sum_x \left( x \cdot p(x) \right)}. $$
+$$\color{#005FCC}{E(X) = \mu_{X} =  \sum_x \left( x \cdot p(x) \right)}. $$
 
 
-- $E(X)$ is the <span style="color:dodgerblue">**average** or **mean**</span> value of random variable $X$.
-- The expected value of $X$ is denoted $\color{dodgerblue}{E(X)}$ or $\color{dodgerblue}{\mu_X}$.
+- $E(X)$ is the <span style="color:#005FCC">**average** or **mean**</span> value of random variable $X$.
+- The expected value of $X$ is denoted $\color{#005FCC}{E(X)}$ or $\color{#005FCC}{\mu_X}$.
 - The expected value of $X$ might not be a possible value of $X$.
 
 
@@ -133,23 +133,23 @@ $$\color{dodgerblue}{E(X) = \mu_{X} =  \sum_x \left( x \cdot p(x) \right)}. $$
 
 ---
 
-The <span style="color:dodgerblue">**variance**</span> for a discrete random variable $X$ is one common way to measure how spread out (in relation to the expected value) are the values of $X$.  We compute
+The <span style="color:#005FCC">**variance**</span> for a discrete random variable $X$ is one common way to measure how spread out (in relation to the expected value) are the values of $X$.  We compute
 
-$$\color{dodgerblue}{\mbox{Var}(X) = \sigma_X^2 =  E\big( (x-\mu_X)^2 \big) = \sum_x \left( (x-\mu_X)^2 \cdot p(x) \right)}. $$
+$$\color{#005FCC}{\mbox{Var}(X) = \sigma_X^2 =  E\big( (x-\mu_X)^2 \big) = \sum_x \left( (x-\mu_X)^2 \cdot p(x) \right)}. $$
 
 - $\mbox{Var}(X)$ is the expected value of the squared distance from the mean.
-- The variance is denoted $\color{dodgerblue}{\mbox{Var}(X)}$ or $\color{dodgerblue}{\sigma_X^2}$.
+- The variance is denoted $\color{#005FCC}{\mbox{Var}(X)}$ or $\color{#005FCC}{\sigma_X^2}$.
 
 # The Standard Deviation of a Discrete Random Variable
 
 ---
 
-The <span style="color:dodgerblue">**standard deviation**</span> for a discrete random variable $X$ is the square root of the variance,
+The <span style="color:#005FCC">**standard deviation**</span> for a discrete random variable $X$ is the square root of the variance,
 
 $$ \mbox{SD}(X) = \sigma_X  =  \sqrt{\mbox{Var}(X)}. $$
 
 
-- The standard deviation of random variable $X$ is denoted $\color{dodgerblue}{\sigma_X}$.
+- The standard deviation of random variable $X$ is denoted $\color{#005FCC}{\sigma_X}$.
 - The standard deviation essentially measures the average distance of the values of $X$ from its mean $\mu_X$.
 - The units of $\sigma_X$ and $X$ are the same, and thus standard deviation is often a practical way to describe the spread of $X$.
 
@@ -239,15 +239,15 @@ Calculate $E(Y)$ and $\mbox{Var}(Y)$.
 
 Let $f(x)$ and $F(x)$ denote the probability density function and cumulative distribution function for a continuous random variable $X$.
 
--   The <span style="color:dodgerblue">**expected value**</span> or <span style="color:dodgerblue">**mean**</span> is
+-   The <span style="color:#005FCC">**expected value**</span> or <span style="color:#005FCC">**mean**</span> is
 
 $$E(X) = \mu_X = \int_{-\infty}^{\infty} x \cdot f(x) \, dx.$$
 
--   The <span style="color:dodgerblue">**variance**</span> is 
+-   The <span style="color:#005FCC">**variance**</span> is 
 
 $$\mbox{Var}(X) = E\big[ (X-\mu_X)^2 \big] = E(X^2) - \mu_X^2.$$
 
--   The <span style="color:dodgerblue">**median**</span> is the value $x$ such that $P(X < x) = 0.5$. Thus, to find the median we solve the equations below for $x$,
+-   The <span style="color:#005FCC">**median**</span> is the value $x$ such that $P(X < x) = 0.5$. Thus, to find the median we solve the equations below for $x$,
 
 $$\int_{-\infty}^x f(t) \, dt = 0.5 \qquad \mbox{or equivalently} \qquad F(x) =0.5.$$
 
@@ -466,7 +466,7 @@ Let $X$ and $Y$ denote a random variables, and let $a$ and $b$ denote constants.
 
 ---
 
-The data set *spotify-hits.csv*^[Downloaded from [Kaggle](https://www.kaggle.com/datasets/paradisejoy/top-hits-spotify-from-20002019){target="_blank"} May 4, 2023] is stored online and contains audio statistics of the top 2000 tracks on Spotify from 2000-2019. The data is stored in a <span style="color:dodgerblue">**comma separated file (csv)**</span>. 
+The data set *spotify-hits.csv*^[Downloaded from [Kaggle](https://www.kaggle.com/datasets/paradisejoy/top-hits-spotify-from-20002019){target="_blank"} May 4, 2023] is stored online and contains audio statistics of the top 2000 tracks on Spotify from 2000-2019. The data is stored in a <span style="color:#005FCC">**comma separated file (csv)**</span>. 
 
 - We can use the function `read.csv()` to import the csv file into an R data frame we call `hits`.
 

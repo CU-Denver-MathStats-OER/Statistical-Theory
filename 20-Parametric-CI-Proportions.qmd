@@ -26,7 +26,7 @@ output:
 
 ---
 
-Confidence intervals are frequently used when polling public opinion. Rather than give a point estimate alone, poll results are typically given along with a  <span style="color:dodgerblue">**margin of error**</span> corresponding to a specified <span style="color:dodgerblue">**confidence level**</span>, which is typically 95%. For example, summarized in the bar plot and table below are the results of a PBS NewsHour/NPR/Marist poll^["Politics still drives how Americans fell about COVID response, one year in", [PBS/News Hour](https://www.pbs.org/newshour/politics/politics-still-drives-how-americans-feel-about-covid-response-one-year-in){target="_blank"}, March 11, 2021] that surveyed ${\color{tomato}{n=1,\!227}}$ randomly selected adults in the US and gauged their opinions on how the US is handling the COVID pandemic approximately one year after the initial outbreak in the United States.
+Confidence intervals are frequently used when polling public opinion. Rather than give a point estimate alone, poll results are typically given along with a  <span style="color:#005FCC">**margin of error**</span> corresponding to a specified <span style="color:#005FCC">**confidence level**</span>, which is typically 95%. For example, summarized in the bar plot and table below are the results of a PBS NewsHour/NPR/Marist poll^["Politics still drives how Americans fell about COVID response, one year in", [PBS/News Hour](https://www.pbs.org/newshour/politics/politics-still-drives-how-americans-feel-about-covid-response-one-year-in){target="_blank"}, March 11, 2021] that surveyed ${\color{#C62828}{n=1,\!227}}$ randomly selected adults in the US and gauged their opinions on how the US is handling the COVID pandemic approximately one year after the initial outbreak in the United States.
 
 
 ![A stacked bar plot summary of poll results.](https://raw.githubusercontent.com/CU-Denver-MathStats-OER/Statistical-Theory/main/Images/20fig-vaccination-poll1.png){width="70%"}
@@ -67,15 +67,15 @@ A confidence interval is an interval estimate for a population parameter with a 
 
 If we want to construct a confidence interval estimate for parameter $\theta$, then we have
 
-$$({\color{dodgerblue}{\mbox{point estimate}}}) - {\color{tomato}{\mbox{MoE}}} < \theta < ({\color{dodgerblue}{\mbox{point estimate}}}) + {\color{tomato}{\mbox{MoE}}}.$$ 
+$$({\color{#005FCC}{\mbox{point estimate}}}) - {\color{#C62828}{\mbox{MoE}}} < \theta < ({\color{#005FCC}{\mbox{point estimate}}}) + {\color{#C62828}{\mbox{MoE}}}.$$ 
 
 All confidence intervals have this same general structure that we can construct using similar steps:
 
 
-1. <span style="color:dodgerblue">Choose a point estimate.</span>
+1. <span style="color:#005FCC">Choose a point estimate.</span>
 2. Using the CLT, estimate the standard error.
 3. Based on the confidence level, find the appropriate multiple ($z_{\alpha/2}$ or $t_{\alpha/2}$).
-4. <span style="color:tomato">The margin of error (MoE) is the of product the SE and either $z_{\alpha/2}$ or $t_{\alpha/2}$.</span>
+4. <span style="color:#C62828">The margin of error (MoE) is the of product the SE and either $z_{\alpha/2}$ or $t_{\alpha/2}$.</span>
 
 
 #### Confidence Intervals for a Single Mean with Known $\sigma^2$
@@ -84,13 +84,13 @@ All confidence intervals have this same general structure that we can construct 
 
 If we would like to estimate a population mean $\mu$ of a population that has known variance $\sigma^2$, we can pick a random sample of $n$ values from the population. As long as the [sample is large enough](#sec-samp-size) or symmetric, we have:
 
-1. <span style="color:dodgerblue">A reasonable point estimate is the corresponding sample mean, $\bar{x}$.</span>
+1. <span style="color:#005FCC">A reasonable point estimate is the corresponding sample mean, $\bar{x}$.</span>
 2. From CLT, the standard error is $\mbox{SE} = \frac{\sigma}{\sqrt{n}}$.
 3. Using the standard normal distribution, find the value of $z_{\alpha/2}$.
-4. <span style="color:tomato">The MoE $= z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}$.</span>
+4. <span style="color:#C62828">The MoE $= z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}$.</span>
 
 
-$$ {\color{dodgerblue}{\overline{X}}} - {\color{tomato}{z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}}} < \mu < {\color{dodgerblue}{\overline{X}}} + {\color{tomato}{z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}}} .$$ 
+$$ {\color{#005FCC}{\overline{X}}} - {\color{#C62828}{z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}}} < \mu < {\color{#005FCC}{\overline{X}}} + {\color{#C62828}{z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}}} .$$ 
 
 
 #### Confidence Intervals for a Single Mean with Unknown $\sigma^2$
@@ -99,13 +99,13 @@ $$ {\color{dodgerblue}{\overline{X}}} - {\color{tomato}{z_{\alpha/2} \cdot \frac
 
 If we would like to estimate a population mean $\mu$ of a population that has unknown variance $\sigma^2$, we can pick a random sample of $n$ values from the population. As long as the [sample is large enough](#sec-samp-size) or symmetric, we have:
 
-1. <span style="color:dodgerblue">A reasonable point estimate is the corresponding sample mean, $\bar{x}$.</span>
-2. We use CLT, <span style="color:mediumseagreen">plugging $s$ in place of $\sigma$</span>, to get  $\mbox{SE} = \frac{{\color{mediumseagreen}{s}}}{\sqrt{n}}$.
-3. Using a <span style="color:mediumseagreen">$t$-distribution</span>, find the value of ${\color{mediumseagreen}{t_{\alpha/2}}}$.
-4. <span style="color:tomato">The MoE $= {\color{mediumseagreen}{t_{\alpha/2}}} \cdot \frac{{\color{mediumseagreen}{s}}}{\sqrt{n}}$.</span>
+1. <span style="color:#005FCC">A reasonable point estimate is the corresponding sample mean, $\bar{x}$.</span>
+2. We use CLT, <span style="color:#18794E">plugging $s$ in place of $\sigma$</span>, to get  $\mbox{SE} = \frac{{\color{#18794E}{s}}}{\sqrt{n}}$.
+3. Using a <span style="color:#18794E">$t$-distribution</span>, find the value of ${\color{#18794E}{t_{\alpha/2}}}$.
+4. <span style="color:#C62828">The MoE $= {\color{#18794E}{t_{\alpha/2}}} \cdot \frac{{\color{#18794E}{s}}}{\sqrt{n}}$.</span>
 
 
-$${\color{dodgerblue}{\overline{X}}} - {\color{tomato}{t_{\alpha/2} \cdot \frac{s}{\sqrt{n}}}} < \mu < {\color{dodgerblue}{\overline{X}}} + {\color{tomato}{t_{\alpha/2} \cdot \frac{s}{\sqrt{n}}}} .$$ 
+$${\color{#005FCC}{\overline{X}}} - {\color{#C62828}{t_{\alpha/2} \cdot \frac{s}{\sqrt{n}}}} < \mu < {\color{#005FCC}{\overline{X}}} + {\color{#C62828}{t_{\alpha/2} \cdot \frac{s}{\sqrt{n}}}} .$$ 
 
 #### Confidence Interval for a Difference in Two Means
 
@@ -113,16 +113,16 @@ $${\color{dodgerblue}{\overline{X}}} - {\color{tomato}{t_{\alpha/2} \cdot \frac{
 
 If we would like to estimate the difference in means from two independent populations that have unknown variances, we can pick random samples of sizes $n_1$ and $n_2$ from each respective population. As long as the [samples are large enough](#sec-samp-size) or symmetric, we have:
 
-1. <span style="color:dodgerblue">A reasonable point estimate is the corresponding difference in sample means, $\bar{x}_1 - \bar{x}_2$.</span>
-2. We use CLT, <span style="color:mediumseagreen">plugging $s_1$ and $s_2$ in place of $\sigma_1$ and $\sigma_2$</span>, to get  
+1. <span style="color:#005FCC">A reasonable point estimate is the corresponding difference in sample means, $\bar{x}_1 - \bar{x}_2$.</span>
+2. We use CLT, <span style="color:#18794E">plugging $s_1$ and $s_2$ in place of $\sigma_1$ and $\sigma_2$</span>, to get  
 
-$${\color{mediumseagreen}{\mbox{SE} = \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}}.$$
+$${\color{#18794E}{\mbox{SE} = \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}}.$$
 
-3. Using a <span style="color:mediumseagreen">$t$-distribution</span>, find the value of ${\color{mediumseagreen}{t_{\alpha/2}}}$.
-4. <span style="color:tomato">The MoE $= {\color{mediumseagreen}{t_{\alpha/2}}} \cdot \sqrt{ \frac{{\color{mediumseagreen}{s_1}}^2}{n_1} + \frac{{\color{mediumseagreen}{s_2}}^2}{n_2}}$.</span>
+3. Using a <span style="color:#18794E">$t$-distribution</span>, find the value of ${\color{#18794E}{t_{\alpha/2}}}$.
+4. <span style="color:#C62828">The MoE $= {\color{#18794E}{t_{\alpha/2}}} \cdot \sqrt{ \frac{{\color{#18794E}{s_1}}^2}{n_1} + \frac{{\color{#18794E}{s_2}}^2}{n_2}}$.</span>
 
 
-$$\left( {\color{dodgerblue}{\overline{X}-\overline{Y}}} \right) - {\color{tomato}{t_{\alpha/2} \cdot \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}} < \mu_1 - \mu_2 < \left( {\color{dodgerblue}{\overline{X}-\overline{Y}}} \right) + {\color{tomato}{t_{\alpha/2} \cdot \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}} .$$ 
+$$\left( {\color{#005FCC}{\overline{X}-\overline{Y}}} \right) - {\color{#C62828}{t_{\alpha/2} \cdot \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}} < \mu_1 - \mu_2 < \left( {\color{#005FCC}{\overline{X}-\overline{Y}}} \right) + {\color{#C62828}{t_{\alpha/2} \cdot \sqrt{ \frac{s_1^2}{n_1} + \frac{s_2^2}{n_2}}}} .$$ 
 
 ## Question 2
 
@@ -227,16 +227,16 @@ Interpret the practical meaning of your confidence interval in [Question 2d] in 
 
 ---
 
-The <span style="color:dodgerblue">**Wald confidence interval for a proportion**</span> is given by
+The <span style="color:#005FCC">**Wald confidence interval for a proportion**</span> is given by
 
-$${\large \boxed{ \mbox{Wald:} \qquad {\color{tomato}{\hat{p}}} - z_{\alpha/2} \cdot \sqrt{ \frac{{\color{tomato}{\hat{p}}}(1-{\color{tomato}{\hat{p}}})}{n}}  < p <  {\color{tomato}{\hat{p}}} + z_{\alpha/2} \cdot \sqrt{ \frac{{\color{tomato}{\hat{p}}}(1-{\color{tomato}{\hat{p}}})}{n}}}}$$
+$${\large \boxed{ \mbox{Wald:} \qquad {\color{#C62828}{\hat{p}}} - z_{\alpha/2} \cdot \sqrt{ \frac{{\color{#C62828}{\hat{p}}}(1-{\color{#C62828}{\hat{p}}})}{n}}  < p <  {\color{#C62828}{\hat{p}}} + z_{\alpha/2} \cdot \sqrt{ \frac{{\color{#C62828}{\hat{p}}}(1-{\color{#C62828}{\hat{p}}})}{n}}}}$$
 
-We use the **plug-in principle** and <span style="color:tomato">use $\hat{p}$ for the unknown value of $p$</span> when calculating the standard error.
+We use the **plug-in principle** and <span style="color:#C62828">use $\hat{p}$ for the unknown value of $p$</span> when calculating the standard error.
 
 -   The advantage of this estimate is we can do it by hand.
 -   The downside is we have introduced additional uncertainty using $\hat{p}$ in place of $p$ when estimating the standard error.
 
-We <span style="color:mediumseagreen">**use the standard normal distribution**</span> to identify  ${\color{mediumseagreen}{z_{\alpha/2}}}$ when finding the margin of error since we are using a <span style="color:mediumseagreen">continuous distribution</span> (proportions) to approximate a <span style="color:mediumseagreen">binomial distribution</span> (counts).
+We <span style="color:#18794E">**use the standard normal distribution**</span> to identify  ${\color{#18794E}{z_{\alpha/2}}}$ when finding the margin of error since we are using a <span style="color:#18794E">continuous distribution</span> (proportions) to approximate a <span style="color:#18794E">binomial distribution</span> (counts).
 
 # Agresti-Coull Confidence Interval for a Proportion
 
@@ -244,14 +244,14 @@ We <span style="color:mediumseagreen">**use the standard normal distribution**</
 
 When constructing a Wald confidence interval for a proportion, we use the sample proportion $\hat{p}$ as an estimator for $p$. The sample proportion is a very reasonable and intuitive point estimate. In addition, $\hat{p}$ is an **unbiased** estimator for $p$. However, there are many other estimators that could make sense to use in place of the parameter $p$, and there are other properties of estimators we should take into account. In particular, using a less precise estimator such as $\hat{p}$ results in a larger margin of error in the confidence interval compared to some other estimators.
 
-When studying properties of estimators, we [considered another estimator for the parameter $p$](15-Properties-Estimators.qmd#sec-compare-prop), namely ${\color{tomato}{\tilde{p} = \frac{X+2}{n+4}}}$, where $X$ denotes the number of "successes". Comparing estimators $\hat{p}$ and $\tilde{p}$, we discovered that:
+When studying properties of estimators, we [considered another estimator for the parameter $p$](15-Properties-Estimators.qmd#sec-compare-prop), namely ${\color{#C62828}{\tilde{p} = \frac{X+2}{n+4}}}$, where $X$ denotes the number of "successes". Comparing estimators $\hat{p}$ and $\tilde{p}$, we discovered that:
 
--   The modified sample proportion ${\color{tomato}{\tilde{p}}}$ is   **slightly biased but more precise** than $\hat{p}$ as long as $p$ is not close to either $0$ or $1$.
--   Thus, the confidence interval using ${\color{tomato}{\tilde{p}}}$ will have a **smaller margin of error** than using $\hat{p}$ when $p$ is not close to either $0$ or $1$.
+-   The modified sample proportion ${\color{#C62828}{\tilde{p}}}$ is   **slightly biased but more precise** than $\hat{p}$ as long as $p$ is not close to either $0$ or $1$.
+-   Thus, the confidence interval using ${\color{#C62828}{\tilde{p}}}$ will have a **smaller margin of error** than using $\hat{p}$ when $p$ is not close to either $0$ or $1$.
 
-The <span style="color:dodgerblue">**Agresti-Coull confidence interval for a proportion**</span> is
+The <span style="color:#005FCC">**Agresti-Coull confidence interval for a proportion**</span> is
 
-$${\large \boxed{ \mbox{Agresti-Coull:} \qquad {\color{tomato}{\tilde{p}}} - z_{\alpha/2} \left( \sqrt{ \frac{{\color{tomato}{\tilde{p}}}(1-{\color{tomato}{\tilde{p}}})}{{\color{dodgerblue}{n+4}}}} \right) < p <  {\color{tomato}{\tilde{p}}} + z_{\alpha/2} \left( \sqrt{ \frac{{\color{tomato}{\tilde{p}}}(1-{\color{tomato}{\tilde{p}}})}{{\color{dodgerblue}{n+4}}}} \right)}}.$$
+$${\large \boxed{ \mbox{Agresti-Coull:} \qquad {\color{#C62828}{\tilde{p}}} - z_{\alpha/2} \left( \sqrt{ \frac{{\color{#C62828}{\tilde{p}}}(1-{\color{#C62828}{\tilde{p}}})}{{\color{#005FCC}{n+4}}}} \right) < p <  {\color{#C62828}{\tilde{p}}} + z_{\alpha/2} \left( \sqrt{ \frac{{\color{#C62828}{\tilde{p}}}(1-{\color{#C62828}{\tilde{p}}})}{{\color{#005FCC}{n+4}}}} \right)}}.$$
 
 
 ## Question 3
@@ -280,19 +280,19 @@ Using the same poll from [Question 1], find a 95% confidence interval for the pr
 
 From the [CLT for proportions](11-Sampling-Dist-Prop.qmd#sec-clt-prop), we have $\widehat{P} \sim N \left( \mu_{\widehat{P}} , \sigma_{\widehat{P}} \right) = N\left( p, \sqrt{\frac{ p (1-p)}{n}} \right)$. A standardized sample proportion has $z$-score $z = \frac{\hat{p} - p}{\sqrt{\frac{ p (1-p)}{n}}}$. Thus, for confidence level $CL$, we have
 
-$$P \left( -z_{\alpha/2} < \frac{\hat{p} -\color{tomato}{p}}{\sqrt{\frac{\color{tomato}{p}(1-\color{tomato}{p})}{n}}} < z_{\alpha/2} \right) =CL.$$
+$$P \left( -z_{\alpha/2} < \frac{\hat{p} -\color{#C62828}{p}}{\sqrt{\frac{\color{#C62828}{p}(1-\color{#C62828}{p})}{n}}} < z_{\alpha/2} \right) =CL.$$
 
-In the equation above, the <span style="color:tomato">unknown population parameter $p$ is in red</span>. All the other values ($\hat{p}$, $n$, and $z_{\alpha/2}$) in the formula are known values. Given a confidence level, we can algebraically solve for the cutoff values for ${\color{tomato}{p}}$ by solving the equations:
+In the equation above, the <span style="color:#C62828">unknown population parameter $p$ is in red</span>. All the other values ($\hat{p}$, $n$, and $z_{\alpha/2}$) in the formula are known values. Given a confidence level, we can algebraically solve for the cutoff values for ${\color{#C62828}{p}}$ by solving the equations:
 
 
-$$\dfrac{\hat{p} -{\color{tomato}{p}}}{\sqrt{\dfrac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}}} = z_{\alpha/2} \qquad \mbox{and} \qquad \dfrac{\hat{p} - {\color{tomato}{p}}}{\sqrt{\dfrac{{\color{tomato}{p}}(1-{\color{tomato}{p})}}{n}}} = -z_{\alpha/2}$$
+$$\dfrac{\hat{p} -{\color{#C62828}{p}}}{\sqrt{\dfrac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}}} = z_{\alpha/2} \qquad \mbox{and} \qquad \dfrac{\hat{p} - {\color{#C62828}{p}}}{\sqrt{\dfrac{{\color{#C62828}{p}}(1-{\color{#C62828}{p})}}{n}}} = -z_{\alpha/2}$$
 
 
 ## Score Confidence Interval Formulas
 
 ---
 
-The confidence interval estimate resulting from the algebraic solution is called the <span style="color:dodgerblue">**score confidence interval for a proportion**</span>. The algebraic work involved in solving the equations above is provided in the [Appendix](#sec-score). The corresponding lower ($L$) and upper ($U$) cutoffs are:
+The confidence interval estimate resulting from the algebraic solution is called the <span style="color:#005FCC">**score confidence interval for a proportion**</span>. The algebraic work involved in solving the equations above is provided in the [Appendix](#sec-score). The corresponding lower ($L$) and upper ($U$) cutoffs are:
 
 $$\begin{aligned}
 &L= \dfrac{\hat{p} + \dfrac{z_{\alpha/2}^2}{2n} - z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}(1-\hat{p})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+ \dfrac{z_{\alpha/2}^2}{n}} \\
@@ -385,7 +385,7 @@ Similarly, we can obtain more a more accurate score confidence interval for a pr
 
 - `prop.test(X, n, conf.level = CL, correct = TRUE)$conf.int`
 - The default for `prop.test` if no `correct` option is specified is `correct = TRUE`.
-- <span style="color:dodgerblue">**Applying the continuity correction results in a more precise confidence interval.**</span>
+- <span style="color:#005FCC">**Applying the continuity correction results in a more precise confidence interval.**</span>
 
 
 ### Applying the Continuity Correction in Code
@@ -443,19 +443,19 @@ $$\widehat{P}_1 - \widehat{P}_2  \sim N \left( \mu_{\widehat{P}_1 - \widehat{P}_
 
 ---
 
-We can modify the <span style="color:dodgerblue">**Wald confidence interval**</span> to give an approximation for a confidence interval for a difference in two proportions
+We can modify the <span style="color:#005FCC">**Wald confidence interval**</span> to give an approximation for a confidence interval for a difference in two proportions
 
--   The <span style="color:dodgerblue">point estimate</span> is the difference in the two sample proportions, $\color{dodgerblue}{\hat{p}_1 - \hat{p}_2}$.
--   The standard error we estimate by  <span style="color:mediumseagreen">plugging $\hat{p}_1$ and $\hat{p}_2$ in place of $p_1$ and $p_2$</span> in the formula for the standard error from the Central Limit Theorem:
+-   The <span style="color:#005FCC">point estimate</span> is the difference in the two sample proportions, $\color{#005FCC}{\hat{p}_1 - \hat{p}_2}$.
+-   The standard error we estimate by  <span style="color:#18794E">plugging $\hat{p}_1$ and $\hat{p}_2$ in place of $p_1$ and $p_2$</span> in the formula for the standard error from the Central Limit Theorem:
 
-$$\mbox{SE} \left( \widehat{P}_1 - \widehat{P}_2 \right) = \sqrt{ \frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}} \approx \sqrt{ \frac{{\color{mediumseagreen}{\hat{p}_1}}(1-{\color{mediumseagreen}{\hat{p}_1}})}{n_1} + \frac{{\color{mediumseagreen}{\hat{p}_2}}(1-{\color{mediumseagreen}{\hat{p}_2}})}{n_2}}$$
+$$\mbox{SE} \left( \widehat{P}_1 - \widehat{P}_2 \right) = \sqrt{ \frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}} \approx \sqrt{ \frac{{\color{#18794E}{\hat{p}_1}}(1-{\color{#18794E}{\hat{p}_1}})}{n_1} + \frac{{\color{#18794E}{\hat{p}_2}}(1-{\color{#18794E}{\hat{p}_2}})}{n_2}}$$
 
-- Since we are using a continuous distribution (proportions) to approximate a binomial distribution (counts), we **use the standard normal distribution** to identify $z_{\alpha/2}$ to find the <span style="color:tomato">margin of error</span>.
-  - Note: A normal distribution is an accurate model assuming <span style="color:tomato">**all four**</span> of the conditions are true: <span style="color:tomato">$n_1 p_1 \geq 10$, $n_1(1-p_1) \geq 10$, $n_2 p_2 \geq 10$, and $n_2(1-p_2) \geq 10$</span>.
+- Since we are using a continuous distribution (proportions) to approximate a binomial distribution (counts), we **use the standard normal distribution** to identify $z_{\alpha/2}$ to find the <span style="color:#C62828">margin of error</span>.
+  - Note: A normal distribution is an accurate model assuming <span style="color:#C62828">**all four**</span> of the conditions are true: <span style="color:#C62828">$n_1 p_1 \geq 10$, $n_1(1-p_1) \geq 10$, $n_2 p_2 \geq 10$, and $n_2(1-p_2) \geq 10$</span>.
 
-- Thus, we have a <span style="color:dodgerblue">**Wald confidence interval for a difference in proportions**</span>.
+- Thus, we have a <span style="color:#005FCC">**Wald confidence interval for a difference in proportions**</span>.
 
-$$({\color{dodgerblue}{\hat{p}_1 - \hat{p}_2}}) - {\color{tomato}{z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \dfrac{\hat{p}_2 (1-\hat{p}_2) }{n_2}}}}  < p_1-p_2 < ({\color{dodgerblue}{\hat{p}_1 - \hat{p}_2}}) + {\color{tomato}{z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \dfrac{\hat{p}_2 (1-\hat{p}_2) }{n_2}}}}$$
+$$({\color{#005FCC}{\hat{p}_1 - \hat{p}_2}}) - {\color{#C62828}{z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \dfrac{\hat{p}_2 (1-\hat{p}_2) }{n_2}}}}  < p_1-p_2 < ({\color{#005FCC}{\hat{p}_1 - \hat{p}_2}}) + {\color{#C62828}{z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}_1(1-\hat{p}_1)}{n_1} + \dfrac{\hat{p}_2 (1-\hat{p}_2) }{n_2}}}}$$
 
 ### A Wald Confidence Interval for $p_1 - p_2$ Using `prop.test()`
 
@@ -512,11 +512,11 @@ Using the data below collected from the poll in [Question 1], construct a 90% Wa
 | Parameter(s) of Interest  | Point Estimate  | Distribution | Margin of Error |
 |---------------------------|-----------------|--------------|-----------------|
 | A single mean <br> ($\sigma^2$ known) | $\bar{x}$ | $N(0,1)$    | $z_{\alpha/2} \cdot \dfrac{\sigma}{\sqrt{n}}$ |
-| A single mean <br> ($\sigma^2$ unknown) | $\bar{x}$ | <span style="color:mediumseagreen">$t$-dist</span>  | ${\color{mediumseagreen}{t_{\alpha/2}}} \cdot \dfrac{{\color{tomato}{s}}}{\sqrt{n}}$ |
-| A difference in two means <br> (with unknown variances) | $\bar{x}_1 - \bar{x}_2$ | <span style="color:mediumseagreen">$t$-dist</span> | ${\color{mediumseagreen}{t_{\alpha/2}}} \cdot \sqrt{ \dfrac{{\color{tomato}{s_1}}^2}{n_1} + \dfrac{{\color{tomato}{s_2}}^2}{n_2}}$ |
-| Wald for single proportion  | $\hat{p}=\dfrac{X}{n}$ | $N(0,1)$ | $z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{tomato}{\widehat{p}}}(1-{\color{tomato}{\widehat{p}}})}{n}}$ |
-| Agresti-Coull for single proportion  | $\tilde{p}=\dfrac{X+2}{n+4}$ | $N(0,1)$ | $z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{tomato}{\tilde{p}}}(1-{\color{tomato}{\tilde{p}}})}{{\color{dodgerblue}{n+4}}}}$ |
-| Wald for a difference <br> in two proportions  | $\hat{p}_1 - \hat{p}_2$ | $N(0,1)$ | $z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{tomato}{\hat{p}_1}}(1-{\color{tomato}{\hat{p}_1}})}{n_1} + \dfrac{{\color{tomato}{\hat{p}_2}}(1-{\color{tomato}{\hat{p}_2}})}{n_2}}$ |
+| A single mean <br> ($\sigma^2$ unknown) | $\bar{x}$ | <span style="color:#18794E">$t$-dist</span>  | ${\color{#18794E}{t_{\alpha/2}}} \cdot \dfrac{{\color{#C62828}{s}}}{\sqrt{n}}$ |
+| A difference in two means <br> (with unknown variances) | $\bar{x}_1 - \bar{x}_2$ | <span style="color:#18794E">$t$-dist</span> | ${\color{#18794E}{t_{\alpha/2}}} \cdot \sqrt{ \dfrac{{\color{#C62828}{s_1}}^2}{n_1} + \dfrac{{\color{#C62828}{s_2}}^2}{n_2}}$ |
+| Wald for single proportion  | $\hat{p}=\dfrac{X}{n}$ | $N(0,1)$ | $z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{#C62828}{\widehat{p}}}(1-{\color{#C62828}{\widehat{p}}})}{n}}$ |
+| Agresti-Coull for single proportion  | $\tilde{p}=\dfrac{X+2}{n+4}$ | $N(0,1)$ | $z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{#C62828}{\tilde{p}}}(1-{\color{#C62828}{\tilde{p}}})}{{\color{#005FCC}{n+4}}}}$ |
+| Wald for a difference <br> in two proportions  | $\hat{p}_1 - \hat{p}_2$ | $N(0,1)$ | $z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{#C62828}{\hat{p}_1}}(1-{\color{#C62828}{\hat{p}_1}})}{n_1} + \dfrac{{\color{#C62828}{\hat{p}_2}}(1-{\color{#C62828}{\hat{p}_2}})}{n_2}}$ |
 
 
 ## A Note About Sample Sizes {#sec-samp-size}
@@ -564,39 +564,39 @@ In R, we have the functions:
 
 Let $X \sim \mbox{Binom}(n,p)$ and consider the distribution of sample proportions, $\widehat{P} = \frac{X}{n}$. From the [CLT for proportions](11-Sampling-Dist-Prop.qmd#sec-clt-prop) we know $\widehat{P} \sim N \left( p, \sqrt{\frac{p(1-p)}{n}} \right)$. Thus, for confidence level CL, we have
 
-$$P(-z_{\alpha/2}< Z < z_{\alpha/2}) = P \left( -z_{\alpha/2} < \frac{\hat{p} -{\color{tomato}{p}}}{\sqrt{\frac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}}} < z_{\alpha/2} \right) =CL.$$
+$$P(-z_{\alpha/2}< Z < z_{\alpha/2}) = P \left( -z_{\alpha/2} < \frac{\hat{p} -{\color{#C62828}{p}}}{\sqrt{\frac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}}} < z_{\alpha/2} \right) =CL.$$
 
-The <span style="color:dodgerblue">**upper cutoff, $U$**</span> is a value for ${\color{tomato}{p}}$ such that
+The <span style="color:#005FCC">**upper cutoff, $U$**</span> is a value for ${\color{#C62828}{p}}$ such that
 
-$$\dfrac{\hat{p} -{\color{tomato}{p}}}{\sqrt{\dfrac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}}} = z_{\alpha/2}.$$
+$$\dfrac{\hat{p} -{\color{#C62828}{p}}}{\sqrt{\dfrac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}}} = z_{\alpha/2}.$$
 
-To solve for ${\color{tomato}{p}}$, we multiply both sides of the equation above by $\sqrt{\dfrac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}}$ and then square both sides giving
+To solve for ${\color{#C62828}{p}}$, we multiply both sides of the equation above by $\sqrt{\dfrac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}}$ and then square both sides giving
 
-$$\big( \hat{p} - {\color{tomato}{p}} \big)^2 = (z_{\alpha/2})^2 \left( \frac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n} \right).$$
+$$\big( \hat{p} - {\color{#C62828}{p}} \big)^2 = (z_{\alpha/2})^2 \left( \frac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n} \right).$$
 
 Next we distribute terms on both sides of the equation and have
 
-$$\hat{p}^2 - 2 {\color{tomato}{p}}\hat{p} + {\color{tomato}{p}}^2 = {\color{tomato}{p}} \left( \frac{z_{\alpha/2}^2}{n} \right) - {\color{tomato}{p}}^2 \left( \frac{z_{\alpha/2}^2}{n} \right).$$
+$$\hat{p}^2 - 2 {\color{#C62828}{p}}\hat{p} + {\color{#C62828}{p}}^2 = {\color{#C62828}{p}} \left( \frac{z_{\alpha/2}^2}{n} \right) - {\color{#C62828}{p}}^2 \left( \frac{z_{\alpha/2}^2}{n} \right).$$
 
-We have a quadratic equation for the unknown ${\color{tomato}{p}}$. We group all like terms together on one side of the equation,
+We have a quadratic equation for the unknown ${\color{#C62828}{p}}$. We group all like terms together on one side of the equation,
 
 
-$${\color{dodgerblue}{\left( 1+ \frac{z_{\alpha/2}^2}{n} \right)}} p^2 + {\color{tomato}{\left(-2\hat{p}-\frac{z_{\alpha/2}^2}{n} \right)}} p + {\color{mediumseagreen}{\hat{p}^2}} = {\color{dodgerblue}{a}}p^2 + {\color{tomato}{b}} p + {\color{mediumseagreen}{c}} = 0.$$
+$${\color{#005FCC}{\left( 1+ \frac{z_{\alpha/2}^2}{n} \right)}} p^2 + {\color{#C62828}{\left(-2\hat{p}-\frac{z_{\alpha/2}^2}{n} \right)}} p + {\color{#18794E}{\hat{p}^2}} = {\color{#005FCC}{a}}p^2 + {\color{#C62828}{b}} p + {\color{#18794E}{c}} = 0.$$
 We use the quadratic formula to solve for $p$. The quadratic equation has two real solutions, the larger of the two solution is the upper limit for a 95% score confidence interval
 
 $${\large \boxed{ U = \frac{ \hat{p} + \dfrac{z_{\alpha/2}^2}{2n} + z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}(1-\hat{p})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+\dfrac{z_{\alpha/2}^2}{n}}}}$$
 
-The smaller of the two solutions is the <span style="color:dodgerblue">**lower cutoff, $L$**</span>
+The smaller of the two solutions is the <span style="color:#005FCC">**lower cutoff, $L$**</span>
 
 $${\large \boxed{ L = \frac{ \hat{p} + \dfrac{z_{\alpha/2}^2}{2n} - z_{\alpha/2} \cdot \sqrt{ \dfrac{\hat{p}(1-\hat{p})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+\dfrac{z_{\alpha/2}^2}{n}}}}$$
 
 We also consider the equation
 
-$$\dfrac{\hat{p} -{\color{tomato}{p}}}{\sqrt{\dfrac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}}} = -z_{\alpha/2}.$$
+$$\dfrac{\hat{p} -{\color{#C62828}{p}}}{\sqrt{\dfrac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}}} = -z_{\alpha/2}.$$
 
-If we multiply both sides of the equation above by $\sqrt{\dfrac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}}$ and then square both sides, we get
+If we multiply both sides of the equation above by $\sqrt{\dfrac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}}$ and then square both sides, we get
 
-$$\big( \hat{p} - {\color{tomato}{p}} \big)^2 = (-z_{\alpha/2})^2 \left( \frac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n} \right).$$
+$$\big( \hat{p} - {\color{#C62828}{p}} \big)^2 = (-z_{\alpha/2})^2 \left( \frac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n} \right).$$
 
 The resulting equation is the same as with the first case we solved. Thus, solving the equation above gives the same expressions for $U$ and $L$.
 
@@ -609,13 +609,13 @@ Recall, when using a normal distribution to approximate a discrete, binomial dis
 
 In the case of a score confidence interval for a proportion, the continuity correction is applied as follows:
 
--   In the formula for the corrected lower cutoff $L^*$, we use the corrected sample proportion ${\color{dodgerblue}{\hat{p}_L^*= \dfrac{X-0.5}{n}}}$.
--   In the formula for the corrected upper cutoff $U^*$, we use the corrected sample proportion ${\color{tomato}{\hat{p}_U^* = \dfrac{X+0.5}{n}}}$.
+-   In the formula for the corrected lower cutoff $L^*$, we use the corrected sample proportion ${\color{#005FCC}{\hat{p}_L^*= \dfrac{X-0.5}{n}}}$.
+-   In the formula for the corrected upper cutoff $U^*$, we use the corrected sample proportion ${\color{#C62828}{\hat{p}_U^* = \dfrac{X+0.5}{n}}}$.
 
 $$\begin{aligned}
-&L^* = \dfrac{{\color{dodgerblue}{\hat{p}_L^*}} + \dfrac{z_{\alpha/2}^2}{2n} - z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{dodgerblue}{\hat{p}_L^*}}(1-{\color{dodgerblue}{\hat{p}_L^*}})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+ \dfrac{z_{\alpha/2}^2}{n}} \\
+&L^* = \dfrac{{\color{#005FCC}{\hat{p}_L^*}} + \dfrac{z_{\alpha/2}^2}{2n} - z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{#005FCC}{\hat{p}_L^*}}(1-{\color{#005FCC}{\hat{p}_L^*}})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+ \dfrac{z_{\alpha/2}^2}{n}} \\
 \\
-&U^* = \dfrac{{\color{tomato}{\hat{p}_U^*}} + \dfrac{z_{\alpha/2}^2}{2n} + z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{tomato}{\hat{p}_U^*}}(1-{\color{tomato}{\hat{p}_U^*}})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+ \dfrac{z_{\alpha/2}^2}{n}}
+&U^* = \dfrac{{\color{#C62828}{\hat{p}_U^*}} + \dfrac{z_{\alpha/2}^2}{2n} + z_{\alpha/2} \cdot \sqrt{ \dfrac{{\color{#C62828}{\hat{p}_U^*}}(1-{\color{#C62828}{\hat{p}_U^*}})}{n} + \dfrac{z_{\alpha/2}^2}{4n^2}}}{1+ \dfrac{z_{\alpha/2}^2}{n}}
 \end{aligned}$$
 
 
@@ -626,14 +626,14 @@ $$\begin{aligned}
 
 Let $X_1 \sim \mbox{Binom}(n_1,p_1)$ and $X_2 \sim \mbox{Binom}(n_2,p_2)$ be two independent binomial random variables with distribution of sample proportions $\widehat{P}_1 = \frac{X_1}{n_1}$ and $\widehat{P}_2 = \frac{X_2}{n_2}$, respectively. As long as [both samples are large enough](#sec-samp-size), the sampling distribution for the difference in sample proportions $\widehat{P_1}-\widehat{P_2}$ will:
 
--   Be approximately <span style="color:dodgerblue">**normally distributed**</span>.
--   Have mean ${\color{dodgerblue}{E(\widehat{P_1}-\widehat{P_2}) = \mu_{\widehat{P}_1 - \widehat{P}_2} =p_1 - p_2}}$.
--   Have <span style="color:dodgerblue">**standard error**</span> 
-$${\color{dodgerblue}{\mbox{SE}(\widehat{P}_1 - \widehat{P}_2) =  \sqrt{\frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}}}}.$$
+-   Be approximately <span style="color:#005FCC">**normally distributed**</span>.
+-   Have mean ${\color{#005FCC}{E(\widehat{P_1}-\widehat{P_2}) = \mu_{\widehat{P}_1 - \widehat{P}_2} =p_1 - p_2}}$.
+-   Have <span style="color:#005FCC">**standard error**</span> 
+$${\color{#005FCC}{\mbox{SE}(\widehat{P}_1 - \widehat{P}_2) =  \sqrt{\frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}}}}.$$
 
-We summarize the results of the <span style="color:dodgerblue">**Central Limit Theorem (CLT) for a Difference in Two Proportions**</span> more concisely below:
+We summarize the results of the <span style="color:#005FCC">**Central Limit Theorem (CLT) for a Difference in Two Proportions**</span> more concisely below:
 
-$${\color{dodgerblue}{\boxed{ \widehat{P}_1 - \widehat{P}_2  \sim N \left( \mu_{\widehat{P}_1 - \widehat{P}_2} , \mbox{SE}(\widehat{P}_1 - \widehat{P}_2) \right) = N \left( p_1 - p_2  , \sqrt{\frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}} \right)}}}.$$
+$${\color{#005FCC}{\boxed{ \widehat{P}_1 - \widehat{P}_2  \sim N \left( \mu_{\widehat{P}_1 - \widehat{P}_2} , \mbox{SE}(\widehat{P}_1 - \widehat{P}_2) \right) = N \left( p_1 - p_2  , \sqrt{\frac{p_1(1-p_1)}{n_1} + \frac{p_2(1-p_2)}{n_2}} \right)}}}.$$
 
 ### Proof of CLT for Difference in Two Proportions
 

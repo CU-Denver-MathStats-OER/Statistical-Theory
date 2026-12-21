@@ -139,9 +139,9 @@ Devise a bootstrapping method that could be used to construct a bootstrap distri
 Let's recap and compare data sets from two different studies investigating potential side-effects of smoking during pregnancy:
 
 
-<span style="color:dodgerblue">**Study A:**</span>  There is a sample of 189 observations corresponding to 189 different pregnancies. For each observation, we have two values corresponding to smoking status and birth weight of baby. The sample is split based on whether or not the parent smoked during their pregnancy. For any single observation in the non-smoking group, there is no inherent connection to any of the observations in the smoking group. The non-smoker and smoker groups are <span style="color:dodgerblue">**independent samples**</span>.
+<span style="color:#005FCC">**Study A:**</span>  There is a sample of 189 observations corresponding to 189 different pregnancies. For each observation, we have two values corresponding to smoking status and birth weight of baby. The sample is split based on whether or not the parent smoked during their pregnancy. For any single observation in the non-smoking group, there is no inherent connection to any of the observations in the smoking group. The non-smoker and smoker groups are <span style="color:#005FCC">**independent samples**</span>.
 
-<span style="color:dodgerblue">**Study B:**</span>  There is a sample of $n=10$ observations corresponding to $10$ different people who each gave birth to two children. During one of the pregnancies they smoked, and they did not smoke during the other.  For each observation, we have two variables: birth weight of baby when they smoked and the birth weight of the baby during the non-smoking pregnancy. For any single observation in the non-smoker group of birth weights, there is exactly one observation (their sibling) in the smoker group of birth weights that naturally form a pair of observations. This is an example of a <span style="color:dodgerblue">**matched pairs design**</span> since observations from each sample are matched based on a key variable. In this case, we pair non-smoking and smoking birth weights based on parent of the baby.
+<span style="color:#005FCC">**Study B:**</span>  There is a sample of $n=10$ observations corresponding to $10$ different people who each gave birth to two children. During one of the pregnancies they smoked, and they did not smoke during the other.  For each observation, we have two variables: birth weight of baby when they smoked and the birth weight of the baby during the non-smoking pregnancy. For any single observation in the non-smoker group of birth weights, there is exactly one observation (their sibling) in the smoker group of birth weights that naturally form a pair of observations. This is an example of a <span style="color:#005FCC">**matched pairs design**</span> since observations from each sample are matched based on a key variable. In this case, we pair non-smoking and smoking birth weights based on parent of the baby.
 
 
 # Boostrapping with Matched Pairs
@@ -151,7 +151,7 @@ Let's recap and compare data sets from two different studies investigating poten
 
 **When we bootstrap matched pairs, we do not want randomness to affect the natural pairing between the two samples!**  Below is an algorithm for bootstrapping matched pairs. In order to preserve the pairing of the smoking and non-smoking birth weights, we do a single resample from the original sample of differences as opposed to two resamples from two independent samples.  
 
-Given a <span style="color:dodgerblue">**matched pairs sample**</span> of size $n$:
+Given a <span style="color:#005FCC">**matched pairs sample**</span> of size $n$:
 
 1. For each pair calculate the difference.
 
@@ -159,12 +159,12 @@ Given a <span style="color:dodgerblue">**matched pairs sample**</span> of size $
 |-------------|------|------|------|------|------|------|------|------|------|------|
 | No Smoking  | 2750 | 2920 | 3860 | 3402 | 2282 | 3790 | 3586 | 3487 | 2920 | 2835 |
 | Smoked      | 1790 | 2381 | 3940 | 3317 | 2125 | 2665 | 3572 | 3156 | 2721 | 2225 |
-| <span style="color:tomato">Difference</span>  | <span style="color:tomato">960</span> | <span style="color:tomato">539</span>   | <span style="color:tomato">-80</span>  | <span style="color:tomato">85</span>   | <span style="color:tomato">157</span>  | <span style="color:tomato">1125</span> | <span style="color:tomato">14</span>   | <span style="color:tomato">331</span>  | <span style="color:tomato">199</span>  | <span style="color:tomato">610</span>  |
+| <span style="color:#C62828">Difference</span>  | <span style="color:#C62828">960</span> | <span style="color:#C62828">539</span>   | <span style="color:#C62828">-80</span>  | <span style="color:#C62828">85</span>   | <span style="color:#C62828">157</span>  | <span style="color:#C62828">1125</span> | <span style="color:#C62828">14</span>   | <span style="color:#C62828">331</span>  | <span style="color:#C62828">199</span>  | <span style="color:#C62828">610</span>  |
 
 
 2. Consider the collection of $n$ differences as your original sample. We now focus on this single vector of differences. 
 
-    -  Our original sample of differences is ${\color{tomato}{\mathbf{x} = (960, 539, -80, \ldots , 199, 610)}}$.
+    -  Our original sample of differences is ${\color{#C62828}{\mathbf{x} = (960, 539, -80, \ldots , 199, 610)}}$.
     -  We store the sample of differences in the vector `diff` in the code cell below.
     -  The sample mean difference between matched pairs for the original data is stored in `obs.mean`.
   
@@ -391,12 +391,12 @@ upper.median.90
 
 ---
 
-When investigating the possible effect of smoking during pregnancy on birth weight, we initially used the `birthwt` data frame  in the `MASS` package to construct a bootstrap distribution for the <span style="color:dodgerblue">**difference of means (DoM)**</span>. From the bootstrap distribution, we obtained a confidence interval to estimate the difference in the mean birth weights between children of those that smoked and those that did not smoke during pregnancy. One possible 95% bootstrap percentile confidence interval for the difference of means is $80 \mbox{ g} < \mu_{\rm{non}} - \mu_{s} < 486 \mbox{g }$.
+When investigating the possible effect of smoking during pregnancy on birth weight, we initially used the `birthwt` data frame  in the `MASS` package to construct a bootstrap distribution for the <span style="color:#005FCC">**difference of means (DoM)**</span>. From the bootstrap distribution, we obtained a confidence interval to estimate the difference in the mean birth weights between children of those that smoked and those that did not smoke during pregnancy. One possible 95% bootstrap percentile confidence interval for the difference of means is $80 \mbox{ g} < \mu_{\rm{non}} - \mu_{s} < 486 \mbox{g }$.
 
 - Since $0$ is not inside the interval estimate, it is not plausible that $\mu_{\rm{non}} - \mu_{s} =0$ g.
 - We can conclude that there is a difference in the mean birth weights of babies of smokers and non-smokers.
 
-Another comparative analysis we can do is compare the <span style="color:dodgerblue">**ratio of means (RoM)**</span> instead of the difference of means. Let $R = \dfrac{\mu_{\rm{non}}}{\mu_{\rm{s}}}$ denote the ratio of population means. $R$ is an unknown population parameter that we can analyze as follows:
+Another comparative analysis we can do is compare the <span style="color:#005FCC">**ratio of means (RoM)**</span> instead of the difference of means. Let $R = \dfrac{\mu_{\rm{non}}}{\mu_{\rm{s}}}$ denote the ratio of population means. $R$ is an unknown population parameter that we can analyze as follows:
 
 - If $R = \dfrac{\mu_{\rm{non}}}{\mu_{\rm{s}}} > 1$, then $\mu_{\rm{non}} > \mu_{\rm{s}}$.
 - If $R = \dfrac{\mu_{\rm{non}}}{\mu_{\rm{s}}} < 1$, then $\mu_{\rm{non}} < \mu_{\rm{s}}$.
@@ -593,11 +593,11 @@ $$\mbox{Bias}(\widehat{\theta}) = (\mbox{Expected Value}) - (\mbox{Population Pa
 
 **In the case of bootstrapping, we used the following estimate:**
 
--  We denote the <span style="color:dodgerblue">mean of the bootstrap distribution</span> by ${\color{dodgerblue}{\overline{\theta^*}}}$.
--   We plug-in the <span style="color:tomato">statistic from the original sample</span> in place of the <span style="color:tomato">unknown parameter $\theta$</span>.
--   The <span style="color:dodgerblue">**bootstrap estimate of bias**</span> is
+-  We denote the <span style="color:#005FCC">mean of the bootstrap distribution</span> by ${\color{#005FCC}{\overline{\theta^*}}}$.
+-   We plug-in the <span style="color:#C62828">statistic from the original sample</span> in place of the <span style="color:#C62828">unknown parameter $\theta$</span>.
+-   The <span style="color:#005FCC">**bootstrap estimate of bias**</span> is
 
-$$\widehat{\text{Bias}}_{\rm boot} (\widehat{\theta} ) = {\color{dodgerblue}{\overline{\theta^*}}} - {\color{tomato}{\widehat{\theta}}}.$$
+$$\widehat{\text{Bias}}_{\rm boot} (\widehat{\theta} ) = {\color{#005FCC}{\overline{\theta^*}}} - {\color{#C62828}{\widehat{\theta}}}.$$
 
 
 ## Question 8
@@ -611,7 +611,7 @@ The code cell below constructs a bootstrap distribution for the sample mean from
 - In the code cell provided in the solution space, calculate the bootstrap estimate of bias.
 
 ::: {.callout-tip}
-In the case of bootstrap estimate for a mean, we have ${\displaystyle \widehat{\mbox{Bias}}_{\rm boot} \big( \bar{X} \big) = {\color{dodgerblue}{\overline{x^*}}} - {\color{tomato}{\bar{x}}}}$. Use the output from the code below to identify the values of ${\color{dodgerblue}{\overline{x^*}}}$ <span style="color:dodgerblue">(the mean of the bootstrap distribution)</span> and ${\color{tomato}{\bar{x}}}$ <span style="color:tomato">(the mean of the observed sample)</span>.
+In the case of bootstrap estimate for a mean, we have ${\displaystyle \widehat{\mbox{Bias}}_{\rm boot} \big( \bar{X} \big) = {\color{#005FCC}{\overline{x^*}}} - {\color{#C62828}{\bar{x}}}}$. Use the output from the code below to identify the values of ${\color{#005FCC}{\overline{x^*}}}$ <span style="color:#005FCC">(the mean of the bootstrap distribution)</span> and ${\color{#C62828}{\bar{x}}}$ <span style="color:#C62828">(the mean of the observed sample)</span>.
 :::
 
 
@@ -698,7 +698,7 @@ The code cell below constructs a bootstrap distribution for the sample proportio
 
 ::: {.callout-tip}
 *In the case of bootstrap estimate for a proportion, we have
-${\displaystyle \widehat{\mbox{Bias}}_{\rm boot} \big( \hat{P} \big) = {\color{dodgerblue}{\overline{p^*}}} - {\color{tomato}{\hat{p}}}}$.*
+${\displaystyle \widehat{\mbox{Bias}}_{\rm boot} \big( \hat{P} \big) = {\color{#005FCC}{\overline{p^*}}} - {\color{#C62828}{\hat{p}}}}$.*
 :::
 
 
@@ -869,17 +869,17 @@ What is a significant amount of bias? The answer to this question does not depen
   - In the second example, we have a ratio $\frac{-0.1}{2} = -0.05$
 - In general, we use the ratio of the bootstrap bias to the bootstrap standard error to measure how significant is the bias.
 
-$${\color{dodgerblue}{\boxed{ \mbox{Relative Bootstrap Bias} = \dfrac{\mbox{Bootstrap Bias}}{\mbox{Bootstrap SE}}}}}$$
+$${\color{#005FCC}{\boxed{ \mbox{Relative Bootstrap Bias} = \dfrac{\mbox{Bootstrap Bias}}{\mbox{Bootstrap SE}}}}}$$
 
-#### <span style="color:dodgerblue">**Rule of Thumb for Bootstrap Bias**</span>
+#### <span style="color:#005FCC">**Rule of Thumb for Bootstrap Bias**</span>
 
 --- 
 
-<span style="color:dodgerblue">If either </span>
+<span style="color:#005FCC">If either </span>
 
-$${\color{dodgerblue}{\frac{\mbox{Bootstrap Bias}}{\mbox{Bootstrap SE}}  > 0.25 \qquad \mbox{or} \qquad \frac{\mbox{Bootstrap Bias}}{\mbox{Bootstrap SE}}  < -0.25,}}$$
+$${\color{#005FCC}{\frac{\mbox{Bootstrap Bias}}{\mbox{Bootstrap SE}}  > 0.25 \qquad \mbox{or} \qquad \frac{\mbox{Bootstrap Bias}}{\mbox{Bootstrap SE}}  < -0.25,}}$$
 
-<span style="color:dodgerblue">then the bias may be large enough to affect the accuracy of the estimate and warrants further investigation.</span> 
+<span style="color:#005FCC">then the bias may be large enough to affect the accuracy of the estimate and warrants further investigation.</span> 
 
 ## Question 12
 

@@ -23,11 +23,11 @@ output:
 
 In our [work with bootstrap distributions](16-Bootstrap-Dist.qmd), we explored how we can use data from one random sample that is picked from a population with unknown parameters to construct an approximation for a sampling distribution. Bootstrapping approximates the sampling distribution of the original estimator and provides a method for accounting for variability in our estimate.
 
--  We denote the <span style="color:dodgerblue">mean of the bootstrap distribution</span> by ${\color{dodgerblue}{\overline{\theta^*}}}$.
--   We use the <span style="color:dodgerblue">bootstrap standard error, $\mbox{SE}_{\rm{boot}} (\widehat{\theta})$,</span> to estimate the variability in sample statistics.
--   We defined the <span style="color:dodgerblue">bootstrap estimate of bias</span> as
+-  We denote the <span style="color:#005FCC">mean of the bootstrap distribution</span> by ${\color{#005FCC}{\overline{\theta^*}}}$.
+-   We use the <span style="color:#005FCC">bootstrap standard error, $\mbox{SE}_{\rm{boot}} (\widehat{\theta})$,</span> to estimate the variability in sample statistics.
+-   We defined the <span style="color:#005FCC">bootstrap estimate of bias</span> as
 
-$${\color{dodgerblue}{\widehat{\text{Bias}}_{\rm boot} (\widehat{\theta} ) = \overline{\theta^*} - \widehat{\theta}}}.$$
+$${\color{#005FCC}{\widehat{\text{Bias}}_{\rm boot} (\widehat{\theta} ) = \overline{\theta^*} - \widehat{\theta}}}.$$
 
 In this section, we will bootstrap a sample proportion and a difference of two means. Then we will use bootstrap distributions to construct confidence intervals that account for sampling variability.
 
@@ -264,13 +264,13 @@ Based on your answer to [Question 2a], calculate the bootstrap estimate for the 
 
 Recall the [Central Limit Theorem (CLT) for Proportions](11-Sampling-Dist-Prop.qmd),
 
-$$\widehat{P} \sim N \left( \mu_{\hat{P}}, \mbox{SE}(\widehat{P}) \right) = \left( {\color{tomato}{p}}, \sqrt{\frac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}} \right).$$
+$$\widehat{P} \sim N \left( \mu_{\hat{P}}, \mbox{SE}(\widehat{P}) \right) = \left( {\color{#C62828}{p}}, \sqrt{\frac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}} \right).$$
 
-The population proportion $p$ is unknown, but we can use the plug-in principle and use the sample proportion ${\color{tomato}{\hat{p} = 0.2162}}$ in place to estimate the sampling distribution for the sample proportion:
+The population proportion $p$ is unknown, but we can use the plug-in principle and use the sample proportion ${\color{#C62828}{\hat{p} = 0.2162}}$ in place to estimate the sampling distribution for the sample proportion:
 
 $$\begin{aligned}
-\widehat{P} \sim N \left( \mu_{\hat{P}}, \mbox{SE}(\widehat{P}) \right) &= \left( {\color{tomato}{p}}, \sqrt{\frac{{\color{tomato}{p}}(1-{\color{tomato}{p}})}{n}} \right) \\
-& \approx N\left( {\color{tomato}{0.2162}}, \sqrt{\frac{{\color{tomato}{0.2162}}(1-{\color{tomato}{0.2162}})}{111}} \right) \\
+\widehat{P} \sim N \left( \mu_{\hat{P}}, \mbox{SE}(\widehat{P}) \right) &= \left( {\color{#C62828}{p}}, \sqrt{\frac{{\color{#C62828}{p}}(1-{\color{#C62828}{p}})}{n}} \right) \\
+& \approx N\left( {\color{#C62828}{0.2162}}, \sqrt{\frac{{\color{#C62828}{0.2162}}(1-{\color{#C62828}{0.2162}})}{111}} \right) \\
 & \approx N( 0.2162, 0.0391).
 \end{aligned}$$
 
@@ -289,28 +289,28 @@ The two methods, bootstrap distribution and the estimate from using the CLT, giv
 ---
 
 
-Usually when estimating an unknown population parameter, we give an <span style="color:dodgerblue">**interval estimate**</span> that gives range of plausible values for the parameter by accounting for the uncertainty due to the variability in sampling.
+Usually when estimating an unknown population parameter, we give an <span style="color:#005FCC">**interval estimate**</span> that gives range of plausible values for the parameter by accounting for the uncertainty due to the variability in sampling.
 
 - Using the original sample proportion and the bootstrap standard error from [Question 2c], one possible interval estimate is
 
-$$ p_{\rm over} \approx \hat{p} \ \color{dodgerblue}{\pm \mbox{SE}_{\rm boot} \left( \widehat{P} \right)} = 0.2162 \color{dodgerblue}{\pm 0.039}.$$
+$$ p_{\rm over} \approx \hat{p} \ \color{#005FCC}{\pm \mbox{SE}_{\rm boot} \left( \widehat{P} \right)} = 0.2162 \color{#005FCC}{\pm 0.039}.$$
 
   -    An interval of plausible values for $p$ is from $0.1772$ to $0.2552$.  
 
--   An estimate for a parameter with a single value is called a <span style="color:dodgerblue">**point estimate**</span>.
+-   An estimate for a parameter with a single value is called a <span style="color:#005FCC">**point estimate**</span>.
 
     -   Since there is variability from sample to sample, it is not very likely that our point estimate is perfectly accurate, but it is likely close.
     -   We get a very specific estimate that is very unlikely to equal the actual parameter value.
-    -   <span style="color:tomato">**This is like trying to catch a fish with a spear.**</span>
+    -   <span style="color:#C62828">**This is like trying to catch a fish with a spear.**</span>
 
--   An estimate for a parameter with a range of values is called an <span style="color:dodgerblue">**interval estimate**</span>.
+-   An estimate for a parameter with a range of values is called an <span style="color:#005FCC">**interval estimate**</span>.
 
     -   By building some uncertainty into our estimate, we can be more confident the actual value of the parameter is somewhere inside the interval.
     -   However, our estimate is less specific.
-    -   <span style="color:mediumseagreen">**This is like trying to catch a fish with a net.**</span>
+    -   <span style="color:#18794E">**This is like trying to catch a fish with a net.**</span>
     - We are more likely to catch fish even if we do not know specifically where the fish is! 
 
--   <span style="color:dodgerblue">**We frequently estimate parameters with interval to account for the variability of sample statistics.**</span>
+-   <span style="color:#005FCC">**We frequently estimate parameters with interval to account for the variability of sample statistics.**</span>
 
 ::: {layout="[[47,53]]" #fig-fishing}
 
@@ -326,7 +326,7 @@ Fishing with an interval estimate compared to a point estimate.
 
 ---
 
-The interval between the $2.5$ and $97.5$ percentiles (or $0.025$ and $0.975$ quantiles) of the bootstrap distribution of a statistic is a <span style="color:dodgerblue">**95% bootstrap percentile confidence interval**</span> for the corresponding parameter.
+The interval between the $2.5$ and $97.5$ percentiles (or $0.025$ and $0.975$ quantiles) of the bootstrap distribution of a statistic is a <span style="color:#005FCC">**95% bootstrap percentile confidence interval**</span> for the corresponding parameter.
 
 ```{r}
 #| label: fig-confint
@@ -383,7 +383,7 @@ ggplot(NULL, aes(c(-4, 4))) +
 
 -   If most of the sample statistics are located in a certain interval of the bootstrap distribution, it seems plausible the true value of the parameter is in this interval!
 -   We would say we are 95% confident that the interval contains the actual value of the population parameter since 95% of the bootstrap resamples are inside this interval.
--   In general, <span style="color:dodgerblue">**confidence interval estimates give a range of plausible values for the unknown value of the parameter**</span>.
+-   In general, <span style="color:#005FCC">**confidence interval estimates give a range of plausible values for the unknown value of the parameter**</span>.
 
 ## Question 3
 
@@ -518,7 +518,7 @@ Interpret the confidence interval from [Question 3a].
 
 ---
 
-Sometimes, it is desirable to describe the interval as some value plus or minus some margin of error. Construct a <span style="color:dodgerblue">**symmetric 95% bootstrap confidence interval**</span> for the proportion of time the ozone concentration in NYC exceeds 70 ppb. Compare the symmetric confidence interval to your percentile confidence interval in [Question 3a].
+Sometimes, it is desirable to describe the interval as some value plus or minus some margin of error. Construct a <span style="color:#005FCC">**symmetric 95% bootstrap confidence interval**</span> for the proportion of time the ozone concentration in NYC exceeds 70 ppb. Compare the symmetric confidence interval to your percentile confidence interval in [Question 3a].
 
 ::: {.callout-tip}
 Recall for normal distributions, approximately 95% of the data is within 2 standard deviations of center of the distribution.
@@ -549,7 +549,7 @@ We would expect the actual value of the unknown population parameter to equal th
 
 > **There is about a 95% chance the bootstrap percentile confidence interval contains the actual value of the population paramter.**
 
-The <span style="color:dodgerblue">**confidence level**</span> is the success rate of success of the interval estimate. We can choose differenet confidence levels for an interval estimate:
+The <span style="color:#005FCC">**confidence level**</span> is the success rate of success of the interval estimate. We can choose differenet confidence levels for an interval estimate:
 
 - A 95% confidence level is most common.
 - Other common confidence levels are 80%, 90%, 99% and 99.9%.

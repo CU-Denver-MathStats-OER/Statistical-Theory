@@ -30,12 +30,12 @@ Additional Reading:
 
 ---
 
-In statistics, <span style="color:dodgerblue">**variables**</span> are the attributes measured or collected in data. We refer to them as variables since the values or classes of attributes typically vary from observation to observation. The term variable is used differently in statistics from the notion of a variable in algebra. There are two types of variables in statistics:
+In statistics, <span style="color:#005FCC">**variables**</span> are the attributes measured or collected in data. We refer to them as variables since the values or classes of attributes typically vary from observation to observation. The term variable is used differently in statistics from the notion of a variable in algebra. There are two types of variables in statistics:
 
--   If a variable is measured or counted by a number, it is called a <span style="color:dodgerblue">**quantitative**</span> or <span style="color:dodgerblue">**numerical**</span> variable.
-    -   Quantitative variables may be <span style="color:dodgerblue">**discrete (integers)**</span> or <span style="color:dodgerblue">**continuous (decimals)**</span>.
--   If a variable groups observations into different categories or rankings, it is a <span style="color:dodgerblue">**qualitative**</span> or <span style="color:dodgerblue">**categorical**</span> variable.
-    -   The different categories of a qualitative variable are called <span style="color:dodgerblue">**levels**</span> or <span style="color:dodgerblue">**classes**</span>.
+-   If a variable is measured or counted by a number, it is called a <span style="color:#005FCC">**quantitative**</span> or <span style="color:#005FCC">**numerical**</span> variable.
+    -   Quantitative variables may be <span style="color:#005FCC">**discrete (integers)**</span> or <span style="color:#005FCC">**continuous (decimals)**</span>.
+-   If a variable groups observations into different categories or rankings, it is a <span style="color:#005FCC">**qualitative**</span> or <span style="color:#005FCC">**categorical**</span> variable.
+    -   The different categories of a qualitative variable are called <span style="color:#005FCC">**levels**</span> or <span style="color:#005FCC">**classes**</span>.
 
 The type of statistical analysis we can do depends on whether:
 
@@ -199,8 +199,8 @@ plot(storms$category,  # categorical data
      col = "steelblue")  # fill color of bars)
 ```
 
--   <span style="color:tomato">**For quantitative variables, such as wind speed (`wind`), counting and proportions are not as appropriate or useful.**</span>
--   <span style="color:dodgerblue">**We get a better understanding of a quantitative variable by describing where the values are centered and the spread of the values.**</span>
+-   <span style="color:#C62828">**For quantitative variables, such as wind speed (`wind`), counting and proportions are not as appropriate or useful.**</span>
+-   <span style="color:#005FCC">**We get a better understanding of a quantitative variable by describing where the values are centered and the spread of the values.**</span>
 -   Similarly, a good visualization for a quantitative variable will help illustrate where the values are centered, how variable (spread out) the values are, and other useful properties.
 
 # Plotting Quantitative Data
@@ -217,9 +217,9 @@ Additional resources for help with plotting data:
 
 ---
 
-A <span style="color:dodgerblue">**histogram**</span> is special bar chart we use to display the distribution of values for a quantitative variable.
+A <span style="color:#005FCC">**histogram**</span> is special bar chart we use to display the distribution of values for a quantitative variable.
 
--   We first group the values into different ranges of values called <span style="color:dodgerblue">**bins**</span> of equal width.
+-   We first group the values into different ranges of values called <span style="color:#005FCC">**bins**</span> of equal width.
     -   This essentially converts the quantitative variable to an ordinal categorical variable with with each bin representing a different level.
     -   Consider the quantitative variable `wind`. We can use bin ranges such as 0-10 knots, 10-20 knots, ... , 160-170 knots.
         -   Each bin range should have the same width.
@@ -231,7 +231,7 @@ A <span style="color:dodgerblue">**histogram**</span> is special bar chart we us
 -   The height of the bars over each bin range is the number of values (or frequency) in each bin range.
 -   **By default, the counts are right closed.** For example, a wind value of 20 knots would be counted in the bin range 10-20 knots and not counted in the bin range 20-30 knots.
 -   A histogram should not have an spaces between consecutive bars. Empty space means no values are in that bin range.
--   <span style="color:dodgerblue">**The R function `hist(x, [options])` creates a histogram.**</span>
+-   <span style="color:#005FCC">**The R function `hist(x, [options])` creates a histogram.**</span>
 -   Run `?hist` for more information about the available options for customizing a histogram, some of which are illustrated in the code cell below.
 
 ```{r}
@@ -398,7 +398,7 @@ Create a histogram to display the quantitative variable `long`. What does the sh
 
 ---
 
-The <span style="color:dodgerblue">**skewness**</span> of the data describes the direction of the tail of the data. The tail of the data indicates the direction of outliers (if any).
+The <span style="color:#005FCC">**skewness**</span> of the data describes the direction of the tail of the data. The tail of the data indicates the direction of outliers (if any).
 
 
 
@@ -438,9 +438,9 @@ hist(storms$long,
      col = "aquamarine4")  # fill color of bars
 ```
 
--   The distribution of wind speeds is <span style="color:dodgerblue">**skewed right**</span>.
--   The distribution of months is <span style="color:dodgerblue">**skewed left**</span>.
--   The distribution of longitude is approximately <span style="color:dodgerblue">**symmetric**</span>.
+-   The distribution of wind speeds is <span style="color:#005FCC">**skewed right**</span>.
+-   The distribution of months is <span style="color:#005FCC">**skewed left**</span>.
+-   The distribution of longitude is approximately <span style="color:#005FCC">**symmetric**</span>.
 
 # Measurements of Center
 
@@ -448,15 +448,15 @@ hist(storms$long,
 
 Typical measurements of center are:
 
--   The <span style="color:dodgerblue">**mean**</span> is the average value.
+-   The <span style="color:#005FCC">**mean**</span> is the average value.
 
 $${\large \bar{x} = \frac{\mbox{sum of all values}}{\mbox{total number of values}} =  \sum_{i=1}^{n} \frac{x_n}{n}}. $$ 
 
-- We use $\color{dodgerblue}{\mathbf{\bar{x}}}$ (pronounced x-bar) to denote a <span style="color:dodgerblue">**sample**</span> mean. 
-  - We use $\color{mediumseagreen}{\mathbf{\mu}}$ (Greek letter mu) to denote a <span style="color:mediumseagreen">**population**</span> mean.
+- We use $\color{#005FCC}{\mathbf{\bar{x}}}$ (pronounced x-bar) to denote a <span style="color:#005FCC">**sample**</span> mean. 
+  - We use $\color{#18794E}{\mathbf{\mu}}$ (Greek letter mu) to denote a <span style="color:#18794E">**population**</span> mean.
   - In R, we use the function `mean()`. 
   
-- The <span style="color:dodgerblue">**median**</span> is the $50^{\mbox{th}}$ percentile. This means 50% of the values in the data set are less than the median. 
+- The <span style="color:#005FCC">**median**</span> is the $50^{\mbox{th}}$ percentile. This means 50% of the values in the data set are less than the median. 
   - In R, we use the function `median()`. 
   - If there are an odd number of values, the median is the middle value. 
   - If there are an even number of values, the median is the midpoint between the two middle values.
@@ -506,9 +506,9 @@ Why do you think the mean wind speed is greater than the median wind speed?
 ![Image Credit: Adam Spiegler, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](https://raw.githubusercontent.com/CU-Denver-MathStats-OER/Statistical-Theory/main/Images/03fig-skewness.png){fig-alt="Relation of Skewness to Mean and Median."}
 
 -   The mean is more sensitive to outliers than the median. The mean is pulled in the direction of the tail.
--   If the shape of the histogram is <span style="color:dodgerblue">**symmetric**</span>, then the <span style="color:dodgerblue">**mean is equal to the median**</span>.
--   If the shape of a histogram is <span style="color:tomato">**skewed to the left**</span>, the <span style="color:tomato">**mean is less than the median**</span>.
--   If the shape of a histogram is <span style="color:mediumseagreen">**skewed to the right**</span>, the <span style="color:mediumseagreen">**mean is greater than the median**</span>.
+-   If the shape of the histogram is <span style="color:#005FCC">**symmetric**</span>, then the <span style="color:#005FCC">**mean is equal to the median**</span>.
+-   If the shape of a histogram is <span style="color:#C62828">**skewed to the left**</span>, the <span style="color:#C62828">**mean is less than the median**</span>.
+-   If the shape of a histogram is <span style="color:#18794E">**skewed to the right**</span>, the <span style="color:#18794E">**mean is greater than the median**</span>.
 
 # Measurements of Spread
 
@@ -516,15 +516,15 @@ Why do you think the mean wind speed is greater than the median wind speed?
 
 Typical measurements of spread are:
 
--   The <span style="color:dodgerblue">**range**</span> $= \mbox{max} - \mbox{min}$.
+-   The <span style="color:#005FCC">**range**</span> $= \mbox{max} - \mbox{min}$.
     - The advantage of the range is that it is easy to compute.
     - However, the range ignores all values in the data other than the maximum and minimum values.
--   The <span style="color:dodgerblue">**standard deviation**</span> approximately measures the average distance of all values from the mean value.
+-   The <span style="color:#005FCC">**standard deviation**</span> approximately measures the average distance of all values from the mean value.
     -   For a sample, $\displaystyle s = \sqrt{\dfrac{\sum_{i=1}^{n} (x_i - \bar{x})^2}{n-1}}$.
     -   The standard deviation takes all values into account and thus involves many calculations. We typically use technology to help!
     -   The command `sd(var_name)` computes the sample standard deviation in R.
-    -   We use $\color{dodgerblue}{\mathbf{s}}$ to denote a <span style="color:dodgerblue">**sample**</span> standard deviation.
-    -   We use $\color{tomato}{\mathbf{\sigma}}$ (Greek letter sigma) to denote a <span style="color:tomato">**population**</span> standard deviation.
+    -   We use $\color{#005FCC}{\mathbf{s}}$ to denote a <span style="color:#005FCC">**sample**</span> standard deviation.
+    -   We use $\color{#C62828}{\mathbf{\sigma}}$ (Greek letter sigma) to denote a <span style="color:#C62828">**population**</span> standard deviation.
 
 ![Image Credit: Adam Spiegler, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).](https://raw.githubusercontent.com/CU-Denver-MathStats-OER/Statistical-Theory/main/Images/03fig-stdev.png){fig-alt="Figure Illustrating Standard Deviation"}
 
@@ -563,14 +563,14 @@ Which of the histograms (i)-(vi) has the largest standard deviation? The smalles
 
 ---
 
--   The $25^{\mbox{th}}$ percentile <span style="color:dodgerblue">**first quartile**</span> is denoted $\color{dodgerblue}{\mathbf{Q_1}}$. 
+-   The $25^{\mbox{th}}$ percentile <span style="color:#005FCC">**first quartile**</span> is denoted $\color{#005FCC}{\mathbf{Q_1}}$. 
   - In R, use the function `quantile(x, probs=0.25)`.
--   The $75^{\mbox{th}}$ percentile <span style="color:dodgerblue">**third quartile**</span> is denoted $\color{dodgerblue}{\mathbf{Q_3}}$. 
+-   The $75^{\mbox{th}}$ percentile <span style="color:#005FCC">**third quartile**</span> is denoted $\color{#005FCC}{\mathbf{Q_3}}$. 
   -   - In R, use the function `quantile(x, probs = 0.75)`.
--   The <span style="color:dodgerblue">**Interquartile Range (IQR)**</span>$\color{dodgerblue}{=Q_3-Q_1}$. 
+-   The <span style="color:#005FCC">**Interquartile Range (IQR)**</span>$\color{#005FCC}{=Q_3-Q_1}$. 
   -   - In R, use the function `IQR(x)`.
--   The <span style="color:dodgerblue">**five number summary**</span> can also provide a good description of the spread of the values since we know <span style="color:dodgerblue">**25% of the values fall between each consecutive pair of values**</span>. 
-$$\color{dodgerblue}{(\mbox{min}, Q_1 , \mbox{median}, Q_3, \mbox{max} )}$$
+-   The <span style="color:#005FCC">**five number summary**</span> can also provide a good description of the spread of the values since we know <span style="color:#005FCC">**25% of the values fall between each consecutive pair of values**</span>. 
+$$\color{#005FCC}{(\mbox{min}, Q_1 , \mbox{median}, Q_3, \mbox{max} )}$$
   - In R, use the function `fivenum(x)` to compute the five number summary. 
 
 ## Question 14
@@ -594,7 +594,7 @@ Give the five number summary for the wind speed of all observations in the `stor
 
 ---
 
-The five number summary for wind speeds is $(10, 30, 45, 65, 165)$. Below is a <span style="color:dodgerblue">**boxplot**</span> for this data.
+The five number summary for wind speeds is $(10, 30, 45, 65, 165)$. Below is a <span style="color:#005FCC">**boxplot**</span> for this data.
 
 - 25% of the wind speeds are between 10 and 30 knots.
 - 25% of the wind speeds are between 30 and 45 knots.
@@ -624,7 +624,7 @@ To create a boxplot:
     -   Lower fence $=Q_1 - 1.5(\mbox{IQR})$.
 -   Extend a line (whisker) from the lower edge of box to the smallest observation greater than the lower fence.
 -   Extend a line (whisker) from the upper edge of the box to the largest value that is less than the upper fence.
--   The observations that are less than the lower fence or greater than the upper fence are considered <span style="color:dodgerblue">**outliers**</span>.
+-   The observations that are less than the lower fence or greater than the upper fence are considered <span style="color:#005FCC">**outliers**</span>.
      -  Outlier values are marked with individual points.
 
 
@@ -705,7 +705,7 @@ What proportion of observations in `storms$wind` have a wind speed less than or 
 
 ---
 
-The <span style="color:dodgerblue">**empirical cumulative distribution function (ecdf)**</span> is typically denoted by the notation $\mathbf{\color{dodgerblue}{\widehat{F}(x)}}$. We read the notation $\hat{F}$ as **F hat**, and we will make use of the hat notation throughout the semester.
+The <span style="color:#005FCC">**empirical cumulative distribution function (ecdf)**</span> is typically denoted by the notation $\mathbf{\color{#005FCC}{\widehat{F}(x)}}$. We read the notation $\hat{F}$ as **F hat**, and we will make use of the hat notation throughout the semester.
 
 - The input $x$ is a value.
 - The output $\widehat{F}(x)$ of the ecdf is the proportion of values in the sample that are less than or equal to $x$.

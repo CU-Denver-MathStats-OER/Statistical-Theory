@@ -22,7 +22,7 @@ output:
 
 Estimation is generally the process of predicting the value(s) of unknown population parameters using data collected from a sample. There are different statistical methods that can be applied to a data set to reach the same ultimate goal, such as finding an accurate estimate for a parameter. We explored the method of [maximum likelihood estimation (MLE)](13-Estimation-MLE.qmd){target="_blank"}. With MLE estimation, we find the most likely value of a parameter, $\theta$, by identifying the value for $\theta$ that gives the maximimum value of the likelihood function.
 
-We now explore another estimation method called the <span style="color:dodgerblue">**method of moments**</span> (commonly abbreviated as <span style="color:dodgerblue">**MoM**</span>). Both MLE and MoM estimates are used to answer the same question, what is the value of an unknown population parameter, $\theta$? MoM estimates approach the question following a different objective then MLE. We find the values for the population parameters such that certain properties of the population (for example $\mu_X=E(X)$ and $\sigma^2_X = \mbox{Var}(X)$) are equal to the corresponding statistics (such as the sample mean, $\bar{x}$, and sample variance, $s^2$) that we calculate from a randomly selected sample.
+We now explore another estimation method called the <span style="color:#005FCC">**method of moments**</span> (commonly abbreviated as <span style="color:#005FCC">**MoM**</span>). Both MLE and MoM estimates are used to answer the same question, what is the value of an unknown population parameter, $\theta$? MoM estimates approach the question following a different objective then MLE. We find the values for the population parameters such that certain properties of the population (for example $\mu_X=E(X)$ and $\sigma^2_X = \mbox{Var}(X)$) are equal to the corresponding statistics (such as the sample mean, $\bar{x}$, and sample variance, $s^2$) that we calculate from a randomly selected sample.
 
 
 # Building a Model for Bear Cub Weight
@@ -92,7 +92,7 @@ ggplot(cub, aes(x = wt)) +
 # blue curve
     stat_function(fun = dunif,  # plot unif
                 args = c(min = 7, max = 11),  
-                col = "dodgerblue",
+                col = "#005FCC",
                 linetype="F1",
                 linewidth=1) +
 # red curve
@@ -104,7 +104,7 @@ ggplot(cub, aes(x = wt)) +
 # green curve
     stat_function(fun = dnorm,  # plot gaussian
                 args = c(mean = 9, sd = 1.1),  
-                col = "mediumseagreen",
+                col = "#18794E",
                 linetype="longdash",
                 linewidth=1) +   
 # yellow curve
@@ -128,13 +128,13 @@ ggplot(cub, aes(x = wt)) +
         panel.grid.minor = element_blank()) +
 # add text annotations  
   annotate("text", x=11, y=0.3, 
-           size=5, col="dodgerblue", hjust = 0, 
+           size=5, col="#005FCC", hjust = 0, 
            label= "Model 1") + 
   annotate("text", x=9, y=0.85,
            size=5, col="firebrick2", hjust = 0, 
            label= "Model 2") +  
   annotate("text", x=8.6, y=0.4,
-           size=5, col="mediumseagreen", hjust = 0, 
+           size=5, col="#18794E", hjust = 0, 
            label= "Model 3") +  
   annotate("text", x=6.5, y=0.35, 
            size=5, col="darkgoldenrod1", hjust = 0, 
@@ -226,39 +226,39 @@ For example, in the birth weight of black bear cubs example, we assumed the popu
 - The random sample has $s^2 = 1.032$. We estimate $\mbox{Var(X)} = \sigma^2=s^2=1.032$.
 
 
-> <span style="color:dodgerblue">We find values of the parameters so the properties of random variable $X$ are equal to corresponding statistics from our sample.</span>
+> <span style="color:#005FCC">We find values of the parameters so the properties of random variable $X$ are equal to corresponding statistics from our sample.</span>
 
 
 # Theoretical Moments
 
 ---
 
-Let $X$ be a random variable with pdf $f(x)$. For a positive integer $k$, the <span style="color:dodgerblue">**k^th^ theoretical moment of $X$**</span> is $\color{dodgerblue}{\mu_k = E \left( X^k \right) }$.
+Let $X$ be a random variable with pdf $f(x)$. For a positive integer $k$, the <span style="color:#005FCC">**k^th^ theoretical moment of $X$**</span> is $\color{#005FCC}{\mu_k = E \left( X^k \right) }$.
 
-$$\color{dodgerblue}{\boxed{\mu_k = E \left( X^k \right) = \int_{-\infty}^{\infty} x^kf(x) \, dx \ \ \ \mbox{(for continuous)} \qquad \mbox{or} \qquad  \mu_k = E \left( X^k \right) = \sum_X x^kp(x) \ \ \ \mbox{(for discrete)}}},$$
+$$\color{#005FCC}{\boxed{\mu_k = E \left( X^k \right) = \int_{-\infty}^{\infty} x^kf(x) \, dx \ \ \ \mbox{(for continuous)} \qquad \mbox{or} \qquad  \mu_k = E \left( X^k \right) = \sum_X x^kp(x) \ \ \ \mbox{(for discrete)}}},$$
 
 ## Interpretation of Theoretical Moments
 
 ---
 
-- The  <span style="color:dodgerblue">**first moment**</span> is $\color{dodgerblue}{\mu_1 = E \left( X \right) }$.
-    - $\mu_1$ is the <span style="color:dodgerblue">**mean**</span>. 
+- The  <span style="color:#005FCC">**first moment**</span> is $\color{#005FCC}{\mu_1 = E \left( X \right) }$.
+    - $\mu_1$ is the <span style="color:#005FCC">**mean**</span>. 
 
-- The  <span style="color:tomato">**second moment**</span> is $\color{tomato}{\mu_2 = E \left( X^2 \right) }$.
-    - $\mu_2$ is related *(but not equal)* to the <span style="color:tomato">**variance**</span>. 
+- The  <span style="color:#C62828">**second moment**</span> is $\color{#C62828}{\mu_2 = E \left( X^2 \right) }$.
+    - $\mu_2$ is related *(but not equal)* to the <span style="color:#C62828">**variance**</span>. 
     - If we can find $\mbox{Var}(X)$ and have computed the first theoretical moment, $\mu_1$, we have:
 
-$${\color{tomato}{\mu_{2}}} = \mbox{Var}(X) + \mu_1^2 \qquad \mbox{since} \qquad \mbox{Var}(X) = E \big( (X-\mu_1)^2 \big) = {\color{tomato}{E(X^2)}} - \mu_1^2 = {\color{tomato}{\mu_{2}}} - \mu_1^2.$$
+$${\color{#C62828}{\mu_{2}}} = \mbox{Var}(X) + \mu_1^2 \qquad \mbox{since} \qquad \mbox{Var}(X) = E \big( (X-\mu_1)^2 \big) = {\color{#C62828}{E(X^2)}} - \mu_1^2 = {\color{#C62828}{\mu_{2}}} - \mu_1^2.$$
 
-- The  <span style="color:mediumseagreen">**third moment**</span> is $\color{mediumseagreen}{\mu_3 = E \left( X^3 \right) }$.
-  - $\mu_3$ is related  to the <span style="color:mediumseagreen">**skewness**</span> of $X$ which is defined as $E \big( (X-\mu_1)^3 \big)$
+- The  <span style="color:#18794E">**third moment**</span> is $\color{#18794E}{\mu_3 = E \left( X^3 \right) }$.
+  - $\mu_3$ is related  to the <span style="color:#18794E">**skewness**</span> of $X$ which is defined as $E \big( (X-\mu_1)^3 \big)$
 
 
 ![Credit: Diva Jain, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Relationship_between_mean_and_median_under_different_skewness.png)](https://upload.wikimedia.org/wikipedia/commons/c/cc/Relationship_between_mean_and_median_under_different_skewness.png){fig-align="center" width=80% fig-alt="Comparing Plots of Skewness"}
 
 
-- The  <span style="color:mediumpurple">**fourth moment**</span> is $\color{mediumpurple}{\mu_4 = E \left( X^4 \right) }$.
-  - $\mu_4$ is related to the <span style="color:mediumpurple">**kurtosis**</span> of $X$ which is defined as $E \big( (X-\mu_1)^4 \big)$.
+- The  <span style="color:#7C3AED">**fourth moment**</span> is $\color{#7C3AED}{\mu_4 = E \left( X^4 \right) }$.
+  - $\mu_4$ is related to the <span style="color:#7C3AED">**kurtosis**</span> of $X$ which is defined as $E \big( (X-\mu_1)^4 \big)$.
     - Informally, the kurtosis measures how "peaky" or flat the distribution is.
 
 
@@ -284,7 +284,7 @@ ggplot(df, aes(x = x.in)) +
 # blue curve
     stat_function(fun = dunif,  # plot uniform
                 args = c(min = 7, max = 11),  
-                col = "dodgerblue",
+                col = "#005FCC",
                 linewidth=1) +
 # red curve
     stat_function(fun = dlaplace,  # plot laplace
@@ -294,7 +294,7 @@ ggplot(df, aes(x = x.in)) +
 # green curve
     stat_function(fun = dnorm,  # plot normal
                 args = c(mean = 9, sd = 1.1),  
-                col = "mediumseagreen",
+                col = "#18794E",
                 linewidth=1) +   
 # add labels to plot  
   labs(title = "A Graphical Overview of Kurtosis",
@@ -308,10 +308,10 @@ ggplot(df, aes(x = x.in)) +
            size=5, col="firebrick2", hjust = 0, 
            label= "Kurtosis > 3, leptokurtic") +  
   annotate("text", x=9.5, y=0.35,
-           size=5, col="mediumseagreen", hjust = 0, 
+           size=5, col="#18794E", hjust = 0, 
            label= "Kurtosis = 3, mesokurtic") +  
   annotate("text", x=10, y=0.27, 
-           size=5, col="dodgerblue", hjust = 0, 
+           size=5, col="#005FCC", hjust = 0, 
            label= "Kurtosis < 3, platykurtic") +  
 # font size for labels and axes
   theme(axis.title.x = element_text(size=14),
@@ -327,17 +327,17 @@ ggplot(df, aes(x = x.in)) +
 
 --- 
 
-For a sample $X_1=x_1, X_2=x_2, \ldots , X_n=x_n$, we can calculate the corresponding <span style="color:dodgerblue">**sample moments**</span>.
+For a sample $X_1=x_1, X_2=x_2, \ldots , X_n=x_n$, we can calculate the corresponding <span style="color:#005FCC">**sample moments**</span>.
 
 - The first sample moment is   $\displaystyle M_1 = \frac{1}{n} \sum_{i=1}^n x_i$.
 
 - The second sample moment is   $\displaystyle M_2 = \frac{1}{n} \sum_{i=1}^n x_i^2$.
 
-- The <span style="color:dodgerblue">**k^th^ sample  moment**</span> is   $\color{dodgerblue}{\displaystyle M_k = \frac{1}{n} \sum_{i=1}^n x_i^k }$.
+- The <span style="color:#005FCC">**k^th^ sample  moment**</span> is   $\color{#005FCC}{\displaystyle M_k = \frac{1}{n} \sum_{i=1}^n x_i^k }$.
 
 
 :::{.callout-note}
-We use Latin letters $\color{dodgerblue}{M_k}$ to denote <span style="color:dodgerblue">sample moments</span> and Greek letters $\color{tomato}{\mu_k}$ to denote <span style="color:tomato">theoretical moments</span> for the population.
+We use Latin letters $\color{#005FCC}{M_k}$ to denote <span style="color:#005FCC">sample moments</span> and Greek letters $\color{#C62828}{\mu_k}$ to denote <span style="color:#C62828">theoretical moments</span> for the population.
 :::
 
 ## Question 2
@@ -424,7 +424,7 @@ Let $X$ be a random variable with pdf $f(x; \theta_1, \theta_2, \ldots, \theta_k
 1. Compute sample moments $M_1, M_2, \ldots , M_k$ based on the sample data.
 2. Find formulas for the the theoretical moments $\mu_1, \mu_2, \ldots , \mu_k$. 
    - The formulas for the theoretical moments will depend on the parameters $\theta_1, \theta_2, \ldots, \theta_k$.
-3. The <span style="color:dodgerblue">**method of moments (MOM) estimate**</span> is obtained by solving the system:
+3. The <span style="color:#005FCC">**method of moments (MOM) estimate**</span> is obtained by solving the system:
    - *Note: If $X$ is a discrete random variable, change the integrals to summations.*
 
 
@@ -612,9 +612,9 @@ for (i in 1:1000)
 
 The distribution of $\hat{\alpha}_{\rm{MoM}}$ values generated by the code above is plotted in the histogram below.
 
-- A <span style="color:dodgerblue">blue vertical line</span> is drawn at the actual value of $\color{dodgerblue}{\alpha=0}$.
-- A <span style="color:tomato">red vertical line</span> is drawn at the value of
-$\color{tomato}{\hat{\alpha}_{\rm{MoM}}=-0.797}$ we found for the sample in [Question 4].
+- A <span style="color:#005FCC">blue vertical line</span> is drawn at the actual value of $\color{#005FCC}{\alpha=0}$.
+- A <span style="color:#C62828">red vertical line</span> is drawn at the value of
+$\color{#C62828}{\hat{\alpha}_{\rm{MoM}}=-0.797}$ we found for the sample in [Question 4].
 
 
 ```{r}
@@ -627,15 +627,15 @@ hist(mom.alpha,
      breaks = 20,
      xlab = "MoM for alpha",
      main = "Dist. of MoM's for alpha")
-abline(v = 0, col = "dodgerblue", lwd = 2)  # plot at actual value of alpha
-abline(v = -0.797, col = "tomato", lwd = 2)  # plot at estimated value of alpha
+abline(v = 0, col = "#005FCC", lwd = 2)  # plot at actual value of alpha
+abline(v = -0.797, col = "#C62828", lwd = 2)  # plot at estimated value of alpha
 ```
 
 The distribution of $\hat{\beta}_{\rm{MoM}}$ values generated by the code above is plotted in the histogram below.
 
-- A <span style="color:dodgerblue">blue vertical line</span> is drawn at the actual value of $\color{dodgerblue}{\beta=11}$.
-- A <span style="color:tomato">red vertical line</span> is drawn at the value of
-$\color{tomato}{\hat{\beta}_{\rm{MoM}}=11.297}$ we found for the sample in [Question 4].
+- A <span style="color:#005FCC">blue vertical line</span> is drawn at the actual value of $\color{#005FCC}{\beta=11}$.
+- A <span style="color:#C62828">red vertical line</span> is drawn at the value of
+$\color{#C62828}{\hat{\beta}_{\rm{MoM}}=11.297}$ we found for the sample in [Question 4].
 
 
 ```{r}
@@ -648,8 +648,8 @@ hist(mom.beta,
      breaks = 20,
      xlab = "MoM for beta",
      main = "Dist. of MoM's for beta")
-abline(v = 11, col = "dodgerblue", lwd = 2)  # plot at actual value of beta
-abline(v = 11.297, col = "tomato", lwd = 2)  # plot at estimated value of alpha
+abline(v = 11, col = "#005FCC", lwd = 2)  # plot at actual value of beta
+abline(v = 11.297, col = "#C62828", lwd = 2)  # plot at estimated value of alpha
 ```
 
 
@@ -782,7 +782,7 @@ hist(mom.alpha,
      breaks = 20,
      xlab = "MoM for alpha",
      main = "Dist. of MoM's for alpha")
-abline(v = 0, col = "dodgerblue", lwd = 2)  # plot at actual value of alpha
+abline(v = 0, col = "#005FCC", lwd = 2)  # plot at actual value of alpha
 ```
 
 ```{r}
@@ -794,7 +794,7 @@ hist(mom.beta,
      breaks = 20,
      xlab = "MoM for beta",
      main = "Dist. of MoM's for beta")
-abline(v = 11, col = "dodgerblue", lwd = 2)  # plot at actual value of beta
+abline(v = 11, col = "#005FCC", lwd = 2)  # plot at actual value of beta
 ```
 
 <br>  

@@ -36,11 +36,11 @@ There are many situations where data tends to be distributed symmetrically aroun
 -   The person is very unlikely to have an extreme height (tall or short). The more extreme, the less likely.
 -   **Therefore the distribution of heights is approximately symmetric and bell shaped.**
 
-<span style="color:dodgerblue">**Normal distributions**</span> arise in many settings: heights of people, size of items produced by machines, and most importantly in statistics, data sets resulting from many independent random events. The shape of a normal distribution is determined by two parameters:
+<span style="color:#005FCC">**Normal distributions**</span> arise in many settings: heights of people, size of items produced by machines, and most importantly in statistics, data sets resulting from many independent random events. The shape of a normal distribution is determined by two parameters:
    
--   The <span style="color:dodgerblue">**mean**</span>, $\color{dodgerblue}{\mu}$, is the center of the distribution.
--   The <span style="color:dodgerblue">**standard deviation**</span> $\color{dodgerblue}{\sigma}$, tells us how wide the distribution is.
--   If $X$ is normally distributed with mean $\mu$ and standard deviation $\sigma$, we write $\color{dodgerblue}{\mathbf{X \sim N(\mu, \sigma)}}$.
+-   The <span style="color:#005FCC">**mean**</span>, $\color{#005FCC}{\mu}$, is the center of the distribution.
+-   The <span style="color:#005FCC">**standard deviation**</span> $\color{#005FCC}{\sigma}$, tells us how wide the distribution is.
+-   If $X$ is normally distributed with mean $\mu$ and standard deviation $\sigma$, we write $\color{#005FCC}{\mathbf{X \sim N(\mu, \sigma)}}$.
 -   The resulting distribution is symmetric and bell-shaped.
 
 ```{r}
@@ -105,7 +105,7 @@ What effect does increasing the standard deviation have on the shape of a normal
 
 ---
 
-The <span style="color:dodgerblue">**empirical rule**</span> for normal distributions states approximately:
+The <span style="color:#005FCC">**empirical rule**</span> for normal distributions states approximately:
 
 -   68% of all values fall within one standard deviation (both above and below) from the mean.
 -   95% of all values fall within two standard deviations of the mean.
@@ -194,13 +194,13 @@ How many standard deviations from the mean is a total cholesterol level of 140 m
 
 ---
 
-The number of standard deviations a data value $x$ is from the mean $\mu$ is called the <span style="color:dodgerblue">**z-score**</span> for the value $x$.
+The number of standard deviations a data value $x$ is from the mean $\mu$ is called the <span style="color:#005FCC">**z-score**</span> for the value $x$.
 
 - We compute the signed distance of $x$ from the mean, $\mu$.
 - Then we describe the distance in terms of standard deviations (as opposed to in units of $x$).
 - The formula for the $z$-score of $x$ is therefore
 
-$$\color{dodgerblue}{\large z = \frac{x-\mu}{\sigma}}.$$
+$$\color{#005FCC}{\large z = \frac{x-\mu}{\sigma}}.$$
 
 For example, the $z$-score of an adult with a total cholesterol level of 140 mg/dL is $z=\frac{140-200}{40} = -1.5$. This means a total cholesterol level of 140 mg/dL is 1.5 standard deviations below the mean level.
 
@@ -208,10 +208,10 @@ For example, the $z$-score of an adult with a total cholesterol level of 140 mg/
 ![Image Credit: Adam Spiegler, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/a/a4/08fig-standardize.png){fig-alt="Standardizing a normal distribution"} 
 
 - Comparing areas in the figure above, we see that $P(X<140) = P(Z < -1.5) $.
-- <span style="color:dodgerblue">**Thus, using either the original distribution or the distribution of $z$-scores gives the same result.**</span>
+- <span style="color:#005FCC">**Thus, using either the original distribution or the distribution of $z$-scores gives the same result.**</span>
 
 
-When we compute the $z$-score, we are <span style="color:dodgerblue">**"standardizing"**</span> the normally distributed data. We describe values of random variable $X$ in terms of how many standard deviations each value $x$ is from the mean $\mu$. The resulting distribution of $z$-scores is called the <span style="color:dodgerblue">**standard normal distribution**</span> that has mean $0$ and standard deviation $1$. 
+When we compute the $z$-score, we are <span style="color:#005FCC">**"standardizing"**</span> the normally distributed data. We describe values of random variable $X$ in terms of how many standard deviations each value $x$ is from the mean $\mu$. The resulting distribution of $z$-scores is called the <span style="color:#005FCC">**standard normal distribution**</span> that has mean $0$ and standard deviation $1$. 
 
 ## Question 3
 
@@ -259,9 +259,9 @@ Interpret the meaning of the value in [Question 3a], and give an estimate for th
 
 ---
 
-The probability density function for a normal distribution $X \sim N(\mu,\sigma)$ is called a <span style="color:dodgerblue">**Gaussian function**</span> whose formula is
+The probability density function for a normal distribution $X \sim N(\mu,\sigma)$ is called a <span style="color:#005FCC">**Gaussian function**</span> whose formula is
 
-$$\color{dodgerblue}{\large f(x; \mu, \sigma) = \frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}}.$$
+$$\color{#005FCC}{\large f(x; \mu, \sigma) = \frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}}.$$
 
 ::: {.callout-note}
 The formula for a Gaussian depends on both irrational numbers $\pi$ and $e$.  How surprising and cool is that!
@@ -414,7 +414,7 @@ See [Appendix: Normal Distributions](#sec-append-normal) for a summary of key fo
 
 ---
 
-If a continuous random variable is <span style="color:dodgerblue">**uniformly distributed**</span> on the interval $\lbrack a , b \rbrack$, then the pdf is 
+If a continuous random variable is <span style="color:#005FCC">**uniformly distributed**</span> on the interval $\lbrack a , b \rbrack$, then the pdf is 
 
 $$f(x; a, b) = \left\{ \begin{array}{ll} \frac{1}{b-a}, & a \leq x \leq b\\ 0, & \mbox{otherwise} \end{array} \right. .$$
 
@@ -458,7 +458,7 @@ Distributions come in all shapes in and sizes. For example:
 -   Uniform distributions model situations in which each outcome has an equally likely chance to occur.
 -   Normal distributions model distributions that are bell shaped.
 
-<span style="color:dodgerblue">**Exponential distributions**</span> are often useful when considering the length of time between successive occurrences of an event.
+<span style="color:#005FCC">**Exponential distributions**</span> are often useful when considering the length of time between successive occurrences of an event.
 
   -   Most of the time, you do not need to wait very long for the next light rail. 
   -   As the wait time $x$ increases, it gets less and less likely that the next train has not already arrived.
@@ -581,7 +581,7 @@ This is a conditional probability, so consider using [Bayes' Theorem](04-Overvie
 
 ---
 
-If $X$ is <span style="color:dodgerblue">**normally distributed**</span> with mean $\mu$ and standard deviation $\sigma$, we write $\color{dodgerblue}{X \sim N( \mu ,\sigma)}$. The formula for the probability density is called the Gaussian and is given below.
+If $X$ is <span style="color:#005FCC">**normally distributed**</span> with mean $\mu$ and standard deviation $\sigma$, we write $\color{#005FCC}{X \sim N( \mu ,\sigma)}$. The formula for the probability density is called the Gaussian and is given below.
 
 
 $$f(x; \mu, \sigma) = \dfrac{1}{\sigma\sqrt{2\pi}} e^{-\frac{1}{2} \left( \frac{x-\mu}{\sigma} \right)^2}$$
@@ -589,11 +589,11 @@ $$f(x; \mu, \sigma) = \dfrac{1}{\sigma\sqrt{2\pi}} e^{-\frac{1}{2} \left( \frac{
 - The expected value is $E(X) = \mu$.
 - The variance is $\mbox{Var} (X) = \sigma^2$.
 - Use `dnorm(x, mu, sigma)` to calculate $f(x)$.
-  - <span style="color:tomato">Recall for continuous distributions, $f(x)$ gives the height of the pdf.</span>
-  - <span style="color:tomato">Probabilities are areas under $f(x)$ (not the heights).</span>
-  - <span style="color:tomato">**DO NOT use `dnorm()` to compute probabilities.**</span>
-- <span style="color:mediumseagreen">**Use `pnorm(x, mu, sigma)` to calculate $P(X \leq x)$, the area to the left of $X=x$.**</span>
-   -   <span style="color:mediumseagreen">**One last warning, be sure to use `pnorm()` to compute probabilities not `dnorm()`.**</span>
+  - <span style="color:#C62828">Recall for continuous distributions, $f(x)$ gives the height of the pdf.</span>
+  - <span style="color:#C62828">Probabilities are areas under $f(x)$ (not the heights).</span>
+  - <span style="color:#C62828">**DO NOT use `dnorm()` to compute probabilities.**</span>
+- <span style="color:#18794E">**Use `pnorm(x, mu, sigma)` to calculate $P(X \leq x)$, the area to the left of $X=x$.**</span>
+   -   <span style="color:#18794E">**One last warning, be sure to use `pnorm()` to compute probabilities not `dnorm()`.**</span>
 - Use `rnorm(n, mu, sigma)` to generate a random sample of size $n$ from population $X \sim N(mu, sigma)$.
 - Use `qnorm(q, mu, sigma)` to find the q^th^ percentile.
 - We have the [**68%-95%-99.5% Empirical Rule**](#sec-empirical).
@@ -620,7 +620,7 @@ plot(x, pnorm(x, 40, 5), type="l", col = "blue", xlab="x value",
 
 ---
 
-$X$ is a <span style="color:dodgerblue">**continuous uniform distribution**</span> when $X$ is equally likely to equal to any value on the closed, continuous interval $\lbrack a , b \rbrack$. If a continuous random variable is uniformly distributed on the interval $\lbrack a , b \rbrack$, the pdf is
+$X$ is a <span style="color:#005FCC">**continuous uniform distribution**</span> when $X$ is equally likely to equal to any value on the closed, continuous interval $\lbrack a , b \rbrack$. If a continuous random variable is uniformly distributed on the interval $\lbrack a , b \rbrack$, the pdf is
 
 $$f(x; a,b) = \left\{ \begin{array}{ll} \dfrac{1}{b-a} & a \leq x \leq b\\ 0 & \mbox{otherwise} \end{array} \right. .$$
 
@@ -639,7 +639,7 @@ When working with uniform distributions, it is typically easier to calculate pro
 
 - Use `dunif(x, a, b)` to find the height of the pdf function, which is $\frac{1}{b-a}$.
   - There is really no need to use the function since the pdf has a constant height.
-  - <span style="color:tomato">**DO NOT use `dunif()` to compute probabilities.**</span>
+  - <span style="color:#C62828">**DO NOT use `dunif()` to compute probabilities.**</span>
 - Use `punif(x, a, b)` to calculate $P(X \leq x)=\int_a^x \frac{1}{b-a} \, dt = \frac{x-a}{b-a}$.
   - **Probabilities can be found by computing areas of rectangles which may be easier!**
 - Use `runif(n, a, b)` to generate a random sample of size $n$ from population $X \sim \mbox{Unif}(a, b)$.
@@ -671,7 +671,7 @@ plot(y, g(y), type="l", col = "blue", xlab="x value",
 
 ---
 
-Let $X$ be the amount of time between the successive events if we know the average time between occurrences is $\mu$. The <span style="color:dodgerblue">**rate parameter** $\lambda = \frac{1}{\mu}$</span> is the average number of times the event occurs per unit of time. Then $X$ is <span style="color:dodgerblue">**exponentially distributed**</span> with rate parameter $\lambda$, and we write $\color{dodgerblue}{X \sim \mbox{Exp} (\lambda)}$.
+Let $X$ be the amount of time between the successive events if we know the average time between occurrences is $\mu$. The <span style="color:#005FCC">**rate parameter** $\lambda = \frac{1}{\mu}$</span> is the average number of times the event occurs per unit of time. Then $X$ is <span style="color:#005FCC">**exponentially distributed**</span> with rate parameter $\lambda$, and we write $\color{#005FCC}{X \sim \mbox{Exp} (\lambda)}$.
 
 The pdf for $X \sim \mbox{Exp} (\lambda)$ is the exponential function 
 
@@ -680,7 +680,7 @@ $$f(x; \lambda) = \lambda e^{-\lambda x} \quad \mbox{for } x >0 .$$
 -   The expected value is $E(X) = \dfrac{1}{\lambda}=\mu$ 
 -   The variance is $\mbox{Var}(X) = \dfrac{1}{\lambda^2} = \mu^2$.
 - Use `dexp(x, lambda)` to find the height of the pdf function, which is $\lambda e^{-\lambda x}$.
-  - <span style="color:tomato">**DO NOT use `dexp()` to compute probabilities.**</span>
+  - <span style="color:#C62828">**DO NOT use `dexp()` to compute probabilities.**</span>
 - Use `pexp(x, lambda)` to calculate $P(X \leq x)=\int_0^x \lambda e^{-\lambda t} \, dt$.
   - It never hurts to practice your integration and check with `pexp()`!
 - Use `rexp(n, lambda)` to generate a random sample of size $n$ from population $X \sim \mbox{Exp}(\lambda)$.
@@ -707,12 +707,12 @@ plot(x, pexp(x, 1/5), type="l", col = "blue", xlab="x value",
 
 ---
 
-A <span style="color:dodgerblue">**gamma distribution**</span> is a distribution that arises naturally in processes for which the waiting times between events are relevant. Suppose we know that $\mu$ is the mean amount of time between successive occurrences of an event. Let $X$ be the amount of time it takes for the event to occur $r$ times.
+A <span style="color:#005FCC">**gamma distribution**</span> is a distribution that arises naturally in processes for which the waiting times between events are relevant. Suppose we know that $\mu$ is the mean amount of time between successive occurrences of an event. Let $X$ be the amount of time it takes for the event to occur $r$ times.
 
-- The <span style="color:dodgerblue">**rate parameter**</span> $\color{dodgerblue}{\lambda = \frac{1}{\mu}}$ tells us how many times an event occurs per unit of time. 
-- The <span style="color:dodgerblue">**shape parameter**</span> $\color{dodgerblue}{r}$ denotes the total number of occurrences we will wait to occur.
+- The <span style="color:#005FCC">**rate parameter**</span> $\color{#005FCC}{\lambda = \frac{1}{\mu}}$ tells us how many times an event occurs per unit of time. 
+- The <span style="color:#005FCC">**shape parameter**</span> $\color{#005FCC}{r}$ denotes the total number of occurrences we will wait to occur.
 
-Then $X$ will follow a gamma distribution that we denote $\color{dodgerblue}{X \sim \mbox{Gamma} ( r, \lambda)}$. The pdf is given by
+Then $X$ will follow a gamma distribution that we denote $\color{#005FCC}{X \sim \mbox{Gamma} ( r, \lambda)}$. The pdf is given by
 
 $$f(x;r, \lambda) = \frac{1}{(r-1)!} \lambda^r x^{r-1} e^{-\lambda x} \quad \mbox{for } x >0 .$$
 
@@ -720,7 +720,7 @@ $$f(x;r, \lambda) = \frac{1}{(r-1)!} \lambda^r x^{r-1} e^{-\lambda x} \quad \mbo
 - The expected value is $E(X) = \dfrac{r}{\lambda}$
 - The variance is $\mbox{Var}(X) = \dfrac{r}{\lambda^2}$.
 - Use `dgamma(x, r, lambda)` to find the height of the pdf function which is generally not too useful.
-  - <span style="color:tomato">**DO NOT use `dgamma()` to compute probabilities.**</span>
+  - <span style="color:#C62828">**DO NOT use `dgamma()` to compute probabilities.**</span>
 - Use `pgamma(x, r, lambda)` to calculate $P(X \leq x)$.
 - Use `rgamma(n, r, lambda)` to generate a random sample of size $n$ from population $X \sim \mbox{Gamma}(r, \lambda)$.
 - Use `qgamma(q, r, lambda)` to find the q^th^ percentile.

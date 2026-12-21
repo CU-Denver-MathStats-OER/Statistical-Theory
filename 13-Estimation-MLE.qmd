@@ -28,7 +28,7 @@ In Chapter 3, we explored properties of sample statistics picked from a populati
   - We analyzed the [distribution of sample proportions](11-Sampling-Dist-Prop.qmd){target="_blank"} independently picked from a binomial population.
   - Sampling distributions allowed us to predict how likely we are to pick certain sample statistics when the population is fixed and known.
 
-However, statistical inference is applied in situations where <span style="color:dodgerblue">**properties of the populations are unknown**</span>. A typical workflow for statistical inference is:
+However, statistical inference is applied in situations where <span style="color:#005FCC">**properties of the populations are unknown**</span>. A typical workflow for statistical inference is:
 
 1. Pick one (not thousands) random sample from a population with unknown characteristics.
 2. Calculate sample statistic(s) to describe the sample.
@@ -129,15 +129,15 @@ Using the probability mass function from [Question 1] and your sample generated 
 
 We motivate maximum likelihood estimation with the following question:
 
-> <span style="color:dodgerblue">What is the most likely value for the unknown parameter $\theta$ given we know a random sample of values $x_1, x_2, \ldots x_n$?</span>
+> <span style="color:#005FCC">What is the most likely value for the unknown parameter $\theta$ given we know a random sample of values $x_1, x_2, \ldots x_n$?</span>
 
-The <span style="color:dodgerblue">**likelihood function**</span> 
-$$\color{dodgerblue}{L(\theta)= L( \theta \mid x_1, x_2, \ldots x_n)}$$ 
-gives the likelihood of the parameter $\theta$ given the observed sample data.  A <span style="color:dodgerblue">**maximum likelihood estimate (MLE)**</span>, denoted $\color{dodgerblue}{\mathbf{\hat{\theta}_{\rm MLE}}}$, is the value of $\theta$ that gives the maximum value of the likelihood function $L(\theta)$.
+The <span style="color:#005FCC">**likelihood function**</span> 
+$$\color{#005FCC}{L(\theta)= L( \theta \mid x_1, x_2, \ldots x_n)}$$ 
+gives the likelihood of the parameter $\theta$ given the observed sample data.  A <span style="color:#005FCC">**maximum likelihood estimate (MLE)**</span>, denoted $\color{#005FCC}{\mathbf{\hat{\theta}_{\rm MLE}}}$, is the value of $\theta$ that gives the maximum value of the likelihood function $L(\theta)$.
 
 
 :::{.callout-note}
-In statistics, we typically <span style="color:dodgerblue">**use Greek letters to denote population parameters**</span>, and <span style="color:dodgerblue">**we use "hat" notation to indicate an estimator**</span> for the value of a population parameter.
+In statistics, we typically <span style="color:#005FCC">**use Greek letters to denote population parameters**</span>, and <span style="color:#005FCC">**we use "hat" notation to indicate an estimator**</span> for the value of a population parameter.
 
 - The notation $\theta$ is the generic notation typically used to represent a parameter.
 - The notation $\hat{\theta}$ denotes an estimator for  $\theta$.
@@ -172,7 +172,7 @@ Recall from calculus that global maxima occur at end points or critical points w
 
 Given the random sample $x_1=9,  x_2=8, x_3=6, x_4=5$, the resulting likelihood derived in [Question 2] is
 
-$$L({\color{tomato}\lambda}) = \frac{{\color{tomato}\lambda}^{28} e^{-4{\color{tomato}\lambda}}}{(9!)(8!)(6!)(5!)}.$$
+$$L({\color{#C62828}\lambda}) = \frac{{\color{#C62828}\lambda}^{28} e^{-4{\color{#C62828}\lambda}}}{(9!)(8!)(6!)(5!)}.$$
 
 In [Question 3], we find the value of $\lambda$ that maximizes the likelihood function $L(\lambda)$ using optimization methods from calculus. It is always a good idea to check our work. If we have access to technology, we can plot the likelihood function and identify the approximate value of $\lambda$ that gives the maximum value of $L(\lambda)$.
 
@@ -187,10 +187,10 @@ plot(lam, like.est,  # plot lam and likelihood on x and y axes
      xlab = "lambda",  # x-axis label
      main = "Plot of Likelihood Function")  # main label
 
-points(x = 7, y = 0.0002515952, cex = 2, pch = 20, col = "tomato")  # point at max
+points(x = 7, y = 0.0002515952, cex = 2, pch = 20, col = "#C62828")  # point at max
 
-axis(1, at=c(7), col.axis = "tomato")  # marking MLE estimate
-abline(v = 7, col = "tomato", lwd = 2, lty = 2)  # marking MLE estimate
+axis(1, at=c(7), col.axis = "#C62828")  # marking MLE estimate
+abline(v = 7, col = "#C62828", lwd = 2, lty = 2)  # marking MLE estimate
 ```
 
 ## Revealing the Actual Value of $\lambda$
@@ -214,7 +214,7 @@ Let $f(x; \theta)$ denote the pdf of a random variable $X$ with associated param
 $X_1, X_2, \ldots , X_n$ are random samples from this distribution, and $x_1, x_2, \ldots , x_n$ are the
 corresponding observed values.
 
-$$\color{dodgerblue}{\boxed{L(\theta \mid x_1, x_2, \ldots , x_n) = f(x_1; \theta) f(x_2; \theta) \ldots f(x_n; \theta) = \prod_{i=1}^n f(x_i; \theta).}}$$
+$$\color{#005FCC}{\boxed{L(\theta \mid x_1, x_2, \ldots , x_n) = f(x_1; \theta) f(x_2; \theta) \ldots f(x_n; \theta) = \prod_{i=1}^n f(x_i; \theta).}}$$
 
 :::{.callout-important}
 In the formula for the likelihood function, the values $x_1, x_2, \ldots x_n$ are fixed values, and the parameter $\theta$ is the variable in the likelihood function. We consider what happens to the value of the $L(\theta)$ when we vary the value of $\theta$. The MLE $\hat{\theta}_{\rm{MLE}}$ is the value of $\theta$ that gives the maximum value of $L(\theta)$.
@@ -349,14 +349,14 @@ optimize(like, c(0,100), maximum = TRUE)
 
 The random sample $(9,8,6,5)$  picked from $X \sim \mbox{Pois}(\lambda)$ gave $\hat{\lambda}_{\rm{MLE}} = 7$. If we pick another random sample $n=4$ from the population $X \sim \mbox{Pois}(\lambda)$, how much will our estimate for $\hat{\lambda}_{\rm{MLE}}$ change? Some desirable properties for the distribution of $\hat{\lambda}_{\rm{MLE}}$ values from different random samples would be:
 
-- We would like the estimates to be <span style="color:dodgerblue">**unbiased**</span>. 
+- We would like the estimates to be <span style="color:#005FCC">**unbiased**</span>. 
   - We would like, on average, $\hat{\lambda}_{\rm{MLE}}$ to equal the actual value of $\lambda$.
-  - In other words, we would like $\color{dodgerblue}{E \left(\hat{\lambda}_{\rm{MLE}} \right)=\lambda}$.
-- Hopefully the values of $\hat{\lambda}_{\rm{MLE}}$ <span style="color:dodgerblue">**do not vary very**</span> much from sample to sample.
-  - One way to measure this is to consider $\color{dodgerblue}{\mbox{Var} \left( \hat{\lambda}_{\rm{MLE}} \right)}$.
+  - In other words, we would like $\color{#005FCC}{E \left(\hat{\lambda}_{\rm{MLE}} \right)=\lambda}$.
+- Hopefully the values of $\hat{\lambda}_{\rm{MLE}}$ <span style="color:#005FCC">**do not vary very**</span> much from sample to sample.
+  - One way to measure this is to consider $\color{#005FCC}{\mbox{Var} \left( \hat{\lambda}_{\rm{MLE}} \right)}$.
   - The smaller $\mbox{Var} \left( \hat{\lambda}_{\rm{MLE}} \right)$ the better.
-  - The variance, $\mbox{Var} \left( \hat{\lambda}_{\rm{MLE}} \right)$, measures the <span style="color:dodgerblue">**precision**</span> or <span style="color:dodgerblue">**variability**</span> of $\hat{\lambda}_{\rm{MLE}}$
-- <span style="color:dodgerblue">**We hope the estimates make practical sense**</span>. 
+  - The variance, $\mbox{Var} \left( \hat{\lambda}_{\rm{MLE}} \right)$, measures the <span style="color:#005FCC">**precision**</span> or <span style="color:#005FCC">**variability**</span> of $\hat{\lambda}_{\rm{MLE}}$
+- <span style="color:#005FCC">**We hope the estimates make practical sense**</span>. 
 
 
 ## Question 4
@@ -591,10 +591,10 @@ plot(p, like.binom,  # plot p and likelihood on x and y axes
      xlab = "p",  # x-axis label
      main = "Plot of Likelihood Function")  # main label
 
-points(x = 0.75, y = cv, cex = 2, pch = 20, col = "tomato")  # point at max
+points(x = 0.75, y = cv, cex = 2, pch = 20, col = "#C62828")  # point at max
 
-axis(1, at=c(0.75), label="p = 0.75", col.axis = "tomato", pos=0.0015, cex = 1.5)  # marking MLE estimate
-abline(v = 0.75, col = "tomato", lwd = 2, lty = 2)  # marking MLE estimate
+axis(1, at=c(0.75), label="p = 0.75", col.axis = "#C62828", pos=0.0015, cex = 1.5)  # marking MLE estimate
+abline(v = 0.75, col = "#C62828", lwd = 2, lty = 2)  # marking MLE estimate
 ```
 
 
@@ -636,9 +636,9 @@ optimize(??, ??, maximum = TRUE)  # replace both ??
 
 Logarithmic functions such as $y = \ln{x}$  are increasing functions. The larger the input $x$, the larger the output $y = \ln{x}$ becomes. Thus, the value of $\theta$ that gives the maximum value of $L(\theta)$ will also correspond to the value of $\theta$ that gives the maximum value of the function $\ell =\ln{(L(\theta))}$, and vice versa:
 
-> <span style="color:dodgerblue">The value of $\theta$ that maximizes functions $\ell=\ln{(L(\theta}))$ is the value of $\theta$ that maximizes $L(\theta)$.</span>
+> <span style="color:#005FCC">The value of $\theta$ that maximizes functions $\ell=\ln{(L(\theta}))$ is the value of $\theta$ that maximizes $L(\theta)$.</span>
 
-We call the the natural log of the likelihood function, $\color{dodgerblue}{\ell=\ln{(L(\theta}))}$, the <span style="color:dodgerblue">**log-likelihood function**</span>.
+We call the the natural log of the likelihood function, $\color{#005FCC}{\ell=\ln{(L(\theta}))}$, the <span style="color:#005FCC">**log-likelihood function**</span>.
 
 :::{.callout-caution}
 In statistics, the term "log" usually means "natural log". The notation $\log{()}$ is often used to denote a natural log instead of using $\ln{()}$. This can be confusing since you may have previously learned $\log{()}$ implies "log base 10". Similarly, in R:
@@ -665,27 +665,27 @@ cv <- 9 * (0.75)^9 * (1-0.75)^3
 plot(x, y, 
      type="l", 
      lwd = 2, 
-     col = "dodgerblue",
+     col = "#005FCC",
      xlab = "p",
      ylab = "L(p)",
      main = "Max of Likelihood",
      cex.lab=2, cex.axis=2, cex.main=2)
-points(x = 0.75, y = cv, cex = 2, pch = 20, col = "tomato")  # point at max
-axis(1, at=c(0.75), label="p =  0.75", col.axis = "tomato", pos=0.0015, cex.axis=2)  # marking MLE estimate
-abline(v = 0.75, col = "tomato", lwd = 2, lty = 2)  # marking MLE estimate
+points(x = 0.75, y = cv, cex = 2, pch = 20, col = "#C62828")  # point at max
+axis(1, at=c(0.75), label="p =  0.75", col.axis = "#C62828", pos=0.0015, cex.axis=2)  # marking MLE estimate
+abline(v = 0.75, col = "#C62828", lwd = 2, lty = 2)  # marking MLE estimate
 
 plot(x, log(y), 
      type="l", 
      lwd = 2, 
-     col = "dodgerblue",
+     col = "#005FCC",
      xlab = "p",
      ylab = "ln(L(p))",
      ylim = c(-25,0),
      main = "Max of Log-Likelihood",
     cex.lab=2, cex.axis=2, cex.main=2)
-points(x = 0.75, y = log(cv), cex = 2, pch = 20, col = "tomato")  # point at max
-axis(1, at=c(0.75), label="p =  0.75", col.axis = "tomato", pos=-22, cex.axis=2)  # marking MLE estimate
-abline(v = 0.75, col = "tomato", lwd = 2, lty = 2)  # marking MLE estimate
+points(x = 0.75, y = log(cv), cex = 2, pch = 20, col = "#C62828")  # point at max
+axis(1, at=c(0.75), label="p =  0.75", col.axis = "#C62828", pos=-22, cex.axis=2)  # marking MLE estimate
+abline(v = 0.75, col = "#C62828", lwd = 2, lty = 2)  # marking MLE estimate
 ```
 
 
@@ -695,13 +695,13 @@ abline(v = 0.75, col = "tomato", lwd = 2, lty = 2)  # marking MLE estimate
 
 Consider the likelihood function from [Question 7],
 
-$$L({\color{tomato}\lambda}) = {\color{tomato}\lambda}^n e^{- {\color{tomato}\lambda} \sum_i x_i}.$$
+$$L({\color{#C62828}\lambda}) = {\color{#C62828}\lambda}^n e^{- {\color{#C62828}\lambda} \sum_i x_i}.$$
 To find the critical values, we first need to find an expression for the derivative $\frac{d L}{d \lambda}$. 
 
 - We need to apply the product rule.
-- We need to apply the chain rule to compute the derivative of $e^{- {\color{tomato}\lambda} \sum_i x_i}$.
+- We need to apply the chain rule to compute the derivative of $e^{- {\color{#C62828}\lambda} \sum_i x_i}$.
 - After finding an expression for the derivative, we would then need to solve a complicated equation.
-- <span style="color:dodgerblue">**We can use key properties of the natural log to help make the differentiation easier!**</span> 
+- <span style="color:#005FCC">**We can use key properties of the natural log to help make the differentiation easier!**</span> 
 
 ## Useful Properties of the Natural Log {#sec-log-prop}
 
@@ -718,7 +718,7 @@ The four properties of natural logs listed below will be helpful to recall when 
 4. $\ln{e^k} = k$
 
 
-For an independent random sample, the likelihood function is a product of functions and often involve $e$. Taking the natural log of the likelihood function converts a product to a sum. <span style="color:dodgerblue">**It is much easier to take the derivative of sums than products!**</span>  
+For an independent random sample, the likelihood function is a product of functions and often involve $e$. Taking the natural log of the likelihood function converts a product to a sum. <span style="color:#005FCC">**It is much easier to take the derivative of sums than products!**</span>  
 
 
 ## Question 10
@@ -727,7 +727,7 @@ For an independent random sample, the likelihood function is a product of functi
 
 Give a simplified expression for the log-likelihood function corresponding to the likelihood function from the exponential distribution in [Question 7],
 
-$$L({\color{tomato}\lambda}) = {\color{tomato}\lambda}^n e^{- {\color{tomato}\lambda} \sum_i x_i}.$$
+$$L({\color{#C62828}\lambda}) = {\color{#C62828}\lambda}^n e^{- {\color{#C62828}\lambda} \sum_i x_i}.$$
 
 
 ### Solution to Question 10
@@ -944,8 +944,8 @@ hist(mle.geom,
      breaks = 20,
      xlab = "MLE",
      main = "Dist. of MLEs")
-abline(v = true.p, col = "dodgerblue", lwd = 2)  # actual value of p
-abline(v = mean(mle.geom), col = "tomato", lwd = 2)  # expected value of MLE
+abline(v = true.p, col = "#005FCC", lwd = 2)  # actual value of p
+abline(v = mean(mle.geom), col = "#C62828", lwd = 2)  # expected value of MLE
 ```
 
 
@@ -986,15 +986,15 @@ $$\hat{\mu}_{\rm{MLE}} = \frac{1}{n} \sum_{i=1}^n x_i = \bar{x} \quad \mbox{ and
 
 ---
 
-- <span style="color:dodgerblue">**MLEs give reasonable estimates that make sense!**</span> 
+- <span style="color:#005FCC">**MLEs give reasonable estimates that make sense!**</span> 
 - MLEs often have good large-sample properties:
-  - <span style="color:dodgerblue">*Consistency:*</span> As the sample size increases, the estimator tends to get closer to the true parameter value.
-  - <span style="color:dodgerblue">*Asymptotic normality:*</span> Under suitable conditions, the
+  - <span style="color:#005FCC">*Consistency:*</span> As the sample size increases, the estimator tends to get closer to the true parameter value.
+  - <span style="color:#005FCC">*Asymptotic normality:*</span> Under suitable conditions, the
   sampling distribution of an MLE becomes approximately normal for large
   samples.
-  - <span style="color:dodgerblue">*Efficiency:*</span> Under suitable conditions, MLEs can have
+  - <span style="color:#005FCC">*Efficiency:*</span> Under suitable conditions, MLEs can have
   very small variability for large samples.
--  <span style="color:tomato">**The downside is finding MLEs are not always easy (or possible).**</span>
+-  <span style="color:#C62828">**The downside is finding MLEs are not always easy (or possible).**</span>
 
 
 ## Appendix: Deriving the MLEs for a Normal Distribution
